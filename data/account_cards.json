@@ -1,0 +1,6251 @@
+{
+ "meta": {
+  "player": "Streamace",
+  "server": "seasonal",
+  "month3_bonus": false,
+  "scaled_bonus_maxlevel": 99
+ },
+ "cards": [
+  {
+   "id": 4001,
+   "name": "Poring",
+   "drop": 1,
+   "desc": "LUK + 2",
+   "effects": [
+    {
+     "b": "LUK+2"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4002,
+   "name": "Fabre",
+   "drop": 1,
+   "desc": "VIT + 1",
+   "effects": [
+    {
+     "b": "VIT+1"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4003,
+   "name": "Pupa",
+   "drop": 1,
+   "desc": "Maximum HP + 150",
+   "effects": [
+    {
+     "b": "MaxHP+150"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4004,
+   "name": "Drops",
+   "drop": 1,
+   "desc": "DEX + 1",
+   "effects": [
+    {
+     "b": "DEX+1"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4005,
+   "name": "Santa Poring",
+   "drop": 0,
+   "desc": "Damage + 6% vs property Dark",
+   "effects": [],
+   "special": [
+    "Damage + 6% vs property Dark"
+   ],
+   "owned": true,
+   "tier": 0
+  },
+  {
+   "id": 4006,
+   "name": "Lunatic",
+   "drop": 1,
+   "desc": "LUK + 2",
+   "effects": [
+    {
+     "b": "LUK+2"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4007,
+   "name": "Pecopeco Egg",
+   "drop": 1,
+   "desc": "Damage + 6% vs race Formless",
+   "effects": [],
+   "special": [
+    "Damage + 6% vs race Formless"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4008,
+   "name": "Picky",
+   "drop": 1,
+   "desc": "STR + 1",
+   "effects": [
+    {
+     "b": "STR+1"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4009,
+   "name": "Chonchon",
+   "drop": 1,
+   "desc": "AGI + 1",
+   "effects": [
+    {
+     "b": "AGI+1"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4010,
+   "name": "Willow",
+   "drop": 1,
+   "desc": "Maximum SP + 15 on [all except Monk]\n[Monk]\nDamage + 1% with Investigate, Finger Offensive and Combo Finish",
+   "effects": [
+    {
+     "b": "MaxSP+15",
+     "except": [
+      "monk"
+     ]
+    }
+   ],
+   "special": [
+    "Damage + 1% with Investigate, Finger Offensive and Combo Finish"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4011,
+   "name": "Picky Egg",
+   "drop": 1,
+   "desc": "VIT + 1",
+   "effects": [
+    {
+     "b": "VIT+1"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4012,
+   "name": "Thiefbug Egg",
+   "drop": 1,
+   "desc": "Maximum HP + 150",
+   "effects": [
+    {
+     "b": "MaxHP+150"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4013,
+   "name": "Andre Egg",
+   "drop": 1,
+   "desc": "Maximum HP + 2%",
+   "effects": [
+    {
+     "b": "MaxHP+2%"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4014,
+   "name": "Roda Frog",
+   "drop": 1,
+   "desc": "Maximum SP + 15 on [all except Monk]\n[Monk]\nDamage + 1% with Investigate, Finger Offensive and Combo Finish",
+   "effects": [
+    {
+     "b": "MaxSP+15",
+     "except": [
+      "monk"
+     ]
+    }
+   ],
+   "special": [
+    "Damage + 1% with Investigate, Finger Offensive and Combo Finish"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4015,
+   "name": "Condor",
+   "drop": 1,
+   "desc": "FLEE + 3",
+   "effects": [
+    {
+     "b": "FLEE+3"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4016,
+   "name": "Thief Bug",
+   "drop": 1,
+   "desc": "AGI + 1",
+   "effects": [
+    {
+     "b": "AGI+1"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4017,
+   "name": "Savage Bebe",
+   "drop": 1,
+   "desc": "Restore + 10% with Candies\nMaximum Weight + 30\nEffect added to Savage Babe Rune (right hand only): Duration + 10% with Stun status. This duration works against non-MVP Boss Monsters.",
+   "effects": [],
+   "special": [
+    "Restore + 10% with Candies",
+    "Maximum Weight + 30",
+    "Effect added to Savage Babe Rune (right hand only): Duration + 10% with Stun status. This duration works against non-MVP Boss Monsters."
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4018,
+   "name": "Andre Larva",
+   "drop": 0,
+   "desc": "INT + 1 on [all except Assassin]\n[Assassin]\nATK + 1%",
+   "effects": [
+    {
+     "b": "INT+1",
+     "except": [
+      "assassin"
+     ]
+    },
+    {
+     "b": "ATK+1%",
+     "in": [
+      "assassin"
+     ]
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 0
+  },
+  {
+   "id": 4019,
+   "name": "Hornet",
+   "drop": 1,
+   "desc": "STR + 1",
+   "effects": [
+    {
+     "b": "STR+1"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4020,
+   "name": "Familiar",
+   "drop": 1,
+   "desc": "Restore + 10% with Fruits\nMaximum Weight + 30\nEffect added to Familiar Rune (right hand only): Blind status that you deal reduce HIT and FLEE by an additional 5%",
+   "effects": [],
+   "special": [
+    "Restore + 10% with Fruits",
+    "Maximum Weight + 30",
+    "Effect added to Familiar Rune (right hand only): Blind status that you deal reduce HIT and FLEE by an additional 5%"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4021,
+   "name": "Rocker",
+   "drop": 1,
+   "desc": "DEX + 1",
+   "effects": [
+    {
+     "b": "DEX+1"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4022,
+   "name": "Spore",
+   "drop": 1,
+   "desc": "VIT + 1",
+   "effects": [
+    {
+     "b": "VIT+1"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4023,
+   "name": "Baby Desertwolf",
+   "drop": 1,
+   "desc": "INT + 1 on [all except Assassin]\n[Assassin]\nATK + 1%",
+   "effects": [
+    {
+     "b": "INT+1",
+     "except": [
+      "assassin"
+     ]
+    },
+    {
+     "b": "ATK+1%",
+     "in": [
+      "assassin"
+     ]
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4024,
+   "name": "Plankton",
+   "drop": 1,
+   "desc": "EXP + 15% vs race Fish\nEffect added to Plankton Rune (right hand only): Adds 5% of initial sleep time where the effect is uninterruptible by damage.\n[Level 99]\nFor every 100 million Base EXP (Paragon Level), gain Maximum Weight + 5 (stacks up to 20 times)",
+   "effects": [],
+   "special": [
+    "EXP + 15% vs race Fish",
+    "Effect added to Plankton Rune (right hand only): Adds 5% of initial sleep time where the effect is uninterruptible by damage.",
+    "[Level 99]",
+    "For every 100 million Base EXP (Paragon Level), gain Maximum Weight + 5 (stacks up to 20 times)"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4025,
+   "name": "Skeleton",
+   "drop": 1,
+   "desc": "Damage + 6% vs race Undead",
+   "effects": [],
+   "special": [
+    "Damage + 6% vs race Undead"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4026,
+   "name": "Female Thiefbug",
+   "drop": 1,
+   "desc": "Effect on [all except Wizard]\nEnable use of level 3 Attention Concentrate\n[Wizard]\nReduces BASE Cast Time and Cast Delay by 0.3 seconds",
+   "effects": [],
+   "special": [
+    "Enable use of level 3 Attention Concentrate",
+    "Reduces BASE Cast Time and Cast Delay by 0.3 seconds"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4027,
+   "name": "Kukre",
+   "drop": 1,
+   "desc": "AGI + 1",
+   "effects": [
+    {
+     "b": "AGI+1"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4028,
+   "name": "Tarou",
+   "drop": 1,
+   "desc": "STR + 1",
+   "effects": [
+    {
+     "b": "STR+1"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4029,
+   "name": "Wolf",
+   "drop": 1,
+   "desc": "ATK + 4 on [all except Hunter, Taekwon, Star Gladiator, Rogue]\n[Hunter]\nDuration + 1.5% per skill level with the status effect of Skid Trap, Shockwave Trap, Flasher and Freezing Trap\n[Taekwon, Star Gladiator, Rogue]\nSP cost -1 with Flying Kick",
+   "effects": [
+    {
+     "b": "ATK+4",
+     "except": [
+      "hunter",
+      "taekwon",
+      "star gladiator",
+      "rogue"
+     ]
+    }
+   ],
+   "special": [
+    "Duration + 1.5% per skill level with the status effect of Skid Trap, Shockwave Trap, Flasher and Freezing Trap",
+    "SP cost -1 with Flying Kick"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4030,
+   "name": "Mandragora",
+   "drop": 1,
+   "desc": "Damage + 6% vs property Wind\nEffect added to Bio Cannibalize: Mandragoras gain ATK + 5 for every point in base STR of the caster",
+   "effects": [],
+   "special": [
+    "Damage + 6% vs property Wind",
+    "Effect added to Bio Cannibalize: Mandragoras gain ATK + 5 for every point in base STR of the caster"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4031,
+   "name": "Pecopeco",
+   "drop": 1,
+   "desc": "Maximum HP + 2%",
+   "effects": [
+    {
+     "b": "MaxHP+2%"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4032,
+   "name": "Ambernite",
+   "drop": 1,
+   "desc": "DEF + 1",
+   "effects": [
+    {
+     "b": "DEF+1"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4033,
+   "name": "PoPoring",
+   "drop": 1,
+   "desc": "Enables use of Level 1 Detoxify",
+   "effects": [],
+   "special": [
+    "Enables use of Level 1 Detoxify"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4034,
+   "name": "Wormtail",
+   "drop": 1,
+   "desc": "Effect added to rune combos with at least 4 runes:\nAll stats + 1, MATK + 15",
+   "effects": [],
+   "special": [
+    "Effect added to rune combos with at least 4 runes:",
+    "All stats + 1, MATK + 15"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4035,
+   "name": "Hydra",
+   "drop": 1,
+   "desc": "Damage + 6% vs race DemiHuman\nEffect added to Bio Cannibalize: Hydras gain ATK + 1 for every point in base STR of the caster",
+   "effects": [],
+   "special": [
+    "Damage + 6% vs race DemiHuman",
+    "Effect added to Bio Cannibalize: Hydras gain ATK + 1 for every point in base STR of the caster"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4036,
+   "name": "Muka",
+   "drop": 1,
+   "desc": "Effect: HP Recovery is tripled if no healing items or skills have been received in the last 1 minute.",
+   "effects": [],
+   "special": [
+    "Effect: HP Recovery is tripled if no healing items or skills have been received in the last 1 minute."
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4037,
+   "name": "Snake",
+   "drop": 1,
+   "desc": "Damage + 10% with Double Attack, Triple Attack, Chain Action, Chain Combo, Combo Finish and combo-chained Asura Strike.\nEffect added to Snake Rune (right hand only): Poison status that you deal ticks 50% faster",
+   "effects": [],
+   "special": [
+    "Damage + 10% with Double Attack, Triple Attack, Chain Action, Chain Combo, Combo Finish and combo-chained Asura Strike.",
+    "Effect added to Snake Rune (right hand only): Poison status that you deal ticks 50% faster"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4038,
+   "name": "Zombie",
+   "drop": 1,
+   "desc": "Effect: HP Recovery +20%. Doubles HP Recovery bonuses. [all except Knight] HP Recovery +20%.",
+   "effects": [],
+   "special": [
+    "Effect: HP Recovery +20%. Doubles HP Recovery bonuses. [all except Knight] HP Recovery +20%."
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4039,
+   "name": "Stainer",
+   "drop": 1,
+   "desc": "Effect: When using Giant Fly Wing, 6% chance to not consume it for every member less than 12 being warped.",
+   "effects": [],
+   "special": [
+    "Effect: When using Giant Fly Wing, 6% chance to not consume it for every member less than 12 being warped."
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4040,
+   "name": "Creamy",
+   "drop": 1,
+   "desc": "Enables use of Level 1 Teleport (Level 2 with Creamy Fear Card)",
+   "effects": [],
+   "special": [
+    "Enables use of Level 1 Teleport (Level 2 with Creamy Fear Card)"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4041,
+   "name": "Coco",
+   "drop": 1,
+   "desc": "Heal Effectiveness + 3%",
+   "effects": [],
+   "special": [
+    "Heal Effectiveness + 3%"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4042,
+   "name": "Steel Chonchon",
+   "drop": 1,
+   "desc": "DEF + 1",
+   "effects": [
+    {
+     "b": "DEF+1"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4043,
+   "name": "Andre",
+   "drop": 1,
+   "desc": "ATK + 4 on [all except Hunter, Taekwon, Star Gladiator, Rogue]\n[Hunter]\nDuration + 1.5% per skill level with the status effect of Skid Trap, Shockwave Trap, Flasher and Freezing Trap\n[Taekwon, Star Gladiator, Rogue]\nSP cost -1 with Flying Kick",
+   "effects": [
+    {
+     "b": "ATK+4",
+     "except": [
+      "hunter",
+      "taekwon",
+      "star gladiator",
+      "rogue"
+     ]
+    }
+   ],
+   "special": [
+    "Duration + 1.5% per skill level with the status effect of Skid Trap, Shockwave Trap, Flasher and Freezing Trap",
+    "SP cost -1 with Flying Kick"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4044,
+   "name": "Smokie",
+   "drop": 1,
+   "desc": "Enables use of Level 1 Hiding\nInceases Move Speed with Tunnel Drive by 20%. Hiding is now uninterruptible by damage on the first 2 seconds, grants FLEE + 5 per Skill Level, and no longer blocks usage of Healing Items",
+   "effects": [],
+   "special": [
+    "Enables use of Level 1 Hiding",
+    "Inceases Move Speed with Tunnel Drive by 20%. Hiding is now uninterruptible by damage on the first 2 seconds, grants FLEE + 5 per Skill Level, and no longer blocks usage of Healing Items"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4045,
+   "name": "Horn",
+   "drop": 1,
+   "desc": "Resistance + 3% vs Long Range Attacks",
+   "effects": [],
+   "special": [
+    "Resistance + 3% vs Long Range Attacks"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4046,
+   "name": "Martin",
+   "drop": 1,
+   "desc": "Resistance + 30% vs status Blind",
+   "effects": [],
+   "special": [
+    "Resistance + 30% vs status Blind"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4047,
+   "name": "Ghostring",
+   "drop": 3,
+   "desc": "Effect: Against Earthquake, a ghost friend helps share the damage (multiple ghostring cards do not stack)",
+   "effects": [],
+   "special": [
+    "Effect: Against Earthquake, a ghost friend helps share the damage (multiple ghostring cards do not stack)"
+   ],
+   "owned": true,
+   "tier": 3
+  },
+  {
+   "id": 4048,
+   "name": "Poison Spore",
+   "drop": 1,
+   "desc": "Effect: \nPoison status that you deal ticks 100% faster\nDamage + (50% + 0.2% per card in your album) with Envenom\nDamage + 20% with Grimtooth, Backstab, Intimidate and Raid\nSonic Blow has no animation Delay and, when not under Assassin Spirit, deals 50% more damage\n[Rogue]\nIntimidate works against Boss monsters\nBackstab always teleports you behind target\nRaid has double Area radius and has Success chance + 10% with Stun and Blind\nRemove trap works vs monster traps\nBacksliding no longer interrupts basic attacking with Bows\nEnable use of Level 2 Making Arrow",
+   "effects": [],
+   "special": [
+    "Poison status that you deal ticks 100% faster",
+    "Damage + (50% + 0.2% per card in your album) with Envenom",
+    "Damage + 20% with Grimtooth, Backstab, Intimidate and Raid",
+    "Sonic Blow has no animation Delay and, when not under Assassin Spirit, deals 50% more damage",
+    "Intimidate works against Boss monsters",
+    "Backstab always teleports you behind target",
+    "Raid has double Area radius and has Success chance + 10% with Stun and Blind",
+    "Remove trap works vs monster traps",
+    "Backsliding no longer interrupts basic attacking with Bows",
+    "Enable use of Level 2 Making Arrow"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4049,
+   "name": "Vadon",
+   "drop": 1,
+   "desc": "Damage + 6% vs property Fire",
+   "effects": [],
+   "special": [
+    "Damage + 6% vs property Fire"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4050,
+   "name": "Male Thiefbug",
+   "drop": 1,
+   "desc": "AGI + 1",
+   "effects": [
+    {
+     "b": "AGI+1"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4051,
+   "name": "Yoyo",
+   "drop": 1,
+   "desc": "Perfect Dodge + 2",
+   "effects": [
+    {
+     "b": "PD+2"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4052,
+   "name": "Elder Willow",
+   "drop": 1,
+   "desc": "INT + 1 on [all except Assassin]\n[Assassin]\nATK + 1%",
+   "effects": [
+    {
+     "b": "INT+1",
+     "except": [
+      "assassin"
+     ]
+    },
+    {
+     "b": "ATK+1%",
+     "in": [
+      "assassin"
+     ]
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4053,
+   "name": "Vitata",
+   "drop": 1,
+   "desc": "Enables use of Level 1 Heal",
+   "effects": [],
+   "special": [
+    "Enables use of Level 1 Heal"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4054,
+   "name": "Angeling",
+   "drop": 3,
+   "desc": "Effect added to Mercenaries: Damage + 50% with basic attacks. Heal is no longer halved. Devotion works to/from Mercenaries without level restriction. Enable use of the @pausemer/@pm command, which pauses/resumes the Mercenary contract (its status effects are lost on pause, except ASPD potion).\nEffect added to Homunculi and Mercenaries: For every 20 cards in your album: Maximum HP + 2%, DEF + 1, MDEF + 2, FLEE + 3, HIT + 4, ATK + 4, MATK + 10\nEffect added to Bio Cannibalize summons: For every 20 cards in your album: HIT + 4, ATK + 4\nEffect added to Homunculi: Maps of the Day grant 4x EXP instead of 2x. Grants Pharmacy success chance bonus of 5% regardless of Vanilmirth's skill Change Instruction",
+   "effects": [],
+   "special": [
+    "Effect added to Mercenaries: Damage + 50% with basic attacks. Heal is no longer halved. Devotion works to/from Mercenaries without level restriction. Enable use of the @pausemer/@pm command, which pauses/resumes the Mercenary contract (its status effects are lost on pause, except ASPD potion).",
+    "Effect added to Homunculi and Mercenaries: For every 20 cards in your album: Maximum HP + 2%, DEF + 1, MDEF + 2, FLEE + 3, HIT + 4, ATK + 4, MATK + 10",
+    "Effect added to Bio Cannibalize summons: For every 20 cards in your album: HIT + 4, ATK + 4",
+    "Effect added to Homunculi: Maps of the Day grant 4x EXP instead of 2x. Grants Pharmacy success chance bonus of 5% regardless of Vanilmirth's skill Change Instruction"
+   ],
+   "owned": false,
+   "tier": 3
+  },
+  {
+   "id": 4055,
+   "name": "Marina",
+   "drop": 1,
+   "desc": "Maximum SP + 15 on [all except Monk]\n[Monk]\nDamage + 1% with Investigate, Finger Offensive and Combo Finish",
+   "effects": [
+    {
+     "b": "MaxSP+15",
+     "except": [
+      "monk"
+     ]
+    }
+   ],
+   "special": [
+    "Damage + 1% with Investigate, Finger Offensive and Combo Finish"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4056,
+   "name": "Dustiness",
+   "drop": 1,
+   "desc": "Resistance + 6% vs property Wind",
+   "effects": [],
+   "special": [
+    "Resistance + 6% vs property Wind"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4057,
+   "name": "Metaller",
+   "drop": 1,
+   "desc": "Restore + 20% with Herbs\nMaximum Weight + 30\nEffect added to Metaller Rune (right hand only): Ignores + 7.5% of enemy's Resistance vs status Silence",
+   "effects": [],
+   "special": [
+    "Restore + 20% with Herbs",
+    "Maximum Weight + 30",
+    "Effect added to Metaller Rune (right hand only): Ignores + 7.5% of enemy's Resistance vs status Silence"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4058,
+   "name": "Thara Frog",
+   "drop": 1,
+   "desc": "Resistance + 5% vs race DemiHuman",
+   "effects": [],
+   "special": [
+    "Resistance + 5% vs race DemiHuman"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4059,
+   "name": "Soldier Andre",
+   "drop": 0,
+   "desc": "Resistance + 5% vs race Plant",
+   "effects": [],
+   "special": [
+    "Resistance + 5% vs race Plant"
+   ],
+   "owned": true,
+   "tier": 0
+  },
+  {
+   "id": 4060,
+   "name": "Goblin",
+   "drop": 1,
+   "desc": "Damage + 6% vs race Brute",
+   "effects": [],
+   "special": [
+    "Damage + 6% vs race Brute"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4061,
+   "name": "Cornutus",
+   "drop": 1,
+   "desc": "DEF + 1",
+   "effects": [
+    {
+     "b": "DEF+1"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4062,
+   "name": "Anacondaq",
+   "drop": 1,
+   "desc": "Damage + 6% vs property Poison",
+   "effects": [],
+   "special": [
+    "Damage + 6% vs property Poison"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4063,
+   "name": "Caramel",
+   "drop": 1,
+   "desc": "Damage + 6% vs race Insect",
+   "effects": [],
+   "special": [
+    "Damage + 6% vs race Insect"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4064,
+   "name": "Zerom",
+   "drop": 1,
+   "desc": "DEX + 1",
+   "effects": [
+    {
+     "b": "DEX+1"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4065,
+   "name": "Kaho",
+   "drop": 1,
+   "desc": "Damage + 6% vs property Earth",
+   "effects": [],
+   "special": [
+    "Damage + 6% vs property Earth"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4066,
+   "name": "Orc Warrior",
+   "drop": 1,
+   "desc": "Resistance + 5% vs race Brute",
+   "effects": [],
+   "special": [
+    "Resistance + 5% vs race Brute"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4067,
+   "name": "Megalodon",
+   "drop": 1,
+   "desc": "Effect: Duration + 100% with Increasing Accuracy, Adjustment, Ninja Aura, Flip Tatami, Gloria, Impositio Manus, Slow Poison",
+   "effects": [],
+   "special": [
+    "Effect: Duration + 100% with Increasing Accuracy, Adjustment, Ninja Aura, Flip Tatami, Gloria, Impositio Manus, Slow Poison"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4068,
+   "name": "Scorpion",
+   "drop": 1,
+   "desc": "Damage + 6% vs race Plant",
+   "effects": [],
+   "special": [
+    "Damage + 6% vs race Plant"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4069,
+   "name": "Drainliar",
+   "drop": 1,
+   "desc": "Damage + 6% vs property Water",
+   "effects": [],
+   "special": [
+    "Damage + 6% vs property Water"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4070,
+   "name": "Eggyra",
+   "drop": 1,
+   "desc": "SP Recovery + 15%\nPet no longer loses intimacy on owner's death",
+   "effects": [],
+   "special": [
+    "SP Recovery + 15%",
+    "Pet no longer loses intimacy on owner's death"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4071,
+   "name": "Orc Zombie",
+   "drop": 1,
+   "desc": "Resistance + 6% vs property Undead\nEffect + 100% with Orc Zombie Rune",
+   "effects": [],
+   "special": [
+    "Resistance + 6% vs property Undead",
+    "Effect + 100% with Orc Zombie Rune"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4072,
+   "name": "Golem",
+   "drop": 1,
+   "desc": "ATK + 4 on [all except Hunter, Taekwon, Star Gladiator, Rogue]\n[Hunter]\nDuration + 1.5% per skill level with the status effect of Skid Trap, Shockwave Trap, Flasher and Freezing Trap\n[Taekwon, Star Gladiator, Rogue]\nSP cost -1 with Flying Kick",
+   "effects": [
+    {
+     "b": "ATK+4",
+     "except": [
+      "hunter",
+      "taekwon",
+      "star gladiator",
+      "rogue"
+     ]
+    }
+   ],
+   "special": [
+    "Duration + 1.5% per skill level with the status effect of Skid Trap, Shockwave Trap, Flasher and Freezing Trap",
+    "SP cost -1 with Flying Kick"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4073,
+   "name": "Pirate Skel",
+   "drop": 1,
+   "desc": "Enables use of Level 5 Discount (Level 10 with Antonio Card)",
+   "effects": [],
+   "special": [
+    "Enables use of Level 5 Discount (Level 10 with Antonio Card)"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4074,
+   "name": "Bigfoot",
+   "drop": 1,
+   "desc": "Resistance + 5% vs race Insect",
+   "effects": [],
+   "special": [
+    "Resistance + 5% vs race Insect"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4075,
+   "name": "Argos",
+   "drop": 1,
+   "desc": "Effect: Every 5 Base LUK, Perfect Hit + 1",
+   "effects": [
+    {
+     "b": "PH+1",
+     "per": 5,
+     "stat": "LUK"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4076,
+   "name": "Magnolia",
+   "drop": 1,
+   "desc": "Effect: generate double resources when Cooking, creating elemental converters, Gunslinger Spheres and using Mini Furnace, Making Arrow, Aqua Benedicta, Pharmacy and Twilight Alchemy\nCooked foods have increased duration based on their level",
+   "effects": [],
+   "special": [
+    "Effect: generate double resources when Cooking, creating elemental converters, Gunslinger Spheres and using Mini Furnace, Making Arrow, Aqua Benedicta, Pharmacy and Twilight Alchemy",
+    "Cooked foods have increased duration based on their level"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4077,
+   "name": "Phen",
+   "drop": 1,
+   "desc": "DEX + 1",
+   "effects": [
+    {
+     "b": "DEX+1"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4078,
+   "name": "Savage",
+   "drop": 1,
+   "desc": "VIT + 1",
+   "effects": [
+    {
+     "b": "VIT+1"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4079,
+   "name": "Mantis",
+   "drop": 1,
+   "desc": "STR + 1",
+   "effects": [
+    {
+     "b": "STR+1"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4080,
+   "name": "Flora",
+   "drop": 1,
+   "desc": "Damage + 6% vs race Fish\nEffect added to Flora Rune (right-hand only): Damage (all types) + 20% vs race Fish\nEffect added to Bio Cannibalize: floras gain ATK + 3 for every point in base STR of the caster",
+   "effects": [],
+   "special": [
+    "Damage + 6% vs race Fish",
+    "Effect added to Flora Rune (right-hand only): Damage (all types) + 20% vs race Fish",
+    "Effect added to Bio Cannibalize: floras gain ATK + 3 for every point in base STR of the caster"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4081,
+   "name": "Hode",
+   "drop": 1,
+   "desc": "Resistance + 6% vs property Earth\nEffect + 100% with Hode Rune",
+   "effects": [],
+   "special": [
+    "Resistance + 6% vs property Earth",
+    "Effect + 100% with Hode Rune"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4082,
+   "name": "Desert Wolf",
+   "drop": 1,
+   "desc": "Damage + 4% vs size Small on [all except hunter]\n[Hunter, Rogue]\nDamage + 20% with Claymore Trap, Blast Mine and Land Mine",
+   "effects": [],
+   "special": [
+    "Damage + 4% vs size Small on [all except hunter]",
+    "Damage + 20% with Claymore Trap, Blast Mine and Land Mine"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4083,
+   "name": "Rafflesia",
+   "drop": 1,
+   "desc": "Resistance + 5% vs race Fish\nEffect + 100% with Rafflesia Rune",
+   "effects": [],
+   "special": [
+    "Resistance + 5% vs race Fish",
+    "Effect + 100% with Rafflesia Rune"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4084,
+   "name": "Marine Sphere",
+   "drop": 1,
+   "desc": "Effect:\nEnables use of Level 3 Magnum Break\nDamage + 20% with Magnum Break and Auto Counter \nDamage + 30% with Bash, Brandish Spear, Spear Boomerang and Holy Cross\nDamage + 50% with Shield Boomerang when not under Crusader Spirit\nKnights and Crusaders can knockback non-MVP boss monsters, but the push distance is reduced by 2\nWhen unmounted, adds 20% parry chance to Knights not wearing shield, and 10% to Auto Guard",
+   "effects": [],
+   "special": [
+    "Enables use of Level 3 Magnum Break",
+    "Damage + 20% with Magnum Break and Auto Counter",
+    "Damage + 30% with Bash, Brandish Spear, Spear Boomerang and Holy Cross",
+    "Damage + 50% with Shield Boomerang when not under Crusader Spirit",
+    "Knights and Crusaders can knockback non-MVP boss monsters, but the push distance is reduced by 2",
+    "When unmounted, adds 20% parry chance to Knights not wearing shield, and 10% to Auto Guard"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4085,
+   "name": "Orc Skeleton",
+   "drop": 1,
+   "desc": "Damage + 6% vs property Holy",
+   "effects": [],
+   "special": [
+    "Damage + 6% vs property Holy"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4086,
+   "name": "Soldier Skeleton",
+   "drop": 1,
+   "desc": "CRIT + 2",
+   "effects": [
+    {
+     "b": "CRIT+2"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4087,
+   "name": "Giearth",
+   "drop": 1,
+   "desc": "Effect: When dealing status effects Poison, Sleep, Stun, Blind, Silence and Stone Curse, ignores monsters LUK and, for every 5 Base LUK, ignore 1% of their remaining resistances",
+   "effects": [],
+   "special": [
+    "Effect: When dealing status effects Poison, Sleep, Stun, Blind, Silence and Stone Curse, ignores monsters LUK and, for every 5 Base LUK, ignore 1% of their remaining resistances"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4088,
+   "name": "Frilldora",
+   "drop": 1,
+   "desc": "Effect: Increases Move Speed with Cloaking by 5%\nFor the first 2 seconds, Cloaking is undetectable by Demon, Insect and Boss monsters.\nWhile Cloaking, Damage + 50% with Skills and Damage + 150% with basic attacks\n[Assassin, Rogue] \nRemove Cloaking auto-cast in Shinobi Rune.",
+   "effects": [],
+   "special": [
+    "Effect: Increases Move Speed with Cloaking by 5%",
+    "For the first 2 seconds, Cloaking is undetectable by Demon, Insect and Boss monsters.",
+    "While Cloaking, Damage + 50% with Skills and Damage + 150% with basic attacks",
+    "Remove Cloaking auto-cast in Shinobi Rune."
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4089,
+   "name": "Swordfish",
+   "drop": 1,
+   "desc": "Resistance + 9% vs property Water",
+   "effects": [],
+   "special": [
+    "Resistance + 9% vs property Water"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4090,
+   "name": "Munak",
+   "drop": 1,
+   "desc": "Resistance + 4% vs size Small",
+   "effects": [],
+   "special": [
+    "Resistance + 4% vs size Small"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4091,
+   "name": "Kobold",
+   "drop": 1,
+   "desc": "CRIT + 2",
+   "effects": [
+    {
+     "b": "CRIT+2"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4092,
+   "name": "Skel Worker",
+   "drop": 1,
+   "desc": "Damage + 4% vs size Medium on [all except hunter]\n[Hunter, Rogue]\nDamage + 20% with Claymore Trap, Blast Mine and Land Mine",
+   "effects": [],
+   "special": [
+    "Damage + 4% vs size Medium on [all except hunter]",
+    "Damage + 20% with Claymore Trap, Blast Mine and Land Mine"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4093,
+   "name": "Obeaune",
+   "drop": 1,
+   "desc": "Enables use of Level 1 Cure",
+   "effects": [],
+   "special": [
+    "Enables use of Level 1 Cure"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4094,
+   "name": "Archer Skeleton",
+   "drop": 1,
+   "desc": "Perfect Hit + 4",
+   "effects": [
+    {
+     "b": "PH+4"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4095,
+   "name": "Marse",
+   "drop": 1,
+   "desc": "Resistance + 6% vs property Water",
+   "effects": [],
+   "special": [
+    "Resistance + 6% vs property Water"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4096,
+   "name": "Zenorc",
+   "drop": 1,
+   "desc": "Effect: Duration 10% when applying Poison, Sleep, Stun, Blind, Silence and Stone Curse. This value works on non-MVP boss monsters, and for Blind this value works on MVPs.",
+   "effects": [],
+   "special": [
+    "Effect: Duration 10% when applying Poison, Sleep, Stun, Blind, Silence and Stone Curse. This value works on non-MVP boss monsters, and for Blind this value works on MVPs."
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4097,
+   "name": "Matyr",
+   "drop": 1,
+   "desc": "Maximum HP + 2%",
+   "effects": [
+    {
+     "b": "MaxHP+2%"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4098,
+   "name": "Dokebi",
+   "drop": 1,
+   "desc": "Resistance + 9% vs property Wind",
+   "effects": [],
+   "special": [
+    "Resistance + 9% vs property Wind"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4099,
+   "name": "Pasana",
+   "drop": 1,
+   "desc": "Resistance + 9% vs property Fire",
+   "effects": [],
+   "special": [
+    "Resistance + 9% vs property Fire"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4100,
+   "name": "Sohee",
+   "drop": 1,
+   "desc": "Restore + 20% with Juices\nMaximum Weight + 30",
+   "effects": [],
+   "special": [
+    "Restore + 20% with Juices",
+    "Maximum Weight + 30"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4101,
+   "name": "Sandman",
+   "drop": 1,
+   "desc": "Resistance + 9% vs property Earth\nEffect added to skill Stone Curse: monsters of immune to earth properties can be targetted\nEffect added to the Sandman Rune: Stone Curse skill has Range + 5, Success Chance + 20% and affects a 3x3 area",
+   "effects": [],
+   "special": [
+    "Resistance + 9% vs property Earth",
+    "Effect added to skill Stone Curse: monsters of immune to earth properties can be targetted",
+    "Effect added to the Sandman Rune: Stone Curse skill has Range + 5, Success Chance + 20% and affects a 3x3 area"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4102,
+   "name": "Whisper",
+   "drop": 1,
+   "desc": "FLEE + 3\n[Dual Outfits]\nDamage +15% with Platinum Skills for every 50 cards in your album",
+   "effects": [
+    {
+     "b": "FLEE+3"
+    }
+   ],
+   "special": [
+    "Damage +15% with Platinum Skills for every 50 cards in your album"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4103,
+   "name": "Horong",
+   "drop": 1,
+   "desc": "Enables use of Level 1 Sight",
+   "effects": [],
+   "special": [
+    "Enables use of Level 1 Sight"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4104,
+   "name": "Requiem",
+   "drop": 1,
+   "desc": "EXP + 15% vs race DemiHuman\n[Level 99]\nFor every 100 million Base EXP (Paragon Level), gain Maximum Weight + 5 (stacks up to 20 times)",
+   "effects": [],
+   "special": [
+    "EXP + 15% vs race DemiHuman",
+    "[Level 99]",
+    "For every 100 million Base EXP (Paragon Level), gain Maximum Weight + 5 (stacks up to 20 times)"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4105,
+   "name": "Marc",
+   "drop": 1,
+   "desc": "Resistance + 30% vs status Freeze",
+   "effects": [],
+   "special": [
+    "Resistance + 30% vs status Freeze"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4106,
+   "name": "Mummy",
+   "drop": 1,
+   "desc": "HIT + 4",
+   "effects": [
+    {
+     "b": "HIT+4"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4107,
+   "name": "Verit",
+   "drop": 1,
+   "desc": "Maximum SP + 15 on [all except Monk]\n[Monk]\nDamage + 1% with Investigate, Finger Offensive and Combo Finish",
+   "effects": [
+    {
+     "b": "MaxSP+15",
+     "except": [
+      "monk"
+     ]
+    }
+   ],
+   "special": [
+    "Damage + 1% with Investigate, Finger Offensive and Combo Finish"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4108,
+   "name": "Myst",
+   "drop": 1,
+   "desc": "Resistance + 6% vs property Poison\nEffect + 100% with Myst Rune",
+   "effects": [],
+   "special": [
+    "Resistance + 6% vs property Poison",
+    "Effect + 100% with Myst Rune"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4109,
+   "name": "Jakk",
+   "drop": 1,
+   "desc": "Resistance + 6% vs property Fire",
+   "effects": [],
+   "special": [
+    "Resistance + 6% vs property Fire"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4110,
+   "name": "Ghoul",
+   "drop": 1,
+   "desc": "Resistance + 30% vs status Poison",
+   "effects": [],
+   "special": [
+    "Resistance + 30% vs status Poison"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4111,
+   "name": "Strouf",
+   "drop": 1,
+   "desc": "Damage + 6% vs race Demon\nPierce hits 1 extra time\nBrandish Spear +10% extra damage for each mob hit (max 10)",
+   "effects": [],
+   "special": [
+    "Damage + 6% vs race Demon",
+    "Pierce hits 1 extra time",
+    "Brandish Spear +10% extra damage for each mob hit (max 10)"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4112,
+   "name": "Marduk",
+   "drop": 1,
+   "desc": "Resistance + 30% vs status Silence",
+   "effects": [],
+   "special": [
+    "Resistance + 30% vs status Silence"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4113,
+   "name": "Marionette",
+   "drop": 1,
+   "desc": "Resistance + 6% vs property Ghost\nEffect + 100% with Marionette Rune",
+   "effects": [],
+   "special": [
+    "Resistance + 6% vs property Ghost",
+    "Effect + 100% with Marionette Rune"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4114,
+   "name": "Argiope",
+   "drop": 1,
+   "desc": "Resistance + 9% vs property Poison\nEffect added to the Argiope Rune: Poison React SP Cost -30% and triggers against missed attacks",
+   "effects": [],
+   "special": [
+    "Resistance + 9% vs property Poison",
+    "Effect added to the Argiope Rune: Poison React SP Cost -30% and triggers against missed attacks"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4115,
+   "name": "Hunter Fly",
+   "drop": 1,
+   "desc": "Effect added to Impositio Manus skill, Star Crumbs on forged weapons, unequipped left hand and the Cecil Damon, Mummy, Howard Alt-Eisen, Metaller, Familiar, Snake, Plankton, Savage Babe and Hunter Fly runes (right hand only): Attack Speed + 2%",
+   "effects": [],
+   "special": [
+    "Effect added to Impositio Manus skill, Star Crumbs on forged weapons, unequipped left hand and the Cecil Damon, Mummy, Howard Alt-Eisen, Metaller, Familiar, Snake, Plankton, Savage Babe and Hunter Fly runes (right hand only): Attack Speed + 2%"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4116,
+   "name": "Isis",
+   "drop": 1,
+   "desc": "Resistance + 6% vs property Dark\nEffect + 100% with Isis Rune",
+   "effects": [],
+   "special": [
+    "Resistance + 6% vs property Dark",
+    "Effect + 100% with Isis Rune"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4117,
+   "name": "Sidewinder",
+   "drop": 1,
+   "desc": "Effect added (right hand only) to the Sidewinder rune: Adds +25% chance to Double Attack if equipped on a dagger.",
+   "effects": [],
+   "special": [
+    "Effect added (right hand only) to the Sidewinder rune: Adds +25% chance to Double Attack if equipped on a dagger."
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4118,
+   "name": "Earth Petite",
+   "drop": 1,
+   "desc": "Damage + 6% vs race Dragon",
+   "effects": [],
+   "special": [
+    "Damage + 6% vs race Dragon"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4119,
+   "name": "Bathory",
+   "drop": 1,
+   "desc": "Resistance + 9% vs property Dark",
+   "effects": [],
+   "special": [
+    "Resistance + 9% vs property Dark"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4120,
+   "name": "Sky Petite",
+   "drop": 1,
+   "desc": "Resistance + 5% vs race Dragon",
+   "effects": [],
+   "special": [
+    "Resistance + 5% vs race Dragon"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4121,
+   "name": "Phreeoni",
+   "drop": 4,
+   "desc": "HIT + 1 for every 35 cards in your album",
+   "effects": [
+    {
+     "b": "HIT+1",
+     "per": 35,
+     "album": true
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 4
+  },
+  {
+   "id": 4122,
+   "name": "Deviruchi",
+   "drop": 1,
+   "desc": "EXP + 15% vs race Angel\n[Level 99]\nFor every 100 million Base EXP (Paragon Level), gain Maximum Weight + 5 (stacks up to 20 times)",
+   "effects": [],
+   "special": [
+    "EXP + 15% vs race Angel",
+    "[Level 99]",
+    "For every 100 million Base EXP (Paragon Level), gain Maximum Weight + 5 (stacks up to 20 times)"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4123,
+   "name": "Eddga",
+   "drop": 4,
+   "desc": "Damage + 9% vs property Earth",
+   "effects": [],
+   "special": [
+    "Damage + 9% vs property Earth"
+   ],
+   "owned": true,
+   "tier": 4
+  },
+  {
+   "id": 4124,
+   "name": "Medusa",
+   "drop": 1,
+   "desc": "Resistance + 30% vs status Stone Curse",
+   "effects": [],
+   "special": [
+    "Resistance + 30% vs status Stone Curse"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4125,
+   "name": "Deviace",
+   "drop": 2,
+   "desc": "Damage + 9% vs race Fish\n[Dual Outfits]\nMaximum HP + 2% for every 50 cards in your album",
+   "effects": [
+    {
+     "b": "MaxHP+2%",
+     "per": 50,
+     "album": true,
+     "dual": true
+    }
+   ],
+   "special": [
+    "Damage + 9% vs race Fish"
+   ],
+   "owned": true,
+   "tier": 2
+  },
+  {
+   "id": 4126,
+   "name": "Minorous",
+   "drop": 1,
+   "desc": "Damage + 4% vs size Large on [all except hunter]\n[Hunter, Rogue]\nDamage + 20% with Claymore Trap, Blast Mine and Land Mine",
+   "effects": [],
+   "special": [
+    "Damage + 4% vs size Large on [all except hunter]",
+    "Damage + 20% with Claymore Trap, Blast Mine and Land Mine"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4127,
+   "name": "Nightmare",
+   "drop": 1,
+   "desc": "Resistance + 30% vs status Sleep",
+   "effects": [],
+   "special": [
+    "Resistance + 30% vs status Sleep"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4128,
+   "name": "Golden Thiefbug",
+   "drop": 4,
+   "desc": "Resistance + 30% vs Earthquake",
+   "effects": [],
+   "special": [
+    "Resistance + 30% vs Earthquake"
+   ],
+   "owned": true,
+   "tier": 4
+  },
+  {
+   "id": 4129,
+   "name": "Bapho Jr.",
+   "drop": 1,
+   "desc": "Every 9 points in base AGI, gain Resistance + 1% vs enemies under Power Up\nEffect on Soul Linkers: \nWhen you are within 30 tiles distance of an ally that received your Spirit skill:\n- Estun gains Damage + 400%\n- Estin gains Knockback distance + 200%\n- Eswoo gains Duration +50% vs MVPs and +150% vs non-MVP Boss Monsters\n- Eske only increases monsters ATK by 50%\n- Eska sets INT-based MDEF to 75",
+   "effects": [],
+   "special": [
+    "Every 9 points in base AGI, gain Resistance + 1% vs enemies under Power Up",
+    "Effect on Soul Linkers:",
+    "When you are within 30 tiles distance of an ally that received your Spirit skill:",
+    "- Estun gains Damage + 400%",
+    "- Estin gains Knockback distance + 200%",
+    "- Eswoo gains Duration +50% vs MVPs and +150% vs non-MVP Boss Monsters",
+    "- Eske only increases monsters ATK by 50%",
+    "- Eska sets INT-based MDEF to 75"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4130,
+   "name": "Scorpion King",
+   "drop": 0,
+   "desc": "Damage + 6% vs property Undead",
+   "effects": [],
+   "special": [
+    "Damage + 6% vs property Undead"
+   ],
+   "owned": true,
+   "tier": 0
+  },
+  {
+   "id": 4131,
+   "name": "Moonlight Flower",
+   "drop": 4,
+   "desc": "Effect: Movement Speed + 10%",
+   "effects": [],
+   "special": [
+    "Effect: Movement Speed + 10%"
+   ],
+   "owned": true,
+   "tier": 4
+  },
+  {
+   "id": 4132,
+   "name": "Mistress",
+   "drop": 4,
+   "desc": "Effect: 50% chance to not consume Gemstone, Holy Water, Ninja stone or Cobweb when required\nRequired item must exist in inventory",
+   "effects": [],
+   "special": [
+    "Effect: 50% chance to not consume Gemstone, Holy Water, Ninja stone or Cobweb when required",
+    "Required item must exist in inventory"
+   ],
+   "owned": false,
+   "tier": 4
+  },
+  {
+   "id": 4133,
+   "name": "Raydric",
+   "drop": 1,
+   "desc": "Resistance + 3% vs property Neutral",
+   "effects": [],
+   "special": [
+    "Resistance + 3% vs property Neutral"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4134,
+   "name": "Dracula",
+   "drop": 4,
+   "desc": "Effect: Recovers 15 HP with every landed basic attack, and 75 HP with every cast unit-targetted magic skill\nRecovers 1% SP on melee or magic kill and 0.5% SP on long range kill",
+   "effects": [],
+   "special": [
+    "Effect: Recovers 15 HP with every landed basic attack, and 75 HP with every cast unit-targetted magic skill",
+    "Recovers 1% SP on melee or magic kill and 0.5% SP on long range kill"
+   ],
+   "owned": false,
+   "tier": 4
+  },
+  {
+   "id": 4135,
+   "name": "Orc Lord",
+   "drop": 4,
+   "desc": "Damage + 9% vs property Wind",
+   "effects": [],
+   "special": [
+    "Damage + 9% vs property Wind"
+   ],
+   "owned": false,
+   "tier": 4
+  },
+  {
+   "id": 4136,
+   "name": "Khalitzburg",
+   "drop": 1,
+   "desc": "Resistance + 5% vs race Demon",
+   "effects": [],
+   "special": [
+    "Resistance + 5% vs race Demon"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4137,
+   "name": "Drake",
+   "drop": 4,
+   "desc": "Damage + 9% vs property Poison",
+   "effects": [],
+   "special": [
+    "Damage + 9% vs property Poison"
+   ],
+   "owned": true,
+   "tier": 4
+  },
+  {
+   "id": 4138,
+   "name": "Anubis",
+   "drop": 1,
+   "desc": "Resistance + 5% vs race Angel",
+   "effects": [],
+   "special": [
+    "Resistance + 5% vs race Angel"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4139,
+   "name": "Joker",
+   "drop": 1,
+   "desc": "Effect: Steal has 50% chance to be reusable on the same target\n[Level 99]\nChance is increased to 75%",
+   "effects": [],
+   "special": [
+    "Effect: Steal has 50% chance to be reusable on the same target",
+    "[Level 99]",
+    "Chance is increased to 75%"
+   ],
+   "owned": false,
+   "tier": 1
+  },
+  {
+   "id": 4140,
+   "name": "Abysmal Knight",
+   "drop": 1,
+   "desc": "Damage + 4% vs Boss monsters on [all except knight, monk, hunter and crusader]\n[Knight]\nDamage + 3% with basic attacks\n[Monk]\nDamage + 10% with Combo Finish, Finger Offensive and combo-chained Asura Strike\n[Hunter, Rogue]\nDamage + 40% with Arrow Shower and Blitz Beat\n[Crusader, Rogue]\nSP Cost - 20% with Holy Cross and Grand Cross",
+   "effects": [],
+   "special": [
+    "Damage + 4% vs Boss monsters on [all except knight, monk, hunter and crusader]",
+    "Damage + 3% with basic attacks",
+    "Damage + 10% with Combo Finish, Finger Offensive and combo-chained Asura Strike",
+    "Damage + 40% with Arrow Shower and Blitz Beat",
+    "SP Cost - 20% with Holy Cross and Grand Cross"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4141,
+   "name": "Evil Druid",
+   "drop": 1,
+   "desc": "Resistance + 9% vs property Undead",
+   "effects": [],
+   "special": [
+    "Resistance + 9% vs property Undead"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4142,
+   "name": "Doppelganger",
+   "drop": 4,
+   "desc": "Attack Speed + 4%",
+   "effects": [],
+   "special": [
+    "Attack Speed + 4%"
+   ],
+   "owned": false,
+   "tier": 4
+  },
+  {
+   "id": 4143,
+   "name": "Orc Hero",
+   "drop": 4,
+   "desc": "Resistance + 30% vs Reflected Damage and self-inflicted Grand Cross damage",
+   "effects": [],
+   "special": [
+    "Resistance + 30% vs Reflected Damage and self-inflicted Grand Cross damage"
+   ],
+   "owned": true,
+   "tier": 4
+  },
+  {
+   "id": 4144,
+   "name": "Osiris",
+   "drop": 4,
+   "desc": "Damage + 9% vs property Undead",
+   "effects": [],
+   "special": [
+    "Damage + 9% vs property Undead"
+   ],
+   "owned": true,
+   "tier": 4
+  },
+  {
+   "id": 4145,
+   "name": "Berzebub",
+   "drop": 6,
+   "desc": "[except when under effect of Poem of Bragi]\nReduce Cast Time by 10%",
+   "effects": [],
+   "special": [
+    "[except when under effect of Poem of Bragi]",
+    "Reduce Cast Time by 10%"
+   ],
+   "owned": true,
+   "tier": 6
+  },
+  {
+   "id": 4146,
+   "name": "Maya",
+   "drop": 4,
+   "desc": "Ignores 10% of INT-based MDEF of enemies on [all except assassin]",
+   "effects": [],
+   "special": [
+    "Ignores 10% of INT-based MDEF of enemies on [all except assassin]"
+   ],
+   "owned": true,
+   "tier": 4
+  },
+  {
+   "id": 4147,
+   "name": "Baphomet",
+   "drop": 4,
+   "desc": "Effect: Basic attacking increases the damage the target takes from basic attacks by 1%, stacking up to 10%.",
+   "effects": [],
+   "special": [
+    "Effect: Basic attacking increases the damage the target takes from basic attacks by 1%, stacking up to 10%."
+   ],
+   "owned": false,
+   "tier": 4
+  },
+  {
+   "id": 4148,
+   "name": "Pharaoh",
+   "drop": 4,
+   "desc": "Damage + 9% vs property Holy",
+   "effects": [],
+   "special": [
+    "Damage + 9% vs property Holy"
+   ],
+   "owned": true,
+   "tier": 4
+  },
+  {
+   "id": 4149,
+   "name": "Gargoyle",
+   "drop": 1,
+   "desc": "Perfect Hit + 4",
+   "effects": [
+    {
+     "b": "PH+4"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4150,
+   "name": "Goat",
+   "drop": 1,
+   "desc": "DEF + 1",
+   "effects": [
+    {
+     "b": "DEF+1"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4151,
+   "name": "Gajomart",
+   "drop": 1,
+   "desc": "EXP + 15% vs race Plant\n[Level 99]\nFor every 100 million Base EXP (Paragon Level), gain Maximum Weight + 5 (stacks up to 20 times)",
+   "effects": [],
+   "special": [
+    "EXP + 15% vs race Plant",
+    "[Level 99]",
+    "For every 100 million Base EXP (Paragon Level), gain Maximum Weight + 5 (stacks up to 20 times)"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4152,
+   "name": "Galapago",
+   "drop": 1,
+   "desc": "Restore + 20% with Juices\nMaximum Weight + 30",
+   "effects": [],
+   "special": [
+    "Restore + 20% with Juices",
+    "Maximum Weight + 30"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4153,
+   "name": "Crab",
+   "drop": 1,
+   "desc": "Maximum HP + 150",
+   "effects": [
+    {
+     "b": "MaxHP+150"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4154,
+   "name": "Dumpling Kid",
+   "drop": 1,
+   "desc": "Restore + 10% with Candies\nMaximum Weight + 30",
+   "effects": [],
+   "special": [
+    "Restore + 10% with Candies",
+    "Maximum Weight + 30"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4155,
+   "name": "Goblin Leader",
+   "drop": 3,
+   "desc": "Effect: Every 5 Base STR, MATK + 2",
+   "effects": [
+    {
+     "b": "MATK+2",
+     "per": 5,
+     "stat": "STR"
+    }
+   ],
+   "special": [],
+   "owned": false,
+   "tier": 3
+  },
+  {
+   "id": 4156,
+   "name": "Goblin Steamrider",
+   "drop": 1,
+   "desc": "CRIT + 7 vs race Formless",
+   "effects": [],
+   "special": [
+    "CRIT + 7 vs race Formless"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4157,
+   "name": "Goblin Archer",
+   "drop": 1,
+   "desc": "CRIT + 7 vs race Undead",
+   "effects": [],
+   "special": [
+    "CRIT + 7 vs race Undead"
+   ],
+   "owned": false,
+   "tier": 1
+  },
+  {
+   "id": 4158,
+   "name": "Sky Deleter",
+   "drop": 1,
+   "desc": "EXP + 15% vs race Dragon\n[Level 99]\nFor every 100 million Base EXP (Paragon Level), gain Maximum Weight + 5 (stacks up to 20 times)",
+   "effects": [],
+   "special": [
+    "EXP + 15% vs race Dragon",
+    "[Level 99]",
+    "For every 100 million Base EXP (Paragon Level), gain Maximum Weight + 5 (stacks up to 20 times)"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4159,
+   "name": "Nine Tail",
+   "drop": 1,
+   "desc": "AGI + 1",
+   "effects": [
+    {
+     "b": "AGI+1"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4160,
+   "name": "Firelock Soldier",
+   "drop": 1,
+   "desc": "Effect added: Dead Branches no longer spawn Hell Fly. Drop rate + 30% inside DB Rooms and Endless Tower",
+   "effects": [],
+   "special": [
+    "Effect added: Dead Branches no longer spawn Hell Fly. Drop rate + 30% inside DB Rooms and Endless Tower"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4161,
+   "name": "Grand Peco",
+   "drop": 1,
+   "desc": "Duration + 100% on Increase Agility Lv 1\n[Super Novice]\nAdds to Lude and Quve rune combo: Remove autocast effects. Cast Delay -30%",
+   "effects": [],
+   "special": [
+    "Duration + 100% on Increase Agility Lv 1",
+    "Adds to Lude and Quve rune combo: Remove autocast effects. Cast Delay -30%"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4162,
+   "name": "Grizzly",
+   "drop": 1,
+   "desc": "Restore + 30% with Cereals\nMaximum Weight + 30",
+   "effects": [],
+   "special": [
+    "Restore + 30% with Cereals",
+    "Maximum Weight + 30"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4163,
+   "name": "Gryphon",
+   "drop": 3,
+   "desc": "Damage + 9% vs race Angel",
+   "effects": [],
+   "special": [
+    "Damage + 9% vs race Angel"
+   ],
+   "owned": false,
+   "tier": 3
+  },
+  {
+   "id": 4164,
+   "name": "Gullinbursti",
+   "drop": 1,
+   "desc": "EXP + 15% vs race Fish\n[Level 99]\nFor every 100 million Base EXP (Paragon Level), gain Maximum Weight + 5 (stacks up to 20 times)",
+   "effects": [],
+   "special": [
+    "EXP + 15% vs race Fish",
+    "[Level 99]",
+    "For every 100 million Base EXP (Paragon Level), gain Maximum Weight + 5 (stacks up to 20 times)"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4165,
+   "name": "Gig",
+   "drop": 1,
+   "desc": "Resistance + 5% vs race Insect",
+   "effects": [],
+   "special": [
+    "Resistance + 5% vs race Insect"
+   ],
+   "owned": false,
+   "tier": 1
+  },
+  {
+   "id": 4166,
+   "name": "Nightmare Terror",
+   "drop": 1,
+   "desc": "SP Recovery + 15%",
+   "effects": [],
+   "special": [
+    "SP Recovery + 15%"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4167,
+   "name": "Nereid",
+   "drop": 1,
+   "desc": "EXP + 15% vs race Brute\n[Level 99]\nFor every 100 million Base EXP (Paragon Level), gain Maximum Weight + 5 (stacks up to 20 times)",
+   "effects": [],
+   "special": [
+    "EXP + 15% vs race Brute",
+    "[Level 99]",
+    "For every 100 million Base EXP (Paragon Level), gain Maximum Weight + 5 (stacks up to 20 times)"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4168,
+   "name": "Dark Lord",
+   "drop": 4,
+   "desc": "[except when under effect of Poem of Bragi]\nReduce Cast Time by 10%",
+   "effects": [],
+   "special": [
+    "[except when under effect of Poem of Bragi]",
+    "Reduce Cast Time by 10%"
+   ],
+   "owned": true,
+   "tier": 4
+  },
+  {
+   "id": 4169,
+   "name": "Dark Illusion",
+   "drop": 3,
+   "desc": "Damage + 9% vs race Undead",
+   "effects": [],
+   "special": [
+    "Damage + 9% vs race Undead"
+   ],
+   "owned": true,
+   "tier": 3
+  },
+  {
+   "id": 4170,
+   "name": "Dark Frame",
+   "drop": 1,
+   "desc": "Effect added to Dark Frame Rune: Chance increased to 12%. Ignores 30% of enemy's resistance to Stone Curse. Stone Curse can affect MVPs, changing their property to Earth 1 (but no other effects).\nEffect: Enable use of the @dailyboss command, which lets you fight two boss-tier monsters of your selection once per day.",
+   "effects": [],
+   "special": [
+    "Effect added to Dark Frame Rune: Chance increased to 12%. Ignores 30% of enemy's resistance to Stone Curse. Stone Curse can affect MVPs, changing their property to Earth 1 (but no other effects).",
+    "Effect: Enable use of the @dailyboss command, which lets you fight two boss-tier monsters of your selection once per day."
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4171,
+   "name": "Dark Priest",
+   "drop": 0,
+   "desc": "Effect: Gives DROP BONUS when killing non-summoned NORMAL tier monster equal to 2.5% per second (up to 100%) since the last killed non-summoned NORMAL tier monster.\nIn a party, every party member that has 'Hit' the monster applies his/her bonus additively.\n*this bonus is multiplicative with bubble gum, Scaled Dungeon Milestone and Map of the Day bonuses.",
+   "effects": [],
+   "special": [
+    "Effect: Gives DROP BONUS when killing non-summoned NORMAL tier monster equal to 2.5% per second (up to 100%) since the last killed non-summoned NORMAL tier monster.",
+    "In a party, every party member that has 'Hit' the monster applies his/her bonus additively.",
+    "*this bonus is multiplicative with bubble gum, Scaled Dungeon Milestone and Map of the Day bonuses."
+   ],
+   "owned": true,
+   "tier": 0
+  },
+  {
+   "id": 4172,
+   "name": "The Paper",
+   "drop": 2,
+   "desc": "Critical Damage + 10%\n[Dual Outfits]\nDamage +3% against impaired monsters (silence, freeze, sleep, stone, blind, curse, stun, poison) for every 50 cards in your album",
+   "effects": [],
+   "special": [
+    "Critical Damage + 10%",
+    "Damage +3% against impaired monsters (silence, freeze, sleep, stone, blind, curse, stun, poison) for every 50 cards in your album"
+   ],
+   "owned": true,
+   "tier": 2
+  },
+  {
+   "id": 4173,
+   "name": "Demon Fungus",
+   "drop": 1,
+   "desc": "Resistance + 5% vs race Fish\nEffect + 100% with Demon Fungus Rune",
+   "effects": [],
+   "special": [
+    "Resistance + 5% vs race Fish",
+    "Effect + 100% with Demon Fungus Rune"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4174,
+   "name": "Deviling",
+   "drop": 3,
+   "desc": "Resistance + 6% vs property Neutral",
+   "effects": [],
+   "special": [
+    "Resistance + 6% vs property Neutral"
+   ],
+   "owned": true,
+   "tier": 3
+  },
+  {
+   "id": 4175,
+   "name": "Poisonous Toad",
+   "drop": 1,
+   "desc": "Enables use of Level 2 High Jump",
+   "effects": [],
+   "special": [
+    "Enables use of Level 2 High Jump"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4176,
+   "name": "Dullahan",
+   "drop": 1,
+   "desc": "CRIT + 7 vs race Dragon",
+   "effects": [],
+   "special": [
+    "CRIT + 7 vs race Dragon"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4177,
+   "name": "Dryad",
+   "drop": 1,
+   "desc": "Effect + 40% with Deluge, Volcano, Violent Gale and Watery Evasion skills. \nWatery Evasion now works against Boss monsters. \nViolent Gale doubles Fire Wall hit limit. \nWhen inside Land Protector, gain Resistance + 10% vs enemy skills.\nDamage + 30% with Water Ball",
+   "effects": [],
+   "special": [
+    "Effect + 40% with Deluge, Volcano, Violent Gale and Watery Evasion skills.",
+    "Watery Evasion now works against Boss monsters.",
+    "Violent Gale doubles Fire Wall hit limit.",
+    "When inside Land Protector, gain Resistance + 10% vs enemy skills.",
+    "Damage + 30% with Water Ball"
+   ],
+   "owned": false,
+   "tier": 1
+  },
+  {
+   "id": 4178,
+   "name": "Dragon Tail",
+   "drop": 1,
+   "desc": "FLEE + 3",
+   "effects": [
+    {
+     "b": "FLEE+3"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4179,
+   "name": "Dragon Fly",
+   "drop": 3,
+   "desc": "AGI + 2",
+   "effects": [
+    {
+     "b": "AGI+2"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 3
+  },
+  {
+   "id": 4180,
+   "name": "Driller",
+   "drop": 1,
+   "desc": "Damage + 15% with Forged Weapons",
+   "effects": [],
+   "special": [
+    "Damage + 15% with Forged Weapons"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4181,
+   "name": "Disguise",
+   "drop": 1,
+   "desc": "Restore + 10% with Vegetables and Leaflets\nMaximum Weight + 30",
+   "effects": [],
+   "special": [
+    "Restore + 10% with Vegetables and Leaflets",
+    "Maximum Weight + 30"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4182,
+   "name": "Diabolic",
+   "drop": 1,
+   "desc": "EXP + 15% vs race Demon\n[Level 99]\nFor every 100 million Base EXP (Paragon Level), gain Maximum Weight + 5 (stacks up to 20 times)",
+   "effects": [],
+   "special": [
+    "EXP + 15% vs race Demon",
+    "[Level 99]",
+    "For every 100 million Base EXP (Paragon Level), gain Maximum Weight + 5 (stacks up to 20 times)"
+   ],
+   "owned": false,
+   "tier": 1
+  },
+  {
+   "id": 4183,
+   "name": "Vagabond Wolf",
+   "drop": 3,
+   "desc": "STR + 2",
+   "effects": [
+    {
+     "b": "STR+2"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 3
+  },
+  {
+   "id": 4184,
+   "name": "Lava Golem",
+   "drop": 1,
+   "desc": "Resistance +4% vs Close Range Attacks",
+   "effects": [],
+   "special": [
+    "Resistance +4% vs Close Range Attacks"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4185,
+   "name": "Rideword",
+   "drop": 1,
+   "desc": "Effect: 90% chance to not consume Level 1, 3 and 5 Skill Scrolls on use.\n[Priest]\nLevel + 2 with Skill Scrolls\n[Sage]\nCasting a skill while having its respective Skill Scroll automatically casts it (prioritizes the highest level scroll). This effect can be toggled on/off with the @as command.",
+   "effects": [],
+   "special": [
+    "Effect: 90% chance to not consume Level 1, 3 and 5 Skill Scrolls on use.",
+    "Level + 2 with Skill Scrolls",
+    "Casting a skill while having its respective Skill Scroll automatically casts it (prioritizes the highest level scroll). This effect can be toggled on/off with the @as command."
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4186,
+   "name": "Raggler",
+   "drop": 1,
+   "desc": "VIT + 1",
+   "effects": [
+    {
+     "b": "VIT+1"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4187,
+   "name": "Raydric Archer",
+   "drop": 1,
+   "desc": "Perfect Hit + 4",
+   "effects": [
+    {
+     "b": "PH+4"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4188,
+   "name": "Leib Olmai",
+   "drop": 1,
+   "desc": "Restore + 30% with Cereals\nMaximum Weight + 30",
+   "effects": [],
+   "special": [
+    "Restore + 30% with Cereals",
+    "Maximum Weight + 30"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4189,
+   "name": "Wraith Dead",
+   "drop": 1,
+   "desc": "[except when under effect of Poem of Bragi]\nReduce Cast Time by 5%",
+   "effects": [],
+   "special": [
+    "[except when under effect of Poem of Bragi]",
+    "Reduce Cast Time by 5%"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4190,
+   "name": "Wraith",
+   "drop": 1,
+   "desc": "Effect + 100% to Impositio Manus when self-cast. Suffragium can be self-cast and reduces Cast Delay by the same amount of reduced cast time.",
+   "effects": [],
+   "special": [
+    "Effect + 100% to Impositio Manus when self-cast. Suffragium can be self-cast and reduces Cast Delay by the same amount of reduced cast time."
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4191,
+   "name": "Loli Ruri",
+   "drop": 1,
+   "desc": "Heal Effectiveness + 3%",
+   "effects": [],
+   "special": [
+    "Heal Effectiveness + 3%"
+   ],
+   "owned": false,
+   "tier": 1
+  },
+  {
+   "id": 4192,
+   "name": "Rotar Zairo",
+   "drop": 1,
+   "desc": "CRIT + 7 vs race Fish",
+   "effects": [],
+   "special": [
+    "CRIT + 7 vs race Fish"
+   ],
+   "owned": false,
+   "tier": 1
+  },
+  {
+   "id": 4193,
+   "name": "Lude",
+   "drop": 1,
+   "desc": "Maximum HP + 150",
+   "effects": [
+    {
+     "b": "MaxHP+150"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4194,
+   "name": "Rybio",
+   "drop": 1,
+   "desc": "Maximum HP + 150",
+   "effects": [
+    {
+     "b": "MaxHP+150"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4195,
+   "name": "Leaf Cat",
+   "drop": 1,
+   "desc": "Effect: Adds the following 'QoL' skills and commands:\nEnable use of Level 1 Move: Commands your character to move to the target tile.\nEnable use of @disablereflect: Disables your damage reflection.\nEnable use of @disableressinvul: Disables your invulnerability time after being resurrected.\nEnable use of @absorbpet: Absorbs a Loyal Pet, destroying it and storing its effect. The effect becomes active whenever you do not have a hatched Pet. Multiple absorbed pets do not stack.\nChance to Absorb Spirit + 20%",
+   "effects": [],
+   "special": [
+    "Effect: Adds the following 'QoL' skills and commands:",
+    "Enable use of Level 1 Move: Commands your character to move to the target tile.",
+    "Enable use of @disablereflect: Disables your damage reflection.",
+    "Enable use of @disableressinvul: Disables your invulnerability time after being resurrected.",
+    "Enable use of @absorbpet: Absorbs a Loyal Pet, destroying it and storing its effect. The effect becomes active whenever you do not have a hatched Pet. Multiple absorbed pets do not stack.",
+    "Chance to Absorb Spirit + 20%"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4196,
+   "name": "Marin",
+   "drop": 1,
+   "desc": "Restore + 10% with Fruits\nMaximum Weight + 30",
+   "effects": [],
+   "special": [
+    "Restore + 10% with Fruits",
+    "Maximum Weight + 30"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4197,
+   "name": "Mastering",
+   "drop": 3,
+   "desc": "LUK + 4",
+   "effects": [
+    {
+     "b": "LUK+4"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 3
+  },
+  {
+   "id": 4198,
+   "name": "Maya Purple",
+   "drop": 3,
+   "desc": "Damage + 9% vs race Insect",
+   "effects": [],
+   "special": [
+    "Damage + 9% vs race Insect"
+   ],
+   "owned": true,
+   "tier": 3
+  },
+  {
+   "id": 4199,
+   "name": "Merman",
+   "drop": 1,
+   "desc": "SP Recovery + 15%",
+   "effects": [],
+   "special": [
+    "SP Recovery + 15%"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4200,
+   "name": "Megalith",
+   "drop": 1,
+   "desc": "MDEF + 2\nEffect added to Megalith rune: MDEF + 3",
+   "effects": [
+    {
+     "b": "MDEF+2"
+    }
+   ],
+   "special": [
+    "Effect added to Megalith rune: MDEF + 3"
+   ],
+   "owned": false,
+   "tier": 1
+  },
+  {
+   "id": 4201,
+   "name": "Majoruros",
+   "drop": 1,
+   "desc": "Restore + 30% with Meats\nMaximum Weight + 30\nEffect + 100% with Majoruros Rune",
+   "effects": [],
+   "special": [
+    "Restore + 30% with Meats",
+    "Maximum Weight + 30",
+    "Effect + 100% with Majoruros Rune"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4202,
+   "name": "Mao Guai",
+   "drop": 1,
+   "desc": "Damage + 6% vs property Ghost",
+   "effects": [],
+   "special": [
+    "Damage + 6% vs property Ghost"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4203,
+   "name": "Mutant Dragonoid",
+   "drop": 2,
+   "desc": "ATK + 1 for every 35 cards in your album on [all except hunter]\n[Hunter, Rogue]\nDamage + 40% with Claymore Trap, Blast Mine and Land Mine.\nShockwave Trap inflicts Silence for 30 seconds",
+   "effects": [
+    {
+     "b": "ATK+1",
+     "per": 35,
+     "album": true,
+     "except": [
+      "hunter"
+     ]
+    }
+   ],
+   "special": [
+    "Damage + 40% with Claymore Trap, Blast Mine and Land Mine.",
+    "Shockwave Trap inflicts Silence for 30 seconds"
+   ],
+   "owned": true,
+   "tier": 2
+  },
+  {
+   "id": 4204,
+   "name": "Mini Demon",
+   "drop": 1,
+   "desc": "EXP + 15% vs race Brute\n[Level 99]\nFor every 100 million Base EXP (Paragon Level), gain Maximum Weight + 5 (stacks up to 20 times)",
+   "effects": [],
+   "special": [
+    "EXP + 15% vs race Brute",
+    "[Level 99]",
+    "For every 100 million Base EXP (Paragon Level), gain Maximum Weight + 5 (stacks up to 20 times)"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4205,
+   "name": "Mimic",
+   "drop": 1,
+   "desc": "Enables use of Level 1 Identify",
+   "effects": [],
+   "special": [
+    "Enables use of Level 1 Identify"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4206,
+   "name": "Myst Case",
+   "drop": 1,
+   "desc": "Reduce Cast Delay by 5% on [all skills except Shield Boomerang]",
+   "effects": [],
+   "special": [
+    "Reduce Cast Delay by 5% on [all skills except Shield Boomerang]"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4207,
+   "name": "Mysteltainn",
+   "drop": 3,
+   "desc": "Resistance + 5% vs size Small",
+   "effects": [],
+   "special": [
+    "Resistance + 5% vs size Small"
+   ],
+   "owned": false,
+   "tier": 3
+  },
+  {
+   "id": 4208,
+   "name": "Miyabi Doll",
+   "drop": 1,
+   "desc": "Attack Speed + 2%\n[Priest, Sage, Wizard, Soul Linker]\nAGI + 6",
+   "effects": [
+    {
+     "b": "AGI+6",
+     "in": [
+      "priest",
+      "sage",
+      "wizard",
+      "soul linker"
+     ]
+    }
+   ],
+   "special": [
+    "Attack Speed + 2%"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4209,
+   "name": "Violy",
+   "drop": 1,
+   "desc": "Damage + 6% vs race Angel",
+   "effects": [],
+   "special": [
+    "Damage + 6% vs race Angel"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4210,
+   "name": "Wanderer",
+   "drop": 1,
+   "desc": "FLEE + 3\nCRIT + 10 while affected by Twohand Quicken, Spear Quicken, One-Hand Quicken, Adrenaline Rush, Full Adrenaline Rush or Assassin Cross of Sunset",
+   "effects": [
+    {
+     "b": "FLEE+3"
+    }
+   ],
+   "special": [
+    "CRIT + 10 while affected by Twohand Quicken, Spear Quicken, One-Hand Quicken, Adrenaline Rush, Full Adrenaline Rush or Assassin Cross of Sunset"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4211,
+   "name": "Vocal",
+   "drop": 3,
+   "desc": "DEX + 2",
+   "effects": [
+    {
+     "b": "DEX+2"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 3
+  },
+  {
+   "id": 4212,
+   "name": "Bongun",
+   "drop": 1,
+   "desc": "Resistance + 4% vs size Medium",
+   "effects": [],
+   "special": [
+    "Resistance + 4% vs size Medium"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4213,
+   "name": "Brilight",
+   "drop": 1,
+   "desc": "Effect + 100% with Brilight Rune.\nAuto Spell produces maximum learned skill level when NOT using with elemental bolts. Free Cast no longer reduces movement speed.",
+   "effects": [],
+   "special": [
+    "Effect + 100% with Brilight Rune.",
+    "Auto Spell produces maximum learned skill level when NOT using with elemental bolts. Free Cast no longer reduces movement speed."
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4214,
+   "name": "Bloody Murderer",
+   "drop": 1,
+   "desc": "CRIT + 7 vs race Insect",
+   "effects": [],
+   "special": [
+    "CRIT + 7 vs race Insect"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4215,
+   "name": "Blazer",
+   "drop": 1,
+   "desc": "Resistance + 5% vs race Demon",
+   "effects": [],
+   "special": [
+    "Resistance + 5% vs race Demon"
+   ],
+   "owned": false,
+   "tier": 1
+  },
+  {
+   "id": 4216,
+   "name": "Sasquatch",
+   "drop": 1,
+   "desc": "Restore + 2% * (item Weight) HP with healing items",
+   "effects": [],
+   "special": [
+    "Restore + 2% * (item Weight) HP with healing items"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4217,
+   "name": "Enchanted Peach Tree",
+   "drop": 1,
+   "desc": "Heal Effectiveness +10% when self-healing. Effect added to Enchanted Peach Tree Rune: Heal Effectiveness +10% when self-healing",
+   "effects": [],
+   "special": [
+    "Heal Effectiveness +10% when self-healing. Effect added to Enchanted Peach Tree Rune: Heal Effectiveness +10% when self-healing"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4218,
+   "name": "Succubus",
+   "drop": 1,
+   "desc": "Maximum HP + 150",
+   "effects": [
+    {
+     "b": "MaxHP+150"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4219,
+   "name": "Sage Worm",
+   "drop": 1,
+   "desc": "Effect: Duration 10% when applying Poison, Sleep, Stun, Blind, Silence and Stone Curse. This value works on non-MVP boss monsters, and for Blind this value works on MVPs.",
+   "effects": [],
+   "special": [
+    "Effect: Duration 10% when applying Poison, Sleep, Stun, Blind, Silence and Stone Curse. This value works on non-MVP boss monsters, and for Blind this value works on MVPs."
+   ],
+   "owned": false,
+   "tier": 1
+  },
+  {
+   "id": 4220,
+   "name": "Solider",
+   "drop": 1,
+   "desc": "DEF + 1",
+   "effects": [
+    {
+     "b": "DEF+1"
+    }
+   ],
+   "special": [],
+   "owned": false,
+   "tier": 1
+  },
+  {
+   "id": 4221,
+   "name": "Skeleton General",
+   "drop": 1,
+   "desc": "EXP + 15% vs race Insect\n[Level 99]\nFor every 100 million Base EXP (Paragon Level), gain Maximum Weight + 5 (stacks up to 20 times)",
+   "effects": [],
+   "special": [
+    "EXP + 15% vs race Insect",
+    "[Level 99]",
+    "For every 100 million Base EXP (Paragon Level), gain Maximum Weight + 5 (stacks up to 20 times)"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4222,
+   "name": "Skel Prisoner",
+   "drop": 1,
+   "desc": "Restore + 10% with Vegetables and Leaflets\nMaximum Weight + 30",
+   "effects": [],
+   "special": [
+    "Restore + 10% with Vegetables and Leaflets",
+    "Maximum Weight + 30"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4223,
+   "name": "Stalactic Golem",
+   "drop": 1,
+   "desc": "Resistance + 30% vs status Stun",
+   "effects": [],
+   "special": [
+    "Resistance + 30% vs status Stun"
+   ],
+   "owned": false,
+   "tier": 1
+  },
+  {
+   "id": 4224,
+   "name": "Stem Worm",
+   "drop": 1,
+   "desc": "Effect: Range + 1\n[when using Repeating Crossbow]\nRange + 4\n[Sage]\nRange + 1 for every 2 levels on Advanced Book while attacking with Books",
+   "effects": [],
+   "special": [
+    "Effect: Range + 1",
+    "[when using Repeating Crossbow]",
+    "Range + 4",
+    "Range + 1 for every 2 levels on Advanced Book while attacking with Books"
+   ],
+   "owned": false,
+   "tier": 1
+  },
+  {
+   "id": 4225,
+   "name": "Stone Shooter",
+   "drop": 1,
+   "desc": "HIT + 4",
+   "effects": [
+    {
+     "b": "HIT+4"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4226,
+   "name": "Sting",
+   "drop": 1,
+   "desc": "Effect added to the Blitz Beat, Claymore Traps, Blast Mine and Land Mine skills: Double scaling with INT. Auto Blitz Beat can be triggered with all weapon types and no longer shares damage with its targets.",
+   "effects": [],
+   "special": [
+    "Effect added to the Blitz Beat, Claymore Traps, Blast Mine and Land Mine skills: Double scaling with INT. Auto Blitz Beat can be triggered with all weapon types and no longer shares damage with its targets."
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4227,
+   "name": "Spring Rabbit",
+   "drop": 1,
+   "desc": "Effect + 10% with Kyrie Eleison that you cast. Effect + 30% with Angelus that you cast. When not under Priest Spirit, Damage + 100% and SP Cost + 100% with Holy Light",
+   "effects": [],
+   "special": [
+    "Effect + 10% with Kyrie Eleison that you cast. Effect + 30% with Angelus that you cast. When not under Priest Spirit, Damage + 100% and SP Cost + 100% with Holy Light"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4228,
+   "name": "Sleeper",
+   "drop": 1,
+   "desc": "FLEE + 3",
+   "effects": [
+    {
+     "b": "FLEE+3"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4229,
+   "name": "Tower Keeper",
+   "drop": 2,
+   "desc": "MATK + 2 (doubled with 2-handed staves) for every 30 cards in your album on [all except Assassin]\n[Assassin]\nPoison status that you deal ticks 40% faster",
+   "effects": [],
+   "special": [
+    "MATK + 2 (doubled with 2-handed staves) for every 30 cards in your album on [all except Assassin]",
+    "Poison status that you deal ticks 40% faster"
+   ],
+   "owned": true,
+   "tier": 2
+  },
+  {
+   "id": 4230,
+   "name": "Shinobi",
+   "drop": 1,
+   "desc": "CRIT + 2 on [all except Ninja]\n[Ninja, Rogue]\nDamage + 200% with Haze Slasher\nHaze Slasher can crit with CRIT + 50\n[Ninja]\nPerfect Dodge + 15\nDamage + 0.15% per card in your album with Throw Shuriken, Throw Kunai and Throw Zeny\nDamage + 50% with Final Strike\nThrow Shuriken can be autocast with the @nc command\nThrow Huuma Shuriken does 2/3 damage when used on multiple targets, instead of sharing\nCicada Skin Shed knockback reduced by 3 tiles (toggle on/off with @dk)\nMirror Image gains 1 extra charge",
+   "effects": [
+    {
+     "b": "CRIT+2",
+     "except": [
+      "ninja"
+     ]
+    },
+    {
+     "b": "PD+15",
+     "in": [
+      "ninja"
+     ]
+    }
+   ],
+   "special": [
+    "Damage + 200% with Haze Slasher",
+    "Haze Slasher can crit with CRIT + 50",
+    "Damage + 0.15% per card in your album with Throw Shuriken, Throw Kunai and Throw Zeny",
+    "Damage + 50% with Final Strike",
+    "Throw Shuriken can be autocast with the @nc command",
+    "Throw Huuma Shuriken does 2/3 damage when used on multiple targets, instead of sharing",
+    "Cicada Skin Shed knockback reduced by 3 tiles (toggle on/off with @dk)",
+    "Mirror Image gains 1 extra charge"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4231,
+   "name": "Mi Gao",
+   "drop": 1,
+   "desc": "Effect: Your unbreakable equipment are also unstrippable.\nEffect added on your target when you cast at least one Chemical Protection skill: DEF + 3\n[Alchemist]\nEnable use of Level 1 Berserk Pitcher",
+   "effects": [],
+   "special": [
+    "Effect: Your unbreakable equipment are also unstrippable.",
+    "Effect added on your target when you cast at least one Chemical Protection skill: DEF + 3",
+    "Enable use of Level 1 Berserk Pitcher"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4232,
+   "name": "Hermit Plant",
+   "drop": 1,
+   "desc": "Restore + 20% with Herbs\nMaximum Weight + 30",
+   "effects": [],
+   "special": [
+    "Restore + 20% with Herbs",
+    "Maximum Weight + 30"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4233,
+   "name": "Baby Leopard",
+   "drop": 1,
+   "desc": "LUK + 2",
+   "effects": [
+    {
+     "b": "LUK+2"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4234,
+   "name": "Anolian",
+   "drop": 1,
+   "desc": "DEX + 1",
+   "effects": [
+    {
+     "b": "DEX+1"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4235,
+   "name": "Christmas Cookie",
+   "drop": 1,
+   "desc": "EXP + 15% vs race Angel\n[Level 99]\nFor every 100 million Base EXP (Paragon Level), gain Maximum Weight + 5 (stacks up to 20 times)",
+   "effects": [],
+   "special": [
+    "EXP + 15% vs race Angel",
+    "[Level 99]",
+    "For every 100 million Base EXP (Paragon Level), gain Maximum Weight + 5 (stacks up to 20 times)"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4236,
+   "name": "Amon Ra",
+   "drop": 4,
+   "desc": "Damage + 9% vs property Neutral",
+   "effects": [],
+   "special": [
+    "Damage + 9% vs property Neutral"
+   ],
+   "owned": true,
+   "tier": 4
+  },
+  {
+   "id": 4237,
+   "name": "Owl Duke",
+   "drop": 1,
+   "desc": "Enables use of Level 5 Overcharge (Level 10 with Owl Baron Card)",
+   "effects": [],
+   "special": [
+    "Enables use of Level 5 Overcharge (Level 10 with Owl Baron Card)"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4238,
+   "name": "Owl Baron",
+   "drop": 1,
+   "desc": "Enables use of Level 5 Overcharge (Level 10 with Owl Duke Card)",
+   "effects": [],
+   "special": [
+    "Enables use of Level 5 Overcharge (Level 10 with Owl Duke Card)"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4239,
+   "name": "Iron Fist",
+   "drop": 3,
+   "desc": "EXP + 15% vs race Formless\n[Level 99]\nFor every 100 million Base EXP (Paragon Level), gain Maximum Weight + 5 (stacks up to 20 times)",
+   "effects": [],
+   "special": [
+    "EXP + 15% vs race Formless",
+    "[Level 99]",
+    "For every 100 million Base EXP (Paragon Level), gain Maximum Weight + 5 (stacks up to 20 times)"
+   ],
+   "owned": true,
+   "tier": 3
+  },
+  {
+   "id": 4240,
+   "name": "Arclouze",
+   "drop": 1,
+   "desc": "ATK + 4 on [all except Hunter, Taekwon, Star Gladiator, Rogue]\n[Hunter]\nDuration + 1.5% per skill level with the status effect of Skid Trap, Shockwave Trap, Flasher and Freezing Trap\n[Assassin]\nVenom Knife benefits from damage % cards and double attack based on your equipped weapon\n[Taekwon, Star Gladiator, Rogue]\nSP cost -1 with Flying Kick",
+   "effects": [
+    {
+     "b": "ATK+4",
+     "except": [
+      "hunter",
+      "taekwon",
+      "star gladiator",
+      "rogue"
+     ]
+    }
+   ],
+   "special": [
+    "Duration + 1.5% per skill level with the status effect of Skid Trap, Shockwave Trap, Flasher and Freezing Trap",
+    "Venom Knife benefits from damage % cards and double attack based on your equipped weapon",
+    "SP cost -1 with Flying Kick"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4241,
+   "name": "Arc Angeling",
+   "drop": 3,
+   "desc": "Damage + 20% with Holy Cross, Grand Cross, Magnus Exorcismus and Holy Light.\nEffect added to the 'Long Horn / Valkyrie Shield' combo: Resistance + 100% vs status Coma\nEffect added to the 'Angelic 5-piece' combo: Enable use of Level 10 Kyrie Eleyson",
+   "effects": [],
+   "special": [
+    "Damage + 20% with Holy Cross, Grand Cross, Magnus Exorcismus and Holy Light.",
+    "Effect added to the 'Long Horn / Valkyrie Shield' combo: Resistance + 100% vs status Coma",
+    "Effect added to the 'Angelic 5-piece' combo: Enable use of Level 10 Kyrie Eleyson"
+   ],
+   "owned": false,
+   "tier": 3
+  },
+  {
+   "id": 4242,
+   "name": "Apocalipse",
+   "drop": 1,
+   "desc": "Maximum HP + 150",
+   "effects": [
+    {
+     "b": "MaxHP+150"
+    }
+   ],
+   "special": [],
+   "owned": false,
+   "tier": 1
+  },
+  {
+   "id": 4243,
+   "name": "Antonio",
+   "drop": 0,
+   "desc": "Enables use of Level 5 Discount (Level 10 with Pirate Skel Card)",
+   "effects": [],
+   "special": [
+    "Enables use of Level 5 Discount (Level 10 with Pirate Skel Card)"
+   ],
+   "owned": true,
+   "tier": 0
+  },
+  {
+   "id": 4244,
+   "name": "Alarm",
+   "drop": 1,
+   "desc": "Effect: Spell Breaker has 100% chance against non-MVP boss monsters, and 30% chance against MVPs. Dispell removes Assumptio, and, against non-MVP Monsters, disables Power Up. Dispell no longer consumes gemstone\nItem Appraisal identifies all items at once",
+   "effects": [],
+   "special": [
+    "Effect: Spell Breaker has 100% chance against non-MVP boss monsters, and 30% chance against MVPs. Dispell removes Assumptio, and, against non-MVP Monsters, disables Power Up. Dispell no longer consumes gemstone",
+    "Item Appraisal identifies all items at once"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4245,
+   "name": "Am Mut",
+   "drop": 1,
+   "desc": "Effect added to the Acid Terror, Demonstration, Bio Cannibalize and Sphere Mine skills: 50% chance to not consume resources. \nVenom Splasher works against Boss monsters. Doubles equipment break chance with Acid Terror and Demonstration. Demonstration can be cast on top of your target. Bio Cannibalize summons cast skills twice as often and gain HIT + 1 for every point in base DEX of the caster. Bio Cannibalize, when cast at maximum summon count, warps all summons back to the caster with no item cost.",
+   "effects": [],
+   "special": [
+    "Effect added to the Acid Terror, Demonstration, Bio Cannibalize and Sphere Mine skills: 50% chance to not consume resources.",
+    "Venom Splasher works against Boss monsters. Doubles equipment break chance with Acid Terror and Demonstration. Demonstration can be cast on top of your target. Bio Cannibalize summons cast skills twice as often and gain HIT + 1 for every point in base DEX of the caster. Bio Cannibalize, when cast at maximum summon count, warps all summons back to the caster with no item cost."
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4246,
+   "name": "Assaulter",
+   "drop": 1,
+   "desc": "CRIT + 7 vs race DemiHuman",
+   "effects": [],
+   "special": [
+    "CRIT + 7 vs race DemiHuman"
+   ],
+   "owned": false,
+   "tier": 1
+  },
+  {
+   "id": 4247,
+   "name": "Aster",
+   "drop": 1,
+   "desc": "EXP + 15% vs race Insect\n[Level 99]\nFor every 100 million Base EXP (Paragon Level), gain Maximum Weight + 5 (stacks up to 20 times)",
+   "effects": [],
+   "special": [
+    "EXP + 15% vs race Insect",
+    "[Level 99]",
+    "For every 100 million Base EXP (Paragon Level), gain Maximum Weight + 5 (stacks up to 20 times)"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4248,
+   "name": "Ancient Mummy",
+   "drop": 1,
+   "desc": "Damage + 0.2% per card in your album with Heal",
+   "effects": [],
+   "special": [
+    "Damage + 0.2% per card in your album with Heal"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4249,
+   "name": "Ancient Worm",
+   "drop": 2,
+   "desc": "EXP + 15% vs race Demon\n[Level 99]\nFor every 100 million Base EXP (Paragon Level), gain Maximum Weight + 5 (stacks up to 20 times)",
+   "effects": [],
+   "special": [
+    "EXP + 15% vs race Demon",
+    "[Level 99]",
+    "For every 100 million Base EXP (Paragon Level), gain Maximum Weight + 5 (stacks up to 20 times)"
+   ],
+   "owned": true,
+   "tier": 2
+  },
+  {
+   "id": 4250,
+   "name": "Executioner",
+   "drop": 3,
+   "desc": "Resistance + 5% vs size Large",
+   "effects": [],
+   "special": [
+    "Resistance + 5% vs size Large"
+   ],
+   "owned": true,
+   "tier": 3
+  },
+  {
+   "id": 4251,
+   "name": "Elder",
+   "drop": 1,
+   "desc": "Effect: Duration 10% when applying Poison, Sleep, Stun, Blind, Silence and Stone Curse. This value works on non-MVP boss monsters, and for Blind this value works on MVPs.",
+   "effects": [],
+   "special": [
+    "Effect: Duration 10% when applying Poison, Sleep, Stun, Blind, Silence and Stone Curse. This value works on non-MVP boss monsters, and for Blind this value works on MVPs."
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4252,
+   "name": "Alligator",
+   "drop": 1,
+   "desc": "Resistance + 3% vs Long Range Attacks",
+   "effects": [],
+   "special": [
+    "Resistance + 3% vs Long Range Attacks"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4253,
+   "name": "Alice",
+   "drop": 1,
+   "desc": "Resistance + 3% vs Boss Monsters\n[when not wielding a Ranged Weapon or a Shield]\nResistance + 6% vs Boss Monsters",
+   "effects": [],
+   "special": [
+    "Resistance + 3% vs Boss Monsters",
+    "[when not wielding a Ranged Weapon or a Shield]",
+    "Resistance + 6% vs Boss Monsters"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4254,
+   "name": "Ogretooth",
+   "drop": 3,
+   "desc": "Resistance + 5% vs size Medium",
+   "effects": [],
+   "special": [
+    "Resistance + 5% vs size Medium"
+   ],
+   "owned": false,
+   "tier": 3
+  },
+  {
+   "id": 4255,
+   "name": "Orc Lady",
+   "drop": 1,
+   "desc": "Resistance + 5% vs race DemiHuman\nGain immunity to the Reverse Orcish status\n",
+   "effects": [],
+   "special": [
+    "Resistance + 5% vs race DemiHuman",
+    "Gain immunity to the Reverse Orcish status"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4256,
+   "name": "Orc Archer",
+   "drop": 1,
+   "desc": "Perfect Hit + 4",
+   "effects": [
+    {
+     "b": "PH+4"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4257,
+   "name": "Wild Rose",
+   "drop": 1,
+   "desc": "Perfect Dodge + 2",
+   "effects": [
+    {
+     "b": "PD+2"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4258,
+   "name": "Evil Nymph",
+   "drop": 1,
+   "desc": "Maximum SP + 15 on [all except Monk]\n[Monk]\nDamage + 1% with Investigate, Finger Offensive and Combo Finish",
+   "effects": [
+    {
+     "b": "MaxSP+15",
+     "except": [
+      "monk"
+     ]
+    }
+   ],
+   "special": [
+    "Damage + 1% with Investigate, Finger Offensive and Combo Finish"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4259,
+   "name": "Wooden Golem",
+   "drop": 1,
+   "desc": "Resistance +3% vs Close Range Attacks",
+   "effects": [],
+   "special": [
+    "Resistance +3% vs Close Range Attacks"
+   ],
+   "owned": false,
+   "tier": 1
+  },
+  {
+   "id": 4260,
+   "name": "Wootan Shooter",
+   "drop": 1,
+   "desc": "Damage + 3% with basic attacks",
+   "effects": [],
+   "special": [
+    "Damage + 3% with basic attacks"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4261,
+   "name": "Wootan Fighter",
+   "drop": 1,
+   "desc": "Damage + 3% with basic attacks",
+   "effects": [],
+   "special": [
+    "Damage + 3% with basic attacks"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4262,
+   "name": "Cloud Hermit",
+   "drop": 1,
+   "desc": "Damage + 15% with Lightning Bolt, Thunderstorm, Wind Blade and Lightning Jolt on [all except Assassin]\n[Assassin]\nATK + 1%",
+   "effects": [
+    {
+     "b": "ATK+1%",
+     "in": [
+      "assassin"
+     ]
+    }
+   ],
+   "special": [
+    "Damage + 15% with Lightning Bolt, Thunderstorm, Wind Blade and Lightning Jolt on [all except Assassin]"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4263,
+   "name": "Samurai Spector",
+   "drop": 4,
+   "desc": "FLEE + 1 for every 50 cards in your album",
+   "effects": [
+    {
+     "b": "FLEE+1",
+     "per": 50,
+     "album": true
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 4
+  },
+  {
+   "id": 4264,
+   "name": "Wind Ghost",
+   "drop": 1,
+   "desc": "Damage + 25% vs Boss monsters with skills Blitz Beat, Blast Mine, Claymore Trap, Venom Splasher, Napalm Beat, Fire Ball, Frost Diver, Frost Nova, Sightrasher and Fire Pillar",
+   "effects": [],
+   "special": [
+    "Damage + 25% vs Boss monsters with skills Blitz Beat, Blast Mine, Claymore Trap, Venom Splasher, Napalm Beat, Fire Ball, Frost Diver, Frost Nova, Sightrasher and Fire Pillar"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4265,
+   "name": "Jing Guai",
+   "drop": 1,
+   "desc": "Effect on [all except Star Gladiator]\nFor every 10 points in your LOWEST base stat, gain +1 all stats\n[If your LOWEST base stat is at least 50]\nEnable use of your full Skill tree\nDEX + 6\nINT + 12",
+   "effects": [],
+   "special": [
+    "For every 10 points in your LOWEST base stat, gain +1 all stats",
+    "[If your LOWEST base stat is at least 50]",
+    "Enable use of your full Skill tree",
+    "DEX + 6",
+    "INT + 12"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4266,
+   "name": "Eclipse",
+   "drop": 3,
+   "desc": "VIT + 2",
+   "effects": [
+    {
+     "b": "VIT+2"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 3
+  },
+  {
+   "id": 4267,
+   "name": "Explosion",
+   "drop": 1,
+   "desc": "Damage + 100% with Acid Terror, Demonstration, Bio Cannibalize, Sphere Mine and Venom Splasher",
+   "effects": [],
+   "special": [
+    "Damage + 100% with Acid Terror, Demonstration, Bio Cannibalize, Sphere Mine and Venom Splasher"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4268,
+   "name": "Injustice",
+   "drop": 1,
+   "desc": "Effect + 20% with the Fling skill and Strip/Break effects that you cause. Strip/Break effects have double Success Chance on Normal monsters, and double Duration on Boss monsters",
+   "effects": [],
+   "special": [
+    "Effect + 20% with the Fling skill and Strip/Break effects that you cause. Strip/Break effects have double Success Chance on Normal monsters, and double Duration on Boss monsters"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4269,
+   "name": "Incubus",
+   "drop": 1,
+   "desc": "Maximum SP + 15 on [all except Monk]\n[Monk]\nDamage + 1% with Investigate, Finger Offensive and Combo Finish",
+   "effects": [
+    {
+     "b": "MaxSP+15",
+     "except": [
+      "monk"
+     ]
+    }
+   ],
+   "special": [
+    "Damage + 1% with Investigate, Finger Offensive and Combo Finish"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4270,
+   "name": "Giant Spider",
+   "drop": 2,
+   "desc": "Resistance + 5% vs race Plant\nEffect added to the Giant Spider Rune: Chance increased to 12%. Poison status that you deal ticks 200% faster",
+   "effects": [],
+   "special": [
+    "Resistance + 5% vs race Plant",
+    "Effect added to the Giant Spider Rune: Chance increased to 12%. Poison status that you deal ticks 200% faster"
+   ],
+   "owned": true,
+   "tier": 2
+  },
+  {
+   "id": 4271,
+   "name": "Giant Hornet",
+   "drop": 2,
+   "desc": "Flee penalty starts at 4 enemies\nEffect added to Wind Property inside Violent Gale, unequipped left hand and to the Dustiness, Jakk, Marse, Alicel, Byorgue and Dokebi runes:\nFLEE + 10",
+   "effects": [],
+   "special": [
+    "Flee penalty starts at 4 enemies",
+    "Effect added to Wind Property inside Violent Gale, unequipped left hand and to the Dustiness, Jakk, Marse, Alicel, Byorgue and Dokebi runes:",
+    "FLEE + 10"
+   ],
+   "owned": true,
+   "tier": 2
+  },
+  {
+   "id": 4272,
+   "name": "Zhu Po Long",
+   "drop": 1,
+   "desc": "CRIT + 2",
+   "effects": [
+    {
+     "b": "CRIT+2"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4273,
+   "name": "Shell Fish",
+   "drop": 1,
+   "desc": "Vit penalty starts at 4 enemies\nEffect added to Water Property inside Deluge, Goibnes's Armor and the Anolian, Archdam, Baby Leopard, Cornutus, Clock, Geographer, Goat, Loli Ruri, Mineral, Peco Peco, Solider, Steel Chonchon, Swordfish, Waste Stove, Yellow Novus, Andre Egg, Aliot and Kapha runes:\nMaximum HP + 5%",
+   "effects": [],
+   "special": [
+    "Vit penalty starts at 4 enemies",
+    "Effect added to Water Property inside Deluge, Goibnes's Armor and the Anolian, Archdam, Baby Leopard, Cornutus, Clock, Geographer, Goat, Loli Ruri, Mineral, Peco Peco, Solider, Steel Chonchon, Swordfish, Waste Stove, Yellow Novus, Andre Egg, Aliot and Kapha runes:",
+    "Maximum HP + 5%"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4274,
+   "name": "Zombie Master",
+   "drop": 1,
+   "desc": "EXP + 15% vs race Undead\n[Level 99]\nFor every 100 million Base EXP (Paragon Level), gain Maximum Weight + 5 (stacks up to 20 times)",
+   "effects": [],
+   "special": [
+    "EXP + 15% vs race Undead",
+    "[Level 99]",
+    "For every 100 million Base EXP (Paragon Level), gain Maximum Weight + 5 (stacks up to 20 times)"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4275,
+   "name": "Zombie Prisoner",
+   "drop": 1,
+   "desc": "EXP + 15% vs race Undead\n[Level 99]\nFor every 100 million Base EXP (Paragon Level), gain Maximum Weight + 5 (stacks up to 20 times)",
+   "effects": [],
+   "special": [
+    "EXP + 15% vs race Undead",
+    "[Level 99]",
+    "For every 100 million Base EXP (Paragon Level), gain Maximum Weight + 5 (stacks up to 20 times)"
+   ],
+   "owned": false,
+   "tier": 1
+  },
+  {
+   "id": 4276,
+   "name": "Lord of the Dead",
+   "drop": 4,
+   "desc": "Effect: Gain a 9x9 aura around you that reduces enemy Skill Damage by 2.5% (enemies can stack this up to 12 times)",
+   "effects": [],
+   "special": [
+    "Effect: Gain a 9x9 aura around you that reduces enemy Skill Damage by 2.5% (enemies can stack this up to 12 times)"
+   ],
+   "owned": true,
+   "tier": 4
+  },
+  {
+   "id": 4277,
+   "name": "Zealotus",
+   "drop": 3,
+   "desc": "Effect added to Songs/Dances:\nIncrease walking speed. When using Musical Strike or Throw Arrow, 100% chance to receive the effect of the Song/Dance that you're performing for 20 seconds. Adaptation to Circunstances is no longer put on cooldown when starting to perform. Frost Joker and Scream can be cast when performing, have instant effect and no longer affects players.\nEffect added to the Green Ferus rune combo:\nDamage + 25% with Musical Strike and Throw Arrow",
+   "effects": [],
+   "special": [
+    "Effect added to Songs/Dances:",
+    "Increase walking speed. When using Musical Strike or Throw Arrow, 100% chance to receive the effect of the Song/Dance that you're performing for 20 seconds. Adaptation to Circunstances is no longer put on cooldown when starting to perform. Frost Joker and Scream can be cast when performing, have instant effect and no longer affects players.",
+    "Effect added to the Green Ferus rune combo:",
+    "Damage + 25% with Musical Strike and Throw Arrow"
+   ],
+   "owned": false,
+   "tier": 3
+  },
+  {
+   "id": 4278,
+   "name": "Gibbet",
+   "drop": 1,
+   "desc": "MDEF + 2\nEffect added to Gibbet rune: MDEF + 3",
+   "effects": [
+    {
+     "b": "MDEF+2"
+    }
+   ],
+   "special": [
+    "Effect added to Gibbet rune: MDEF + 3"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4279,
+   "name": "Earth Deleter",
+   "drop": 1,
+   "desc": "Resistance + 5% vs race Dragon",
+   "effects": [],
+   "special": [
+    "Resistance + 5% vs race Dragon"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4280,
+   "name": "Geographer",
+   "drop": 1,
+   "desc": "Heal Effectiveness + 3%\nEffect added to Bio Cannibalize: geographers can cast heal when in attacking state, and gain Heal Effectiveness + 1% for every point in base INT of the caster",
+   "effects": [],
+   "special": [
+    "Heal Effectiveness + 3%",
+    "Effect added to Bio Cannibalize: geographers can cast heal when in attacking state, and gain Heal Effectiveness + 1% for every point in base INT of the caster"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4281,
+   "name": "Zipper Bear",
+   "drop": 1,
+   "desc": "Effect added to the Impositio Manus skill, Star Crumbs on forged weapons and the Zipper Bear, Hillslion, Golem, Mummy, Howard Alt-Eisen and Archer Skeleton runes (right hand only):\nDamage + 5% with basic attacks and skills Chain Action, Triple Attack, Chain Combo, Combo Finish and combo-chained Asura Strike",
+   "effects": [],
+   "special": [
+    "Effect added to the Impositio Manus skill, Star Crumbs on forged weapons and the Zipper Bear, Hillslion, Golem, Mummy, Howard Alt-Eisen and Archer Skeleton runes (right hand only):",
+    "Damage + 5% with basic attacks and skills Chain Action, Triple Attack, Chain Combo, Combo Finish and combo-chained Asura Strike"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4282,
+   "name": "Tengu",
+   "drop": 1,
+   "desc": "Resistance +3% vs Close Range Attacks",
+   "effects": [],
+   "special": [
+    "Resistance +3% vs Close Range Attacks"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4283,
+   "name": "Greatest General",
+   "drop": 1,
+   "desc": "MATK + 15 on [all except Assassin]\nEffect added to Greatest General Rune: Triples the rate at which call spirits activates\n[Assassin]\nPoison status that you deal ticks 40% faster",
+   "effects": [
+    {
+     "b": "MATK+15",
+     "except": [
+      "assassin"
+     ]
+    }
+   ],
+   "special": [
+    "Effect added to Greatest General Rune: Triples the rate at which call spirits activates",
+    "Poison status that you deal ticks 40% faster"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4284,
+   "name": "Chepet",
+   "drop": 3,
+   "desc": "Heal Effectiveness + 3%",
+   "effects": [],
+   "special": [
+    "Heal Effectiveness + 3%"
+   ],
+   "owned": true,
+   "tier": 3
+  },
+  {
+   "id": 4285,
+   "name": "Choco",
+   "drop": 2,
+   "desc": "Perfect Dodge + 2\n[Dual Outfits]\nAll stats + 1 for every 100 cards in your album",
+   "effects": [
+    {
+     "b": "PD+2"
+    },
+    {
+     "b": "STR+1",
+     "per": 100,
+     "album": true,
+     "dual": true
+    },
+    {
+     "b": "AGI+1",
+     "per": 100,
+     "album": true,
+     "dual": true
+    },
+    {
+     "b": "VIT+1",
+     "per": 100,
+     "album": true,
+     "dual": true
+    },
+    {
+     "b": "INT+1",
+     "per": 100,
+     "album": true,
+     "dual": true
+    },
+    {
+     "b": "DEX+1",
+     "per": 100,
+     "album": true,
+     "dual": true
+    },
+    {
+     "b": "LUK+1",
+     "per": 100,
+     "album": true,
+     "dual": true
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 2
+  },
+  {
+   "id": 4286,
+   "name": "Karakasa",
+   "drop": 1,
+   "desc": "Effect + 40% with Fortune's Kiss and A Whistle that you cast. Effect added to Humming that you cast: adds Perfect Hit equal to added HIT",
+   "effects": [],
+   "special": [
+    "Effect + 40% with Fortune's Kiss and A Whistle that you cast. Effect added to Humming that you cast: adds Perfect Hit equal to added HIT"
+   ],
+   "owned": false,
+   "tier": 1
+  },
+  {
+   "id": 4287,
+   "name": "Kapha",
+   "drop": 1,
+   "desc": "MDEF + 2\nEffect added to Kapha rune: MDEF + 3",
+   "effects": [
+    {
+     "b": "MDEF+2"
+    }
+   ],
+   "special": [
+    "Effect added to Kapha rune: MDEF + 3"
+   ],
+   "owned": false,
+   "tier": 1
+  },
+  {
+   "id": 4288,
+   "name": "Carat",
+   "drop": 1,
+   "desc": "INT + 1 on [all except Assassin]\n[Assassin]\nATK + 1%",
+   "effects": [
+    {
+     "b": "INT+1",
+     "except": [
+      "assassin"
+     ]
+    },
+    {
+     "b": "ATK+1%",
+     "in": [
+      "assassin"
+     ]
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4289,
+   "name": "Caterpillar",
+   "drop": 1,
+   "desc": "EXP + 15% vs race Plant\n[Level 99]\nFor every 100 million Base EXP (Paragon Level), gain Maximum Weight + 5 (stacks up to 20 times)",
+   "effects": [],
+   "special": [
+    "EXP + 15% vs race Plant",
+    "[Level 99]",
+    "For every 100 million Base EXP (Paragon Level), gain Maximum Weight + 5 (stacks up to 20 times)"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4290,
+   "name": "Cat O' Nine Tails",
+   "drop": 3,
+   "desc": "Damage + 9% vs race Demon",
+   "effects": [],
+   "special": [
+    "Damage + 9% vs race Demon"
+   ],
+   "owned": true,
+   "tier": 3
+  },
+  {
+   "id": 4291,
+   "name": "Kobold Leader",
+   "drop": 3,
+   "desc": "Effect: Every 5 Base AGI, MATK + 2",
+   "effects": [
+    {
+     "b": "MATK+2",
+     "per": 5,
+     "stat": "AGI"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 3
+  },
+  {
+   "id": 4292,
+   "name": "Kobold Archer",
+   "drop": 1,
+   "desc": "CRIT + 7 vs race Plant",
+   "effects": [],
+   "special": [
+    "CRIT + 7 vs race Plant"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4293,
+   "name": "Cookie",
+   "drop": 1,
+   "desc": "LUK + 2",
+   "effects": [
+    {
+     "b": "LUK+2"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4294,
+   "name": "Quve",
+   "drop": 1,
+   "desc": "Maximum SP + 15 on [all except Monk]\n[Monk]\nDamage + 1% with Investigate, Finger Offensive and Combo Finish",
+   "effects": [
+    {
+     "b": "MaxSP+15",
+     "except": [
+      "monk"
+     ]
+    }
+   ],
+   "special": [
+    "Damage + 1% with Investigate, Finger Offensive and Combo Finish"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4295,
+   "name": "Kraben",
+   "drop": 1,
+   "desc": "Restore + 20% with Juices\nMaximum Weight + 30\nEffect added to Kraben Rune: Chance increased to 12%. Reapplying Blind refreshes its duration.\n[Monk]\nCall Spirits summons an additional Spirit Sphere",
+   "effects": [],
+   "special": [
+    "Restore + 20% with Juices",
+    "Maximum Weight + 30",
+    "Effect added to Kraben Rune: Chance increased to 12%. Reapplying Blind refreshes its duration.",
+    "Call Spirits summons an additional Spirit Sphere"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4296,
+   "name": "Cramp",
+   "drop": 1,
+   "desc": "Damage + 25% with Poison property physical attacks",
+   "effects": [],
+   "special": [
+    "Damage + 25% with Poison property physical attacks"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4297,
+   "name": "Cruiser",
+   "drop": 1,
+   "desc": "CRIT + 7 vs race Brute",
+   "effects": [],
+   "special": [
+    "CRIT + 7 vs race Brute"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4298,
+   "name": "Creamy Fear",
+   "drop": 1,
+   "desc": "Enables use of Level 1 Teleport (Level 2 with Creamy Card)",
+   "effects": [],
+   "special": [
+    "Enables use of Level 1 Teleport (Level 2 with Creamy Card)"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4299,
+   "name": "Clock",
+   "drop": 1,
+   "desc": "Resistance + 5% vs race Formless",
+   "effects": [],
+   "special": [
+    "Resistance + 5% vs race Formless"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4300,
+   "name": "Chimera",
+   "drop": 3,
+   "desc": "Damage + 9% vs race Brute",
+   "effects": [],
+   "special": [
+    "Damage + 9% vs race Brute"
+   ],
+   "owned": false,
+   "tier": 3
+  },
+  {
+   "id": 4301,
+   "name": "Killer Mantis",
+   "drop": 2,
+   "desc": "Restore + 20% with Herbs\nMaximum Weight + 30",
+   "effects": [],
+   "special": [
+    "Restore + 20% with Herbs",
+    "Maximum Weight + 30"
+   ],
+   "owned": true,
+   "tier": 2
+  },
+  {
+   "id": 4302,
+   "name": "Tao Gunka",
+   "drop": 4,
+   "desc": "Maximum HP + 1% for every 50 cards in your album",
+   "effects": [
+    {
+     "b": "MaxHP+1%",
+     "per": 50,
+     "album": true
+    }
+   ],
+   "special": [],
+   "owned": false,
+   "tier": 4
+  },
+  {
+   "id": 4303,
+   "name": "Giant Whisper",
+   "drop": 2,
+   "desc": "Resistance + 9% vs property Ghost\n[Dual Outfits]\nSP cost -5% with Platinum Skills for every 50 cards in your album",
+   "effects": [],
+   "special": [
+    "Resistance + 9% vs property Ghost",
+    "SP cost -5% with Platinum Skills for every 50 cards in your album"
+   ],
+   "owned": true,
+   "tier": 2
+  },
+  {
+   "id": 4304,
+   "name": "Tamruan",
+   "drop": 1,
+   "desc": "Damage + 3% with all Skills, except Double Strafe, Asura Strike, Storm Gust, Bowling Bash and Shield Boomerang\nDamage +40% with Chain Combo and Combo Finish\n-50% SP Cost for 30 seconds after using Combo Finish\nCombo Finish no longer consumes spheres",
+   "effects": [],
+   "special": [
+    "Damage + 3% with all Skills, except Double Strafe, Asura Strike, Storm Gust, Bowling Bash and Shield Boomerang",
+    "Damage +40% with Chain Combo and Combo Finish",
+    "-50% SP Cost for 30 seconds after using Combo Finish",
+    "Combo Finish no longer consumes spheres"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4305,
+   "name": "Turtle General",
+   "drop": 4,
+   "desc": "Effect on [all except Star Gladiator]\nDamage + 10% with basic attacks against MVPs",
+   "effects": [],
+   "special": [
+    "Damage + 10% with basic attacks against MVPs"
+   ],
+   "owned": false,
+   "tier": 4
+  },
+  {
+   "id": 4306,
+   "name": "Toad",
+   "drop": 3,
+   "desc": "INT + 2 on [all except Assassin]\n[Assassin]\nATK + 2%",
+   "effects": [
+    {
+     "b": "INT+2",
+     "except": [
+      "assassin"
+     ]
+    },
+    {
+     "b": "ATK+2%",
+     "in": [
+      "assassin"
+     ]
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 3
+  },
+  {
+   "id": 4307,
+   "name": "Beetle King",
+   "drop": 1,
+   "desc": "Restore + 10% with Fruits\nMaximum Weight + 30",
+   "effects": [],
+   "special": [
+    "Restore + 10% with Fruits",
+    "Maximum Weight + 30"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4308,
+   "name": "Tri Joint",
+   "drop": 1,
+   "desc": "EXP + 15% vs race Formless\n[Level 99]\nFor every 100 million Base EXP (Paragon Level), gain Maximum Weight + 5 (stacks up to 20 times)",
+   "effects": [],
+   "special": [
+    "EXP + 15% vs race Formless",
+    "[Level 99]",
+    "For every 100 million Base EXP (Paragon Level), gain Maximum Weight + 5 (stacks up to 20 times)"
+   ],
+   "owned": false,
+   "tier": 1
+  },
+  {
+   "id": 4309,
+   "name": "Parasite",
+   "drop": 1,
+   "desc": "Resistance + 3% vs property Neutral\nEffect + 100% with Parasite rune",
+   "effects": [],
+   "special": [
+    "Resistance + 3% vs property Neutral",
+    "Effect + 100% with Parasite rune"
+   ],
+   "owned": false,
+   "tier": 1
+  },
+  {
+   "id": 4310,
+   "name": "Panzer Goblin",
+   "drop": 3,
+   "desc": "CRIT + 7 vs race Demon",
+   "effects": [],
+   "special": [
+    "CRIT + 7 vs race Demon"
+   ],
+   "owned": false,
+   "tier": 3
+  },
+  {
+   "id": 4311,
+   "name": "Permeter",
+   "drop": 1,
+   "desc": "Heal Effectiveness + 3%\nPotion Pitcher works on mercenaries",
+   "effects": [],
+   "special": [
+    "Heal Effectiveness + 3%",
+    "Potion Pitcher works on mercenaries"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4312,
+   "name": "Fur Seal",
+   "drop": 1,
+   "desc": "HIT + 4\n[Rogue]\nEnables use of Level 1 Preserve",
+   "effects": [
+    {
+     "b": "HIT+4"
+    }
+   ],
+   "special": [
+    "Enables use of Level 1 Preserve"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4313,
+   "name": "Punk",
+   "drop": 1,
+   "desc": "Maximum SP + 15 on [all except Monk]\n[Monk]\nDamage + 1% with Investigate, Finger Offensive and Combo Finish",
+   "effects": [
+    {
+     "b": "MaxSP+15",
+     "except": [
+      "monk"
+     ]
+    }
+   ],
+   "special": [
+    "Damage + 1% with Investigate, Finger Offensive and Combo Finish"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4314,
+   "name": "Penomena",
+   "drop": 1,
+   "desc": "Resistance + 5% vs race Formless",
+   "effects": [],
+   "special": [
+    "Resistance + 5% vs race Formless"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4315,
+   "name": "Pest",
+   "drop": 1,
+   "desc": "Maximum SP + 15 on [all except Monk]\n[Monk]\nDamage + 1% with Investigate, Finger Offensive and Combo Finish",
+   "effects": [
+    {
+     "b": "MaxSP+15",
+     "except": [
+      "monk"
+     ]
+    }
+   ],
+   "special": [
+    "Damage + 1% with Investigate, Finger Offensive and Combo Finish"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4316,
+   "name": "False Angel",
+   "drop": 1,
+   "desc": "Effect on [Priest, Super Novice]\nBlessing, Increase AGI and Cure affect all members when self cast\nSlow Poison works vs status Bleeding",
+   "effects": [],
+   "special": [
+    "Blessing, Increase AGI and Cure affect all members when self cast",
+    "Slow Poison works vs status Bleeding"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4317,
+   "name": "Mobster",
+   "drop": 2,
+   "desc": "Effect added to the Impositio Manus skill, Star Crumbs on forged weapons and the Soldier Skeleton, Drosera, Assaulter, Cruiser, Bloody Murderer, Dullahan, Goblin Archer, Goblin Steamrider, Kobold Archer, Panzer Goblin, Rotar Zairo and Fur Seal runes (right hand only):\nCRIT + 3",
+   "effects": [],
+   "special": [
+    "Effect added to the Impositio Manus skill, Star Crumbs on forged weapons and the Soldier Skeleton, Drosera, Assaulter, Cruiser, Bloody Murderer, Dullahan, Goblin Archer, Goblin Steamrider, Kobold Archer, Panzer Goblin, Rotar Zairo and Fur Seal runes (right hand only):",
+    "CRIT + 3"
+   ],
+   "owned": true,
+   "tier": 2
+  },
+  {
+   "id": 4318,
+   "name": "Stormy Knight",
+   "drop": 4,
+   "desc": "Damage + 9% vs property Water",
+   "effects": [],
+   "special": [
+    "Damage + 9% vs property Water"
+   ],
+   "owned": true,
+   "tier": 4
+  },
+  {
+   "id": 4319,
+   "name": "Freezer",
+   "drop": 1,
+   "desc": "Maximum HP + 150",
+   "effects": [
+    {
+     "b": "MaxHP+150"
+    }
+   ],
+   "special": [],
+   "owned": false,
+   "tier": 1
+  },
+  {
+   "id": 4320,
+   "name": "Bloody Knight",
+   "drop": 3,
+   "desc": "Damage + 9% vs race DemiHuman",
+   "effects": [],
+   "special": [
+    "Damage + 9% vs race DemiHuman"
+   ],
+   "owned": false,
+   "tier": 3
+  },
+  {
+   "id": 4321,
+   "name": "Hylozoist",
+   "drop": 1,
+   "desc": "[except when under effect of Poem of Bragi]\nReduce Cast Time by 5%",
+   "effects": [],
+   "special": [
+    "[except when under effect of Poem of Bragi]",
+    "Reduce Cast Time by 5%"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4322,
+   "name": "High Orc",
+   "drop": 1,
+   "desc": "Restore + 30% with Meats\nMaximum Weight + 30",
+   "effects": [],
+   "special": [
+    "Restore + 30% with Meats",
+    "Maximum Weight + 30"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4323,
+   "name": "Hatii Bebe",
+   "drop": 3,
+   "desc": "Damage + 130% and Cast Time - 80% with Frost Nova.\nSuccess chance with Freeze multiplied by 1.25",
+   "effects": [],
+   "special": [
+    "Damage + 130% and Cast Time - 80% with Frost Nova.",
+    "Success chance with Freeze multiplied by 1.25"
+   ],
+   "owned": true,
+   "tier": 3
+  },
+  {
+   "id": 4324,
+   "name": "Hatii",
+   "drop": 4,
+   "desc": "Damage + 9% vs property Fire",
+   "effects": [],
+   "special": [
+    "Damage + 9% vs property Fire"
+   ],
+   "owned": true,
+   "tier": 4
+  },
+  {
+   "id": 4325,
+   "name": "Harpy",
+   "drop": 1,
+   "desc": "Resistance + 3% vs property Neutral",
+   "effects": [],
+   "special": [
+    "Resistance + 3% vs property Neutral"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4326,
+   "name": "Sea-Otter",
+   "drop": 1,
+   "desc": "Restore + 15% with Sea Food\nMaximum Weight + 30",
+   "effects": [],
+   "special": [
+    "Restore + 15% with Sea Food",
+    "Maximum Weight + 30"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4327,
+   "name": "Bloody Butterfly",
+   "drop": 1,
+   "desc": "Damage + 0.1% per card in your album with Blitz Beat, Land Mine, Blast Mine, Claymore Trap and Freezing Trap",
+   "effects": [],
+   "special": [
+    "Damage + 0.1% per card in your album with Blitz Beat, Land Mine, Blast Mine, Claymore Trap and Freezing Trap"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4328,
+   "name": "Yao Jun",
+   "drop": 1,
+   "desc": "Resistance + 4% vs size Large",
+   "effects": [],
+   "special": [
+    "Resistance + 4% vs size Large"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4329,
+   "name": "Phendark",
+   "drop": 1,
+   "desc": "EXP + 15% vs race DemiHuman\n[Level 99]\nFor every 100 million Base EXP (Paragon Level), gain Maximum Weight + 5 (stacks up to 20 times)",
+   "effects": [],
+   "special": [
+    "EXP + 15% vs race DemiHuman",
+    "[Level 99]",
+    "For every 100 million Base EXP (Paragon Level), gain Maximum Weight + 5 (stacks up to 20 times)"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4330,
+   "name": "Evil Snake Lord",
+   "drop": 4,
+   "desc": "Effect added: Double Attack, Triple Attack and Chain Action can CRIT, but when that happens, total damage is reduced by 15%",
+   "effects": [],
+   "special": [
+    "Effect added: Double Attack, Triple Attack and Chain Action can CRIT, but when that happens, total damage is reduced by 15%"
+   ],
+   "owned": true,
+   "tier": 4
+  },
+  {
+   "id": 4331,
+   "name": "Heater",
+   "drop": 1,
+   "desc": "Perfect Dodge + 2",
+   "effects": [
+    {
+     "b": "PD+2"
+    }
+   ],
+   "special": [],
+   "owned": false,
+   "tier": 1
+  },
+  {
+   "id": 4332,
+   "name": "Waste Stove",
+   "drop": 1,
+   "desc": "MATK + 15 on [all except Assassin]\n[Assassin]\nPoison status that you deal ticks 40% faster\n[Blacksmith]\nPower Thrust and Weapon Perfection duration increased to 150s",
+   "effects": [
+    {
+     "b": "MATK+15",
+     "except": [
+      "assassin"
+     ]
+    }
+   ],
+   "special": [
+    "Poison status that you deal ticks 40% faster",
+    "Power Thrust and Weapon Perfection duration increased to 150s"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4333,
+   "name": "Venomous",
+   "drop": 2,
+   "desc": "Restore + 10% with Vegetables and Leaflets\nMaximum Weight + 30",
+   "effects": [],
+   "special": [
+    "Restore + 10% with Vegetables and Leaflets",
+    "Maximum Weight + 30"
+   ],
+   "owned": true,
+   "tier": 2
+  },
+  {
+   "id": 4334,
+   "name": "Noxious",
+   "drop": 1,
+   "desc": "Resistance + 4% vs Long Range Attacks",
+   "effects": [],
+   "special": [
+    "Resistance + 4% vs Long Range Attacks"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4335,
+   "name": "Pitman",
+   "drop": 1,
+   "desc": "Damage + 20% with Earth Spike and Heaven's Drive on [all except Assassin]\nCart Revolution counts cart as max weight\n[Assassin]\nATK + 1%",
+   "effects": [
+    {
+     "b": "ATK+1%",
+     "in": [
+      "assassin"
+     ]
+    }
+   ],
+   "special": [
+    "Damage + 20% with Earth Spike and Heaven's Drive on [all except Assassin]",
+    "Cart Revolution counts cart as max weight"
+   ],
+   "owned": false,
+   "tier": 1
+  },
+  {
+   "id": 4336,
+   "name": "Ungoliant",
+   "drop": 3,
+   "desc": "Resistance + 30% vs status Bleeding",
+   "effects": [],
+   "special": [
+    "Resistance + 30% vs status Bleeding"
+   ],
+   "owned": true,
+   "tier": 3
+  },
+  {
+   "id": 4337,
+   "name": "Porcellio",
+   "drop": 1,
+   "desc": "ATK + 4 on [all except Hunter, Taekwon, Star Gladiator, Rogue]\n[Hunter]\nDuration + 1.5% per skill level with the status effect of Skid Trap, Shockwave Trap, Flasher and Freezing Trap\n[Taekwon, Star Gladiator, Rogue]\nSP cost -1 with Flying Kick",
+   "effects": [
+    {
+     "b": "ATK+4",
+     "except": [
+      "hunter",
+      "taekwon",
+      "star gladiator",
+      "rogue"
+     ]
+    }
+   ],
+   "special": [
+    "Duration + 1.5% per skill level with the status effect of Skid Trap, Shockwave Trap, Flasher and Freezing Trap",
+    "SP cost -1 with Flying Kick"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4338,
+   "name": "Obsidian",
+   "drop": 1,
+   "desc": "Damage + 20% with Earth Spike and Heaven's Drive on [all except Assassin]\n[Assassin]\nATK + 1%",
+   "effects": [
+    {
+     "b": "ATK+1%",
+     "in": [
+      "assassin"
+     ]
+    }
+   ],
+   "special": [
+    "Damage + 20% with Earth Spike and Heaven's Drive on [all except Assassin]"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4339,
+   "name": "Mineral",
+   "drop": 1,
+   "desc": "DEF + 1",
+   "effects": [
+    {
+     "b": "DEF+1"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4340,
+   "name": "Teddy Bear",
+   "drop": 1,
+   "desc": "Resistance + 5% vs race Undead",
+   "effects": [],
+   "special": [
+    "Resistance + 5% vs race Undead"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4341,
+   "name": "Metaling",
+   "drop": 1,
+   "desc": "HIT + 4",
+   "effects": [
+    {
+     "b": "HIT+4"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4342,
+   "name": "RSX-0806",
+   "drop": 4,
+   "desc": "Effect: 20% chance to avoid being knocked back. Halves the resistance loss from Strong Shield.",
+   "effects": [],
+   "special": [
+    "Effect: 20% chance to avoid being knocked back. Halves the resistance loss from Strong Shield."
+   ],
+   "owned": false,
+   "tier": 4
+  },
+  {
+   "id": 4343,
+   "name": "Holden",
+   "drop": 1,
+   "desc": "LUK + 2",
+   "effects": [
+    {
+     "b": "LUK+2"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4344,
+   "name": "Anopheles",
+   "drop": 1,
+   "desc": "Reset Stone and Neuralizer are not consumed on use",
+   "effects": [],
+   "special": [
+    "Reset Stone and Neuralizer are not consumed on use"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4345,
+   "name": "Hill Wind",
+   "drop": 1,
+   "desc": "Damage + 5% with Jupitel Thunder and Lord of Vermillion.\nEffect added to the Hill Wind Rune (right hand only): Damage + 5% with Lightning Bolt and Lord of Vermillion",
+   "effects": [],
+   "special": [
+    "Damage + 5% with Jupitel Thunder and Lord of Vermillion.",
+    "Effect added to the Hill Wind Rune (right hand only): Damage + 5% with Lightning Bolt and Lord of Vermillion"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4346,
+   "name": "Egnigem Cenia",
+   "drop": 1,
+   "desc": "VIT + 1\n[Swordsman]\nVIT + 2",
+   "effects": [
+    {
+     "b": "VIT+1",
+     "except": [
+      "swordman"
+     ]
+    },
+    {
+     "b": "VIT+2",
+     "in": [
+      "swordman"
+     ]
+    }
+   ],
+   "special": [],
+   "owned": false,
+   "tier": 1
+  },
+  {
+   "id": 4347,
+   "name": "Armeyer Dinze",
+   "drop": 1,
+   "desc": "STR + 1\n[Merchant]\nSTR + 2",
+   "effects": [
+    {
+     "b": "STR+1",
+     "except": [
+      "merchant"
+     ]
+    },
+    {
+     "b": "STR+2",
+     "in": [
+      "merchant"
+     ]
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4348,
+   "name": "Wickebine Tres",
+   "drop": 1,
+   "desc": "AGI + 1\n[Thief]\nAGI + 2",
+   "effects": [
+    {
+     "b": "AGI+1",
+     "except": [
+      "thief"
+     ]
+    },
+    {
+     "b": "AGI+2",
+     "in": [
+      "thief"
+     ]
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4349,
+   "name": "Errende Ebecee",
+   "drop": 1,
+   "desc": "LUK + 2\n[Acolyte]\nLUK + 4",
+   "effects": [
+    {
+     "b": "LUK+2",
+     "except": [
+      "acolyte"
+     ]
+    },
+    {
+     "b": "LUK+4",
+     "in": [
+      "acolyte"
+     ]
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4350,
+   "name": "Laurell Weinder",
+   "drop": 1,
+   "desc": "INT + 1 on [all except Assassin]\nEffect added to the Laurell Weinder Rune (right hand only): Damage + 15% with Frost Diver, and + 22% with Frost Nova\n[Assassin]\nATK + 1%\n[Mage]\nINT + 2",
+   "effects": [
+    {
+     "b": "INT+1",
+     "except": [
+      "assassin",
+      "mage"
+     ]
+    },
+    {
+     "b": "ATK+1%",
+     "in": [
+      "assassin"
+     ]
+    },
+    {
+     "b": "INT+2",
+     "in": [
+      "mage"
+     ]
+    }
+   ],
+   "special": [
+    "Effect added to the Laurell Weinder Rune (right hand only): Damage + 15% with Frost Diver, and + 22% with Frost Nova"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4351,
+   "name": "Kavach Icarus",
+   "drop": 1,
+   "desc": "DEX + 1\n[Archer]\nDEX + 2",
+   "effects": [
+    {
+     "b": "DEX+1",
+     "except": [
+      "archer"
+     ]
+    },
+    {
+     "b": "DEX+2",
+     "in": [
+      "archer"
+     ]
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4352,
+   "name": "Boss Egnigem",
+   "drop": 4,
+   "desc": "Effect on [all except Star Gladiator]\nFor every nearby party member (including yourself): Melee damage + 1% and Damage + 1% with basic attacks",
+   "effects": [],
+   "special": [
+    "For every nearby party member (including yourself): Melee damage + 1% and Damage + 1% with basic attacks"
+   ],
+   "owned": false,
+   "tier": 4
+  },
+  {
+   "id": 4353,
+   "name": "Remover",
+   "drop": 1,
+   "desc": "Maximum HP + 150",
+   "effects": [
+    {
+     "b": "MaxHP+150"
+    }
+   ],
+   "special": [],
+   "owned": false,
+   "tier": 1
+  },
+  {
+   "id": 4354,
+   "name": "Gemini-S58",
+   "drop": 2,
+   "desc": "Damage + 9% vs race Formless",
+   "effects": [],
+   "special": [
+    "Damage + 9% vs race Formless"
+   ],
+   "owned": false,
+   "tier": 2
+  },
+  {
+   "id": 4355,
+   "name": "Gremlin",
+   "drop": 1,
+   "desc": "Effect: Auto Counter is applicable on a 360 degree angle. Poison React's Envenom counter is applied twice and does not consume charges against summoned monsters. Magic Rod no longer breaks on move, the duration is increased by 300% and reflects damage equal to 50 times (+0.2% per card in your album) your equip-based MDEF. Blade Stop works on non-MVP boss monsters with half the duration.",
+   "effects": [],
+   "special": [
+    "Effect: Auto Counter is applicable on a 360 degree angle. Poison React's Envenom counter is applied twice and does not consume charges against summoned monsters. Magic Rod no longer breaks on move, the duration is increased by 300% and reflects damage equal to 50 times (+0.2% per card in your album) your equip-based MDEF. Blade Stop works on non-MVP boss monsters with half the duration."
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4356,
+   "name": "Beholder",
+   "drop": 1,
+   "desc": "Effect added to 2-handed staves and (right hand only) the Death Word, Red Ferus, Laurell Weinder, Hill Wind, Pitman, Andre Larva, Drops, Fabre, Phen and Bloody Butterfly runes:\n[except when under effect of Poem of Bragi]\nReduce Cast Time by 5%",
+   "effects": [],
+   "special": [
+    "Effect added to 2-handed staves and (right hand only) the Death Word, Red Ferus, Laurell Weinder, Hill Wind, Pitman, Andre Larva, Drops, Fabre, Phen and Bloody Butterfly runes:",
+    "[except when under effect of Poem of Bragi]",
+    "Reduce Cast Time by 5%"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4357,
+   "name": "Lord Knight",
+   "drop": 6,
+   "desc": "ATK + 8 on [all except Hunter, Taekwon, Star Gladiator, Rogue]\n[Hunter]\nDuration + 3% per skill level with the status effect of Skid Trap, Shockwave Trap, Flasher and Freezing Trap\n[Taekwon, Star Gladiator, Rogue]\nSP cost -2 with Flying Kick",
+   "effects": [
+    {
+     "b": "ATK+8",
+     "except": [
+      "hunter",
+      "taekwon",
+      "star gladiator",
+      "rogue"
+     ]
+    }
+   ],
+   "special": [
+    "Duration + 3% per skill level with the status effect of Skid Trap, Shockwave Trap, Flasher and Freezing Trap",
+    "SP cost -2 with Flying Kick"
+   ],
+   "owned": false,
+   "tier": 6
+  },
+  {
+   "id": 4358,
+   "name": "Seyren Windsor",
+   "drop": 1,
+   "desc": "Against non-MVP Lord Knight Seyren, Resistance + 50%, Damage (all types) + 200% and receive an Yggdrasil Berry on kill\nDoubles Lord Knight Card drop chance\n[Swordsman]\nATK + 8",
+   "effects": [
+    {
+     "b": "ATK+8",
+     "in": [
+      "swordman"
+     ]
+    }
+   ],
+   "special": [
+    "Against non-MVP Lord Knight Seyren, Resistance + 50%, Damage (all types) + 200% and receive an Yggdrasil Berry on kill",
+    "Doubles Lord Knight Card drop chance"
+   ],
+   "owned": false,
+   "tier": 1
+  },
+  {
+   "id": 4359,
+   "name": "Assassin Cross",
+   "drop": 6,
+   "desc": "FLEE + 6",
+   "effects": [
+    {
+     "b": "FLEE+6"
+    }
+   ],
+   "special": [],
+   "owned": false,
+   "tier": 6
+  },
+  {
+   "id": 4360,
+   "name": "Eremes Guile",
+   "drop": 1,
+   "desc": "Against non-MVP Assassin Cross Eremes, Resistance + 50% and Damage (all types) + 200% and receive an Yggdrasil Berry on kill\nDoubles Assassin Cross Card drop chance\n[Thief]\nFLEE + 6",
+   "effects": [
+    {
+     "b": "FLEE+6",
+     "in": [
+      "thief"
+     ]
+    }
+   ],
+   "special": [
+    "Against non-MVP Assassin Cross Eremes, Resistance + 50% and Damage (all types) + 200% and receive an Yggdrasil Berry on kill",
+    "Doubles Assassin Cross Card drop chance"
+   ],
+   "owned": false,
+   "tier": 1
+  },
+  {
+   "id": 4361,
+   "name": "MasterSmith",
+   "drop": 6,
+   "desc": "HIT + 8",
+   "effects": [
+    {
+     "b": "HIT+8"
+    }
+   ],
+   "special": [],
+   "owned": false,
+   "tier": 6
+  },
+  {
+   "id": 4362,
+   "name": "Howard Alt-Eisen",
+   "drop": 1,
+   "desc": "Against non-MVP Whitesmith Howard, Resistance + 50% and Damage (all types) + 200% and receive an Yggdrasil Berry on kill\nDoubles MasterSmith Card drop chance\n[Merchant]\nHIT + 8",
+   "effects": [
+    {
+     "b": "HIT+8",
+     "in": [
+      "merchant"
+     ]
+    }
+   ],
+   "special": [
+    "Against non-MVP Whitesmith Howard, Resistance + 50% and Damage (all types) + 200% and receive an Yggdrasil Berry on kill",
+    "Doubles MasterSmith Card drop chance"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4363,
+   "name": "High Priest",
+   "drop": 6,
+   "desc": "Reduce Cast Delay by 10% on [all skills except Shield Boomerang]",
+   "effects": [],
+   "special": [
+    "Reduce Cast Delay by 10% on [all skills except Shield Boomerang]"
+   ],
+   "owned": false,
+   "tier": 6
+  },
+  {
+   "id": 4364,
+   "name": "Margaretha Sorin",
+   "drop": 1,
+   "desc": "Against non-MVP High Priest Margaretha, Resistance + 50% and Damage (all types) + 200% and receive an Yggdrasil Berry on kill\nDoubles High Priest Card drop chance\n[Acolyte]\nReduce Cast Delay by 5%",
+   "effects": [],
+   "special": [
+    "Against non-MVP High Priest Margaretha, Resistance + 50% and Damage (all types) + 200% and receive an Yggdrasil Berry on kill",
+    "Doubles High Priest Card drop chance",
+    "Reduce Cast Delay by 5%"
+   ],
+   "owned": false,
+   "tier": 1
+  },
+  {
+   "id": 4365,
+   "name": "High Wizard",
+   "drop": 6,
+   "desc": "[except when under effect of Poem of Bragi]\nReduce Cast Time by 10%",
+   "effects": [],
+   "special": [
+    "[except when under effect of Poem of Bragi]",
+    "Reduce Cast Time by 10%"
+   ],
+   "owned": false,
+   "tier": 6
+  },
+  {
+   "id": 4366,
+   "name": "Kathryne Keyron",
+   "drop": 1,
+   "desc": "Against non-MVP High Wizard Kathryne, Resistance + 50% and Damage (all types) + 200% and receive an Yggdrasil Berry on kill\nDoubles High Wizard Card drop chance\n[Mage, When not under effect of Poem of Bragi]\nReduce Cast Time by 5%",
+   "effects": [],
+   "special": [
+    "Against non-MVP High Wizard Kathryne, Resistance + 50% and Damage (all types) + 200% and receive an Yggdrasil Berry on kill",
+    "Doubles High Wizard Card drop chance",
+    "[Mage, When not under effect of Poem of Bragi]",
+    "Reduce Cast Time by 5%"
+   ],
+   "owned": false,
+   "tier": 1
+  },
+  {
+   "id": 4367,
+   "name": "Sniper",
+   "drop": 6,
+   "desc": "Attack Speed + 4%",
+   "effects": [],
+   "special": [
+    "Attack Speed + 4%"
+   ],
+   "owned": false,
+   "tier": 6
+  },
+  {
+   "id": 4368,
+   "name": "Cecil Damon",
+   "drop": 1,
+   "desc": "Against non-MVP Sniper Cecil, Resistance + 50% and Damage (all types) + 200% and receive an Yggdrasil Berry on kill\nDoubles Sniper Card drop chance\n[Archer]\nAttack Speed + 2%",
+   "effects": [],
+   "special": [
+    "Against non-MVP Sniper Cecil, Resistance + 50% and Damage (all types) + 200% and receive an Yggdrasil Berry on kill",
+    "Doubles Sniper Card drop chance",
+    "Attack Speed + 2%"
+   ],
+   "owned": false,
+   "tier": 1
+  },
+  {
+   "id": 4369,
+   "name": "Venatu",
+   "drop": 1,
+   "desc": "Reduce Cast Delay by 5% on [all skills except Shield Boomerang]\n[Gunslinger]\nEnable use of Level 2 Ammunition Crafting\n-1% Cast time with Tracking per 3 base DEX",
+   "effects": [],
+   "special": [
+    "Reduce Cast Delay by 5% on [all skills except Shield Boomerang]",
+    "Enable use of Level 2 Ammunition Crafting",
+    "-1% Cast time with Tracking per 3 base DEX"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4370,
+   "name": "Dimik",
+   "drop": 1,
+   "desc": "Perfect Hit + 4 on [all except Gunslinger]\n[Gunslinger]\nReduce SP Consumption of Skills by 40%\nSuccess chance + 20% with Flip the Coin\nDamage + 40% with Triple Action, Bull's Eye, Piercing Shot and Spread Attack\nDamage + 150% with Magical Bullet and Disarm\nDamage + (200% + 0.5% per card in your album) with Ground Drift\nRange + 3 with Dust\nWhen using Rifles: Skills can CRIT\nWhen using Shotguns or Grenade Launchers: Reduce SP Consumption of Skills by an additional 20%\nWhen using Gatling Guns: Double Attack Speed, ASPD limit is 195\nWhen using Revolvers: Enable use of @walkattack/@wa: automatically attacks monsters in a maximum Range of 10, without movement interruption. Reduces Move Speed by 15% while attacking. Prioritizes MVP > Boss  > Normal monsters and ignores summons, mushrooms and plants",
+   "effects": [
+    {
+     "b": "PH+4",
+     "except": [
+      "gunslinger"
+     ]
+    }
+   ],
+   "special": [
+    "Reduce SP Consumption of Skills by 40%",
+    "Success chance + 20% with Flip the Coin",
+    "Damage + 40% with Triple Action, Bull's Eye, Piercing Shot and Spread Attack",
+    "Damage + 150% with Magical Bullet and Disarm",
+    "Damage + (200% + 0.5% per card in your album) with Ground Drift",
+    "Range + 3 with Dust",
+    "When using Rifles: Skills can CRIT",
+    "When using Shotguns or Grenade Launchers: Reduce SP Consumption of Skills by an additional 20%",
+    "When using Gatling Guns: Double Attack Speed, ASPD limit is 195",
+    "When using Revolvers: Enable use of @walkattack/@wa: automatically attacks monsters in a maximum Range of 10, without movement interruption. Reduces Move Speed by 15% while attacking. Prioritizes MVP > Boss  > Normal monsters and ignores summons, mushrooms and plants"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4371,
+   "name": "Archdam",
+   "drop": 1,
+   "desc": "Effect added to Mammonite and Throw Zeny: Zeny Cost - 70%\n[Blacksmith]\nEnable use of Level 10 Weapon Refine\nOver Thrust no longer self breaks weapons",
+   "effects": [],
+   "special": [
+    "Effect added to Mammonite and Throw Zeny: Zeny Cost - 70%",
+    "Enable use of Level 10 Weapon Refine",
+    "Over Thrust no longer self breaks weapons"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4372,
+   "name": "White Lady",
+   "drop": 4,
+   "desc": "Heal Effectiveness + 6%",
+   "effects": [],
+   "special": [
+    "Heal Effectiveness + 6%"
+   ],
+   "owned": true,
+   "tier": 4
+  },
+  {
+   "id": 4373,
+   "name": "Green Maiden",
+   "drop": 2,
+   "desc": "Damage + 9% vs race Plant",
+   "effects": [],
+   "special": [
+    "Damage + 9% vs race Plant"
+   ],
+   "owned": true,
+   "tier": 2
+  },
+  {
+   "id": 4374,
+   "name": "Vesper",
+   "drop": 5,
+   "desc": "Damage + 9% vs property Dark",
+   "effects": [],
+   "special": [
+    "Damage + 9% vs property Dark"
+   ],
+   "owned": true,
+   "tier": 5
+  },
+  {
+   "id": 4375,
+   "name": "Orc Baby",
+   "drop": 2,
+   "desc": "Restore + 10% with Candies\nMaximum Weight + 30",
+   "effects": [],
+   "special": [
+    "Restore + 10% with Candies",
+    "Maximum Weight + 30"
+   ],
+   "owned": true,
+   "tier": 2
+  },
+  {
+   "id": 4376,
+   "name": "Lady Tanee",
+   "drop": 5,
+   "desc": "Effect: Banana Juice base healing value increased by 10 times\nDamage + 20% with Triple Attack\nAdds 10% chance to Triple Attack",
+   "effects": [],
+   "special": [
+    "Effect: Banana Juice base healing value increased by 10 times",
+    "Damage + 20% with Triple Attack",
+    "Adds 10% chance to Triple Attack"
+   ],
+   "owned": true,
+   "tier": 5
+  },
+  {
+   "id": 4377,
+   "name": "Grove",
+   "drop": 1,
+   "desc": "Restore + 15% with Sea Food\nMaximum Weight + 30",
+   "effects": [],
+   "special": [
+    "Restore + 15% with Sea Food",
+    "Maximum Weight + 30"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4378,
+   "name": "Gold Acidus",
+   "drop": 1,
+   "desc": "Ignores 10% of INT-based MDEF of enemies on [all except assassin]",
+   "effects": [],
+   "special": [
+    "Ignores 10% of INT-based MDEF of enemies on [all except assassin]"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4379,
+   "name": "Blue Acidus",
+   "drop": 1,
+   "desc": "Damage + 15% with Lightning Bolt, Thunderstorm, Wind Blade and Lightning Jolt on [all except Assassin]\n[Assassin]\nATK + 1%",
+   "effects": [
+    {
+     "b": "ATK+1%",
+     "in": [
+      "assassin"
+     ]
+    }
+   ],
+   "special": [
+    "Damage + 15% with Lightning Bolt, Thunderstorm, Wind Blade and Lightning Jolt on [all except Assassin]"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4380,
+   "name": "Red Ferus",
+   "drop": 1,
+   "desc": "Damage + 20% with Fire Ball, Fire Wall and Sightrasher.\nEffect added to the Red Ferus Rune (right hand only): Damage + 15% with Fire Ball, and + 10% with Fire Wall, Fire Pillar and Sightrasher",
+   "effects": [],
+   "special": [
+    "Damage + 20% with Fire Ball, Fire Wall and Sightrasher.",
+    "Effect added to the Red Ferus Rune (right hand only): Damage + 15% with Fire Ball, and + 10% with Fire Wall, Fire Pillar and Sightrasher"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4381,
+   "name": "Green Ferus",
+   "drop": 1,
+   "desc": "Maximum HP + 2%\nDamage + 10% with Musical Strike and Throw Arrow",
+   "effects": [
+    {
+     "b": "MaxHP+2%"
+    }
+   ],
+   "special": [
+    "Damage + 10% with Musical Strike and Throw Arrow"
+   ],
+   "owned": false,
+   "tier": 1
+  },
+  {
+   "id": 4382,
+   "name": "Yellow Novus",
+   "drop": 1,
+   "desc": "Maximum HP + 150",
+   "effects": [
+    {
+     "b": "MaxHP+150"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4383,
+   "name": "Red Novus",
+   "drop": 1,
+   "desc": "Maximum SP + 15 on [all except Monk]\n[Monk]\nDamage + 1% with Investigate, Finger Offensive and Combo Finish",
+   "effects": [
+    {
+     "b": "MaxSP+15",
+     "except": [
+      "monk"
+     ]
+    }
+   ],
+   "special": [
+    "Damage + 1% with Investigate, Finger Offensive and Combo Finish"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4384,
+   "name": "Hydrolancer",
+   "drop": 3,
+   "desc": "Damage + 9% vs race Dragon",
+   "effects": [],
+   "special": [
+    "Damage + 9% vs race Dragon"
+   ],
+   "owned": false,
+   "tier": 3
+  },
+  {
+   "id": 4385,
+   "name": "Dragon Egg",
+   "drop": 1,
+   "desc": "EXP + 15% vs race Dragon\n[Level 99]\nFor every 100 million Base EXP (Paragon Level), gain Maximum Weight + 5 (stacks up to 20 times)",
+   "effects": [],
+   "special": [
+    "EXP + 15% vs race Dragon",
+    "[Level 99]",
+    "For every 100 million Base EXP (Paragon Level), gain Maximum Weight + 5 (stacks up to 20 times)"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4386,
+   "name": "Detardeurus",
+   "drop": 5,
+   "desc": "Effect on [Sage, Ninja, Soul Linker, Rogue, Priest, Super Novice]\nMATK + 45, ATK + 12",
+   "effects": [
+    {
+     "b": "MATK+45",
+     "in": [
+      "sage",
+      "ninja",
+      "soul linker",
+      "rogue",
+      "priest",
+      "super novice"
+     ]
+    },
+    {
+     "b": "ATK+12",
+     "in": [
+      "sage",
+      "ninja",
+      "soul linker",
+      "rogue",
+      "priest",
+      "super novice"
+     ]
+    }
+   ],
+   "special": [],
+   "owned": false,
+   "tier": 5
+  },
+  {
+   "id": 4387,
+   "name": "Ancient Mimic",
+   "drop": 1,
+   "desc": "Enables use of Level 1 Increase Agility",
+   "effects": [],
+   "special": [
+    "Enables use of Level 1 Increase Agility"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4388,
+   "name": "Death Word",
+   "drop": 1,
+   "desc": "Damage + 15% with Napalm Beat and Soul Strike.\nEffect added to the Death Word Rune (right hand only): Damage + 15% with Napalm Beat",
+   "effects": [],
+   "special": [
+    "Damage + 15% with Napalm Beat and Soul Strike.",
+    "Effect added to the Death Word Rune (right hand only): Damage + 15% with Napalm Beat"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4389,
+   "name": "Plasma",
+   "drop": 1,
+   "desc": "Resistance + 6% vs property Holy\n[Dual Outfits]\nWarm Wind hits have 20% chance to apply an impairing effect based on the skill level (silence, freeze, sleep, stone, blind, curse, stun)",
+   "effects": [],
+   "special": [
+    "Resistance + 6% vs property Holy",
+    "Warm Wind hits have 20% chance to apply an impairing effect based on the skill level (silence, freeze, sleep, stone, blind, curse, stun)"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4390,
+   "name": "Breeze",
+   "drop": 1,
+   "desc": "Damage + 5% with Jupitel Thunder and Lord of Vermillion",
+   "effects": [],
+   "special": [
+    "Damage + 5% with Jupitel Thunder and Lord of Vermillion"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4391,
+   "name": "Baroness of Retribution",
+   "drop": 1,
+   "desc": "Resistance + 5% vs race Angel",
+   "effects": [],
+   "special": [
+    "Resistance + 5% vs race Angel"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4392,
+   "name": "Dame of Sentinel",
+   "drop": 1,
+   "desc": "CRIT + 7 vs race Angel",
+   "effects": [],
+   "special": [
+    "CRIT + 7 vs race Angel"
+   ],
+   "owned": false,
+   "tier": 1
+  },
+  {
+   "id": 4393,
+   "name": "Mistress of Shelter",
+   "drop": 1,
+   "desc": "Reduce Cast Delay by 5% on [all skills except Shield Boomerang]",
+   "effects": [],
+   "special": [
+    "Reduce Cast Delay by 5% on [all skills except Shield Boomerang]"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4394,
+   "name": "Lady Solace",
+   "drop": 1,
+   "desc": "Heal Effectiveness + 3%",
+   "effects": [],
+   "special": [
+    "Heal Effectiveness + 3%"
+   ],
+   "owned": false,
+   "tier": 1
+  },
+  {
+   "id": 4395,
+   "name": "Maero of Thanatos",
+   "drop": 3,
+   "desc": "Maximum HP + 3%",
+   "effects": [
+    {
+     "b": "MaxHP+3%"
+    }
+   ],
+   "special": [],
+   "owned": false,
+   "tier": 3
+  },
+  {
+   "id": 4396,
+   "name": "Odium of Thanatos",
+   "drop": 3,
+   "desc": "Maximum HP + 3%",
+   "effects": [
+    {
+     "b": "MaxHP+3%"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 3
+  },
+  {
+   "id": 4397,
+   "name": "Despero of Thanatos",
+   "drop": 3,
+   "desc": "Maximum HP + 3%",
+   "effects": [
+    {
+     "b": "MaxHP+3%"
+    }
+   ],
+   "special": [],
+   "owned": false,
+   "tier": 3
+  },
+  {
+   "id": 4398,
+   "name": "Dolor of Thanatos",
+   "drop": 3,
+   "desc": "Maximum HP + 3%",
+   "effects": [
+    {
+     "b": "MaxHP+3%"
+    }
+   ],
+   "special": [],
+   "owned": false,
+   "tier": 3
+  },
+  {
+   "id": 4399,
+   "name": "Memory of Thanatos",
+   "drop": 5,
+   "desc": "Natural heal weight limit increased to 70%",
+   "effects": [],
+   "special": [
+    "Natural heal weight limit increased to 70%"
+   ],
+   "owned": true,
+   "tier": 5
+  },
+  {
+   "id": 4400,
+   "name": "Aliza",
+   "drop": 1,
+   "desc": "Heal Effectiveness + 3%",
+   "effects": [],
+   "special": [
+    "Heal Effectiveness + 3%"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4401,
+   "name": "Alicel",
+   "drop": 1,
+   "desc": "FLEE + 3",
+   "effects": [
+    {
+     "b": "FLEE+3"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4402,
+   "name": "Aliot",
+   "drop": 1,
+   "desc": "Damage + 6% vs property Neutral",
+   "effects": [],
+   "special": [
+    "Damage + 6% vs property Neutral"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4403,
+   "name": "Kiel-D-01",
+   "drop": 5,
+   "desc": "Reduce Cast Delay by 10% on [all skills except Shield Boomerang]",
+   "effects": [],
+   "special": [
+    "Reduce Cast Delay by 10% on [all skills except Shield Boomerang]"
+   ],
+   "owned": true,
+   "tier": 5
+  },
+  {
+   "id": 4404,
+   "name": "Skogul",
+   "drop": 1,
+   "desc": "Enables use of Level 2 Warp Portal (Level 4 with Frus Card)",
+   "effects": [],
+   "special": [
+    "Enables use of Level 2 Warp Portal (Level 4 with Frus Card)"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4405,
+   "name": "Frus",
+   "drop": 1,
+   "desc": "Enables use of Level 2 Warp Portal (Level 4 with Skogul Card)",
+   "effects": [],
+   "special": [
+    "Enables use of Level 2 Warp Portal (Level 4 with Skogul Card)"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4406,
+   "name": "Skeggiold",
+   "drop": 2,
+   "desc": "Resistance + 9% vs property Holy",
+   "effects": [],
+   "special": [
+    "Resistance + 9% vs property Holy"
+   ],
+   "owned": false,
+   "tier": 2
+  },
+  {
+   "id": 4407,
+   "name": "Randgris",
+   "drop": 6,
+   "desc": "Ignores 15% of VIT-based DEF of enemies (except with Ice Pick or Investigate). Bio Cannibalize summons receive triple this effect.",
+   "effects": [],
+   "special": [
+    "Ignores 15% of VIT-based DEF of enemies (except with Ice Pick or Investigate). Bio Cannibalize summons receive triple this effect."
+   ],
+   "owned": false,
+   "tier": 6
+  },
+  {
+   "id": 4408,
+   "name": "Gloom Under Night",
+   "drop": 5,
+   "desc": "Damage + 9% vs property Ghost",
+   "effects": [],
+   "special": [
+    "Damage + 9% vs property Ghost"
+   ],
+   "owned": true,
+   "tier": 5
+  },
+  {
+   "id": 4409,
+   "name": "Agav",
+   "drop": 1,
+   "desc": "MATK + 15 on [all except Assassin]\n[Assassin]\nPoison status that you deal ticks 40% faster",
+   "effects": [
+    {
+     "b": "MATK+15",
+     "except": [
+      "assassin"
+     ]
+    }
+   ],
+   "special": [
+    "Poison status that you deal ticks 40% faster"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4410,
+   "name": "Echio",
+   "drop": 1,
+   "desc": "ATK + 4 on [all except Hunter, Taekwon, Star Gladiator, Rogue]\n[Hunter]\nDuration + 1.5% per skill level with the status effect of Skid Trap, Shockwave Trap, Flasher and Freezing Trap\n[Taekwon, Star Gladiator, Rogue]\nSP cost -1 with Flying Kick",
+   "effects": [
+    {
+     "b": "ATK+4",
+     "except": [
+      "hunter",
+      "taekwon",
+      "star gladiator",
+      "rogue"
+     ]
+    }
+   ],
+   "special": [
+    "Duration + 1.5% per skill level with the status effect of Skid Trap, Shockwave Trap, Flasher and Freezing Trap",
+    "SP cost -1 with Flying Kick"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4411,
+   "name": "Vanberk",
+   "drop": 1,
+   "desc": "STR + 1",
+   "effects": [
+    {
+     "b": "STR+1"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4412,
+   "name": "Isilla",
+   "drop": 1,
+   "desc": "INT + 1 on [all except Assassin]\n[Assassin]\nATK + 1%",
+   "effects": [
+    {
+     "b": "INT+1",
+     "except": [
+      "assassin"
+     ]
+    },
+    {
+     "b": "ATK+1%",
+     "in": [
+      "assassin"
+     ]
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4413,
+   "name": "Hodremlin",
+   "drop": 1,
+   "desc": "Perfect Dodge + 2",
+   "effects": [
+    {
+     "b": "PD+2"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4414,
+   "name": "Seeker",
+   "drop": 1,
+   "desc": "MDEF + 2",
+   "effects": [
+    {
+     "b": "MDEF+2"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4415,
+   "name": "Snowier",
+   "drop": 1,
+   "desc": "Restore + 30% with Cereals\nMaximum Weight + 30",
+   "effects": [],
+   "special": [
+    "Restore + 30% with Cereals",
+    "Maximum Weight + 30"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4416,
+   "name": "Siroma",
+   "drop": 1,
+   "desc": "Damage + 10% with Cold Bolt, Frost Nova and Freezing Spear on [all except Assassin]\nEffect added to Siroma Rune: Damage + 25% with Freezing Spear\n[Assassin]\nATK + 1%",
+   "effects": [
+    {
+     "b": "ATK+1%",
+     "in": [
+      "assassin"
+     ]
+    }
+   ],
+   "special": [
+    "Damage + 10% with Cold Bolt, Frost Nova and Freezing Spear on [all except Assassin]",
+    "Effect added to Siroma Rune: Damage + 25% with Freezing Spear"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4417,
+   "name": "Ice Titan",
+   "drop": 1,
+   "desc": "Resistance + 5% vs race Brute",
+   "effects": [],
+   "special": [
+    "Resistance + 5% vs race Brute"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4418,
+   "name": "Gazeti",
+   "drop": 1,
+   "desc": "Damage + 60% with Frost Diver, Frost Nova and Snow Flake Draft\nEffect added to Gazeti Rune: multiple Gazeti Runes stack",
+   "effects": [],
+   "special": [
+    "Damage + 60% with Frost Diver, Frost Nova and Snow Flake Draft",
+    "Effect added to Gazeti Rune: multiple Gazeti Runes stack"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4419,
+   "name": "Ktullanux",
+   "drop": 5,
+   "desc": "Ignores 10% of INT-based MDEF of enemies on [all except assassin]",
+   "effects": [],
+   "special": [
+    "Ignores 10% of INT-based MDEF of enemies on [all except assassin]"
+   ],
+   "owned": true,
+   "tier": 5
+  },
+  {
+   "id": 4420,
+   "name": "Muscipular",
+   "drop": 1,
+   "desc": "Heal Effectiveness + 3%",
+   "effects": [],
+   "special": [
+    "Heal Effectiveness + 3%"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4421,
+   "name": "Drosera",
+   "drop": 1,
+   "desc": "CRIT + 5 with Long Range weapons on [all except Rogue]\n[Rogue]\nAdds 20% chance to Double Attack when using bows",
+   "effects": [],
+   "special": [
+    "CRIT + 5 with Long Range weapons on [all except Rogue]",
+    "Adds 20% chance to Double Attack when using bows"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4422,
+   "name": "Roween",
+   "drop": 1,
+   "desc": "Restore + 15% with Sea Food\nMaximum Weight + 30",
+   "effects": [],
+   "special": [
+    "Restore + 15% with Sea Food",
+    "Maximum Weight + 30"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4423,
+   "name": "Galion",
+   "drop": 1,
+   "desc": "HIT + 4",
+   "effects": [
+    {
+     "b": "HIT+4"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4424,
+   "name": "Stapo",
+   "drop": 1,
+   "desc": "Effect: Range + 7 with Throw Stone",
+   "effects": [],
+   "special": [
+    "Effect: Range + 7 with Throw Stone"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4425,
+   "name": "Atroce",
+   "drop": 4,
+   "desc": "Ignores 15% of VIT-based DEF of enemies (except with Ice Pick or Investigate). Bio Cannibalize summons receive triple this effect.",
+   "effects": [],
+   "special": [
+    "Ignores 15% of VIT-based DEF of enemies (except with Ice Pick or Investigate). Bio Cannibalize summons receive triple this effect."
+   ],
+   "owned": true,
+   "tier": 4
+  },
+  {
+   "id": 4426,
+   "name": "Byorgue",
+   "drop": 3,
+   "desc": "Resistance + 6% vs size Medium",
+   "effects": [],
+   "special": [
+    "Resistance + 6% vs size Medium"
+   ],
+   "owned": true,
+   "tier": 3
+  },
+  {
+   "id": 4427,
+   "name": "Sword Guardian",
+   "drop": 2,
+   "desc": "Resistance + 6% vs size Large",
+   "effects": [],
+   "special": [
+    "Resistance + 6% vs size Large"
+   ],
+   "owned": false,
+   "tier": 2
+  },
+  {
+   "id": 4428,
+   "name": "Bow Guardian",
+   "drop": 2,
+   "desc": "Resistance + 6% vs size Small",
+   "effects": [],
+   "special": [
+    "Resistance + 6% vs size Small"
+   ],
+   "owned": false,
+   "tier": 2
+  },
+  {
+   "id": 4429,
+   "name": "Salamander",
+   "drop": 1,
+   "desc": "Damage + 20% with Fire Ball, Fire Pillar and Fire Wall",
+   "effects": [],
+   "special": [
+    "Damage + 20% with Fire Ball, Fire Pillar and Fire Wall"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4430,
+   "name": "Ifrit",
+   "drop": 6,
+   "desc": "Ignores 10% of INT-based MDEF of enemies on [all except assassin]\nEffect added to Ring of Flame Lord + Ring of Resonance Combo: autocasts level 10 Bash instead of Level 5 Sonic Blow",
+   "effects": [],
+   "special": [
+    "Ignores 10% of INT-based MDEF of enemies on [all except assassin]",
+    "Effect added to Ring of Flame Lord + Ring of Resonance Combo: autocasts level 10 Bash instead of Level 5 Sonic Blow"
+   ],
+   "owned": true,
+   "tier": 6
+  },
+  {
+   "id": 4431,
+   "name": "Kasa",
+   "drop": 1,
+   "desc": "Damage + 20% with Fire Ball, Fire Pillar and Sightrasher",
+   "effects": [],
+   "special": [
+    "Damage + 20% with Fire Ball, Fire Pillar and Sightrasher"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4432,
+   "name": "Magmaring",
+   "drop": 1,
+   "desc": "Effect added to the skills Napalm Beat, Fire Ball, Frost Nova, Snow Flake Draft: Area Radius + 100%. Area Radius + 75% with Lightning Jolt. Napalm Beat no longer shares damage with its targets.",
+   "effects": [],
+   "special": [
+    "Effect added to the skills Napalm Beat, Fire Ball, Frost Nova, Snow Flake Draft: Area Radius + 100%. Area Radius + 75% with Lightning Jolt. Napalm Beat no longer shares damage with its targets."
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4433,
+   "name": "Imp",
+   "drop": 1,
+   "desc": "Damage + 10% with Fire Bolt, Meteor Storm and Flaming Petals on [all except Assassin]\nEffect added to Imp Rune: Damage + 25% with Flaming Petals\n[Assassin]\nATK + 1%",
+   "effects": [
+    {
+     "b": "ATK+1%",
+     "in": [
+      "assassin"
+     ]
+    }
+   ],
+   "special": [
+    "Damage + 10% with Fire Bolt, Meteor Storm and Flaming Petals on [all except Assassin]",
+    "Effect added to Imp Rune: Damage + 25% with Flaming Petals"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4434,
+   "name": "Knocker",
+   "drop": 1,
+   "desc": "Damage + 0.2% per card in your album with Acid Terror, Demonstration, Bio Cannibalize, Sphere Mine and Venom Splasher",
+   "effects": [],
+   "special": [
+    "Damage + 0.2% per card in your album with Acid Terror, Demonstration, Bio Cannibalize, Sphere Mine and Venom Splasher"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4435,
+   "name": "Zombie Slaughter",
+   "drop": 1,
+   "desc": "Resistance + 5% vs race Undead",
+   "effects": [],
+   "special": [
+    "Resistance + 5% vs race Undead"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4436,
+   "name": "Ragged Zombie",
+   "drop": 1,
+   "desc": "HIT + 4",
+   "effects": [
+    {
+     "b": "HIT+4"
+    }
+   ],
+   "special": [],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4437,
+   "name": "Hell Poodle",
+   "drop": 1,
+   "desc": "Restore + 30% with Meats\nMaximum Weight + 30",
+   "effects": [],
+   "special": [
+    "Restore + 30% with Meats",
+    "Maximum Weight + 30"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4438,
+   "name": "Banshee",
+   "drop": 1,
+   "desc": "Damage + 15% with Napalm Beat and Soul Strike",
+   "effects": [],
+   "special": [
+    "Damage + 15% with Napalm Beat and Soul Strike"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4439,
+   "name": "Flame Skull",
+   "drop": 1,
+   "desc": "Resistance + 30% vs status Curse",
+   "effects": [],
+   "special": [
+    "Resistance + 30% vs status Curse"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4440,
+   "name": "Necromancer",
+   "drop": 1,
+   "desc": "Effect: Duration 10% when applying Poison, Sleep, Stun, Blind, Silence and Stone Curse. This value works on non-MVP boss monsters, and for Blind this value works on MVPs.",
+   "effects": [],
+   "special": [
+    "Effect: Duration 10% when applying Poison, Sleep, Stun, Blind, Silence and Stone Curse. This value works on non-MVP boss monsters, and for Blind this value works on MVPs."
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4441,
+   "name": "Fallen Bishop",
+   "drop": 5,
+   "desc": "Ignores 10% of INT-based MDEF of enemies on [all except assassin]",
+   "effects": [],
+   "special": [
+    "Ignores 10% of INT-based MDEF of enemies on [all except assassin]"
+   ],
+   "owned": true,
+   "tier": 5
+  },
+  {
+   "id": 4450,
+   "name": "Banshee Master",
+   "drop": 1,
+   "desc": "MATK + 15 on [all except Assassin]\n[Assassin]\nPoison status that you deal ticks 40% faster",
+   "effects": [
+    {
+     "b": "MATK+15",
+     "except": [
+      "assassin"
+     ]
+    }
+   ],
+   "special": [
+    "Poison status that you deal ticks 40% faster"
+   ],
+   "owned": true,
+   "tier": 1
+  },
+  {
+   "id": 4451,
+   "name": "Entweihen Crothen",
+   "drop": 7,
+   "desc": "Effect: Maximum Weight + 1000",
+   "effects": [],
+   "special": [
+    "Effect: Maximum Weight + 1000"
+   ],
+   "owned": false,
+   "tier": 7
+  }
+ ]
+}

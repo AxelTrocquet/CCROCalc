@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>CC-RO Calc</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#1a1a2e;--panel:#232342;--ink:#e8e8f5;--mut:#9a9ac0;--acc:#f2b84b;--line:#3a3a66;--in:#14142a;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f4f4fb;--panel:#fff;--ink:#1c1c33;--mut:#5b5b85;--acc:#a86a00;--line:#cfcfe6;--in:#f0f0fa;color-scheme:light}}
+:root[data-theme="dark"]{--bg:#1a1a2e}
+html,body{margin:0}body{background:var(--bg);color:var(--ink);font:15px/1.45 "Trebuchet MS",Verdana,sans-serif;padding:14px;max-width:1500px;margin:auto}
+h1{font-size:22px;margin:4px 0 2px}h2{font-size:15px;margin:0 0 8px;color:var(--acc)}p.s{color:var(--mut);margin:0 0 12px}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}
+.p{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px;margin-bottom:12px}
+label{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:4px 0;color:var(--mut)}
+input,select,textarea{background:var(--in);color:var(--ink);border:1px solid var(--line);border-radius:5px;padding:5px 7px;font:inherit;min-width:0}
+input[type=number]{width:70px}textarea{width:100%;box-sizing:border-box;font:12px monospace}
+.eq{border-top:1px solid var(--line);padding-top:8px;margin-top:8px}.eq input,.eq select{width:100%;box-sizing:border-box;margin:2px 0}.eq input:disabled{opacity:.4}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:4px}.cards.one{grid-template-columns:1fr}.eqg{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:0 16px;margin-top:6px}.rr{display:flex;gap:4px}.rr input{flex:1}.rr select{width:auto!important}.eq .bd{min-height:0}@media(min-width:1000px){.wide{grid-column:span 2}}
+table{width:100%;border-collapse:collapse}td{padding:3px 4px;border-bottom:1px solid var(--line)}td:last-child{text-align:right;font-weight:bold}
+.w{color:#e57373;font-size:12px}button{background:var(--acc);color:#111;border:0;border-radius:5px;padding:6px 12px;font:inherit;cursor:pointer}
+.sb{padding:2px 9px}.albl{max-height:240px;overflow:auto;font-size:13px;border-top:1px solid var(--line)}.albl div{display:flex;justify-content:space-between;gap:10px;padding:3px 0;border-bottom:1px solid var(--line)}.albl b{text-align:right;font-weight:600}.sg{display:grid;grid-template-columns:36px minmax(0,1fr) 34px 34px 46px;gap:4px 6px;align-items:center;margin:3px 0}.sg.h{color:var(--mut);font-size:12px}.sg .num{text-align:right}.sg b.t{color:var(--acc);font-size:17px}.sg span.c{display:flex;align-items:center;gap:4px;flex-wrap:wrap}.sg input[type=number]{width:52px}details{margin-top:8px}.bd{font-size:12px;color:var(--mut)}
+</style></head><body>
+<h1>CC-RO Calc</h1>
+<p class="s">Gear is limited by class (from each item's Jobs text). Non-trans classes can wear trans items. Load your data folder (equipment.json, cards.json, account_cards.json) in the Data panel.</p>
+<div class="g">
+<div>
+<div class="p"><h2>Character</h2>
+<label>Class <select id="cls"></select></label>
+<label>Mode <select id="mode"><option value="pre">Pre-renewal</option><option value="re">Renewal</option></select></label>
+<label>Base level <input type="number" id="lv" value="99" min="1" max="999"></label>
+<div id="stats"></div></div>
+<div class="p"><h2>Card album</h2>
+<div id="albumInfo" style="font-size:18px;font-weight:bold;color:var(--acc)"></div>
+<div id="albumSrc" class="bd"></div>
+<div id="albumTot" style="margin:6px 0"></div>
+<div id="albumList" class="albl"></div>
+<details><summary id="albumSpSum">Other effects, not calculated</summary><div id="albumSp" class="bd"></div></details>
+<details><summary>Manual list / override</summary><p class="s" style="margin:6px 0">Leave empty to use your linked album (account_cards.json made with --album). Otherwise list the cards you own: names or IDs, one per line.</p><textarea id="owned" rows="5" placeholder="Poring&#10;Fabre&#10;4003"></textarea><label><span>I own every card</span><input type="checkbox" id="ownAll" style="width:auto"></label></details></div>
+<div class="p"><h2>Pet</h2><input id="i_pet" list="dl_pet" placeholder="Search a pet (egg)..." style="width:100%;box-sizing:border-box">
+<label><span>Intimacy</span><select id="pet_int" style="width:auto"><option>Loyal</option><option>Cordial</option><option>Neutral</option><option>Shy</option><option>Awkward</option></select></label>
+<div id="petNote" class="bd"></div></div>
+<div class="p"><h2>Season mechanics</h2><div id="season"></div></div>
+<div class="p"><h2>Buffs</h2><div id="buffs"></div><div id="bfNote" class="w"></div></div>
+</div>
+<div class="p wide"><h2>Equipment</h2><label><span>Show gear of every class</span><input type="checkbox" id="allc" style="width:auto"></label><div id="eqs" class="eqg"></div><h2 style="margin-top:12px">Active combos</h2><div id="combos" class="bd"></div></div>
+<div>
+<div class="p"><h2>Description</h2><div id="dblock" class="bd" style="font-size:13px;color:var(--ink)">Select an item or a card to see its description here. Each new selection replaces it.</div></div>
+<div class="p"><h2>Results</h2><table id="res"></table><div id="warn" class="w"></div>
+<details><summary>Bonus breakdown</summary><div id="bd" class="bd"></div></details></div>
+<div class="p"><h2>Data</h2>
+<label><span>Load your data folder</span><input type="file" id="impdir" webkitdirectory style="width:auto"></label><label><span>or single .json files</span><input type="file" id="imp" multiple accept=".json" style="width:auto"></label><div id="impmsg" class="bd"></div>
+<details open><summary>Card database (JSON)</summary>
+<p class="s" style="margin:4px 0">Format: {"n":"Name","b":"STR+2, MaxHP+10%"}. Keys: STR AGI VIT INT DEX LUK ATK MATK DEF MDEF HIT FLEE CRIT ASPD MaxHP MaxSP. Sample values only: replace them with your server's real data.</p>
+<textarea id="db" rows="10"></textarea><button id="apply">Apply database</button></details></div>
+</div></div>
+<div id="dls"></div>
+<script>
+const CLASSES={Knight:[7,.5,45],Crusader:[7,1,50],Wizard:[5,2,70],Sage:[5,1.5,60],Priest:[5,2,55],Hunter:[5,1,60],Assassin:[5,1,45],Blacksmith:[5,1,55],Monk:[5,1.5,45],Rogue:[5,.8,50],Alchemist:[5,1.2,55],Bard:[5,1,60],Dancer:[5,1,60],Taekwon:[5,1,45],"Soul Linker":[5,2,70],"Star Gladiator":[5,1,45],Gunslinger:[5,1,55],Ninja:[5,1.2,50],"Super Novice":[5,1,50]};
+// class: [HP factor (per level, /100 *), SP factor, base weapon delay]
+const HPF={Swordman:.7,Knight:1.0,Crusader:.9,Wizard:.5,Sage:.55,Priest:.55,Hunter:.6,Assassin:.65,Blacksmith:.75,Merchant:.6,Acolyte:.55,Archer:.55,Thief:.55,Mage:.5,Novice:.4,Monk:.8,Rogue:.6,Alchemist:.65,Bard:.55,Dancer:.55,Taekwon:.6,"Soul Linker":.5,"Star Gladiator":.8,Gunslinger:.6,Ninja:.6,"Super Novice":.7};
+const DEF_DB=[{n:"Poring Card",b:"LUK+2"},{n:"Fabre Card",b:"VIT+1, MaxHP+100"},{n:"Pupa Card",b:"MaxHP+700"},{n:"Lunatic Card",b:"LUK+1"},{n:"Drops Card",b:"DEX+1, HIT+3"},{n:"Condor Card",b:"FLEE+20"},{n:"Andre Card",b:"ATK+20"},{n:"Picky Card",b:"STR+1, MaxHP+50"},{n:"Mandragora Card",b:"INT+2"},{n:"Mystcase Card",b:"CRIT+5"}];
+const KEYS=["STR","AGI","VIT","INT","DEX","LUK"];
+// Job bonuses at max job level 50 (all classes assumed max job). Source: ratemyserver.net pre-renewal job stat bonus tables.
+const JOBB={Knight:{STR:8,AGI:2,VIT:10,INT:0,DEX:6,LUK:4},Crusader:{STR:7,AGI:2,VIT:7,INT:6,DEX:3,LUK:5},Wizard:{STR:1,AGI:8,VIT:1,INT:12,DEX:6,LUK:2},Sage:{STR:5,AGI:5,VIT:3,INT:9,DEX:5,LUK:3},Priest:{STR:5,AGI:4,VIT:5,INT:5,DEX:4,LUK:7},Hunter:{STR:4,AGI:6,VIT:2,INT:4,DEX:10,LUK:4},Assassin:{STR:6,AGI:10,VIT:2,INT:4,DEX:8,LUK:0},Blacksmith:{STR:6,AGI:2,VIT:6,INT:2,DEX:12,LUK:2},Monk:{STR:8,AGI:7,VIT:6,INT:2,DEX:4,LUK:3},Rogue:{STR:6,AGI:7,VIT:6,INT:4,DEX:7,LUK:0},Alchemist:{STR:5,AGI:6,VIT:3,INT:7,DEX:9,LUK:0},Bard:{STR:2,AGI:7,VIT:3,INT:5,DEX:9,LUK:4},Dancer:{STR:2,AGI:7,VIT:3,INT:5,DEX:5,LUK:8},Taekwon:{STR:6,AGI:6,VIT:0,INT:0,DEX:6,LUK:0},"Soul Linker":{STR:0,AGI:0,VIT:6,INT:12,DEX:12,LUK:0},"Star Gladiator":{STR:12,AGI:12,VIT:0,INT:0,DEX:6,LUK:0},Gunslinger:{STR:4,AGI:1,VIT:1,INT:2,DEX:9,LUK:7},Ninja:{STR:1,AGI:8,VIT:1,INT:5,DEX:6,LUK:4},"Super Novice":{STR:5,AGI:5,VIT:5,INT:5,DEX:5,LUK:5}};
+const ptsTotal=L=>{let s=48;for(let l=1;l<L;l++)s+=Math.floor(l/5)+3;return s};
+const statCost=b=>Math.floor((b-1)/10)+2;
+const $=id=>document.getElementById(id);
+let DB=load("ccro_db",DEF_DB),EQ=load("ccro_eq",[]),ALB=load("ccro_album",[]),ALBMETA=load("ccro_albmeta",null),COMBOS=load("ccro_combos",[]),PETS=load("ccro_pets",[]);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const SLOTDEFS=[
+{k:"hu",l:"Head Upper",c:"headgear",p:"upper"},{k:"hm",l:"Head Middle",c:"headgear",p:"middle"},{k:"hl",l:"Head Lower",c:"headgear",p:"lower"},
+{k:"wp",l:"Right hand (weapon)",c:"weapon"},{k:"gm",l:"Garment",c:"garment"},{k:"a1",l:"Accessory 1",c:"accessory"},
+{k:"ar",l:"Armor",c:"armor"},{k:"lh",l:"Left hand (shield)",c:"shield"},{k:"ft",l:"Footgear",c:"footgear"},{k:"a2",l:"Accessory 2",c:"accessory"}];
+const POSKEY={headgear:{upper:"hu",middle:"hm",lower:"hl"},costume:{upper:"cu",middle:"cm",lower:"cl",garment:"cg"}};
+const NOREFINE=["accessory","costume"],CAP={hu:1,hm:1,hl:0,wp:4,lh:1,gm:1,ar:1,ft:1,a1:1,a2:1,cu:0,cm:0,cl:0,cg:0},ENCH={ar:"Hidden enchant"},RANGED=new Set(["Bow","Rifle","Pistol","Shotgun","Gatling Gun","Grenade Launcher","Huuma","Throwing Dagger","Musical Instrument","Whip"]);
+const TWOH=new Set(["Two-Handed Sword","Two-Handed Spear","Two-Handed Axe","Two-Handed Staff","Bow","Katar","Whip","Musical Instrument","Rifle","Gatling Gun","Shotgun","Grenade Launcher","Huuma"]);
+const DUAL=new Set(["Dagger","One-Handed Sword","One-Handed Axe"]);
+const wlabel=w=>`${w.name||"Item"}${w.slots?` [${w.slots}]`:""} (#${w.id})`;
+// Class restriction from the item's "Jobs" text. Trans jobs map to their non-trans class (server rule: non-trans can use trans items).
+const LINE={novice:["Super Novice"],swordman:["Knight","Crusader"],mage:["Wizard","Sage"],archer:["Hunter","Bard","Dancer"],acolyte:["Priest","Monk"],merchant:["Blacksmith","Alchemist"],thief:["Assassin","Rogue"]};
+const ALIAS={"lord knight":"knight","paladin":"crusader","high wizard":"wizard","professor":"sage","high priest":"priest","champion":"monk","sniper":"hunter","clown":"bard","gypsy":"dancer","assassin cross":"assassin","stalker":"rogue","whitesmith":"blacksmith","creator":"alchemist","mastersmith":"blacksmith"};
+function jobSet(txt){const s=new Set(),ex=new Set();let t=(txt||"").toLowerCase().replace(/\b(transcendent|trascendent|classes|class|jobs|job|only)\b/g,"").replace(/anddancer/g,",dancer").replace(/\band\b/g,",");
+let all=false;const m=t.match(/^\s*all\s+except\s*(.*)$/);if(m){all=true;t=m[1]}
+for(let k of t.split(/[,;\/]/)){k=k.trim();if(!k)continue;const T=all?ex:s;
+if(k==="all"){all=true;continue}
+if(LINE[k]){LINE[k].forEach(x=>T.add(x.toLowerCase()));T.add(k);continue}
+if(k.startsWith("taekwon")){T.add("taekwon");T.add("star gladiator");continue}
+if(k.startsWith("soul")){T.add("soul linker");continue}
+T.add(ALIAS[k]||k)}
+if(all)s.add("*");ex.forEach(x=>s.add("!"+x));return s}
+const canUse=(w,cls)=>{if(!w.jobs)return true;const s=jobSet(w.jobs),c=cls.toLowerCase();return s.has("*")?!s.has("!"+c):(!s.size||s.has(c))};
+function posOf(it){if(it._p)return it._p;const t=(it.position||"").toLowerCase(),r=[];
+if(/upp/.test(t))r.push("upper");if(/mid/.test(t))r.push("middle");if(/low/.test(t))r.push("lower");if(/garment/.test(t))r.push("garment");
+if(!r.length)r.push("upper");return it._p=r}
+function avail(d,noType){const cls=$("cls").value,t=!noType&&d.k==="wp"?$("wt_wp").value:"";
+let l=EQ.filter(e=>e.category===d.c&&(!d.p||posOf(e)[0]===d.p));
+if(d.k==="lh"&&cls==="Assassin")l=l.concat(EQ.filter(e=>e.category==="weapon"&&DUAL.has(e.type)));
+if(t)l=l.filter(e=>e.type===t);
+return $("allc").checked?l:l.filter(e=>canUse(e,cls))}
+function fillLists(){const cur=$("wt_wp").value,wd=SLOTDEFS.find(d=>d.k==="wp"),ts=[...new Set(avail(wd,1).map(e=>e.type))].sort();
+$("wt_wp").innerHTML='<option value="">All weapon types</option>'+ts.map(t=>`<option>${esc(t)}</option>`).join("");if(ts.includes(cur))$("wt_wp").value=cur;
+let h="";SLOTDEFS.forEach(d=>{h+=`<datalist id="dl_${d.k}">${avail(d).map(e=>`<option value="${esc(wlabel(e))}">`).join("")}</datalist>`});
+["weapon","armor","headgear","shield","garment","footgear","accessory"].forEach(t=>{h+=`<datalist id="dlc_${t}">${DB.filter(c=>(!c.slot||c.slot.toLowerCase().includes(t))).map(c=>`<option value="${esc(c.n)}">`).join("")}</datalist>`});
+h+=`<datalist id="dl_pet">${PETS.map(q=>`<option value="${esc(plabel(q))}">`).join("")}</datalist>`;
+$("dls").innerHTML=h}
+const showDB=()=>{$("db").value=JSON.stringify(DB,null,1)};
+function findItem(k){const v=$("i_"+k).value.trim();if(!v)return null;const m=v.match(/\(#(\d+)\)$/),d=SLOTDEFS.find(x=>x.k===k);
+const it=m?EQ.find(e=>e.id===+m[1]):EQ.find(e=>e.category===d.c&&(e.name||"").toLowerCase()===v.toLowerCase());
+return it&&(it.category===d.c||(k==="lh"&&it.category==="weapon"))?it:null}
+const showD=h=>{$("dblock").innerHTML=h};
+const descI=it=>`<b>${esc(wlabel(it))}</b> · ${esc(it.type||it.category)}<br>${[it.atk!=null?"ATK "+it.atk:"",it.def!=null?"DEF "+it.def:"",it.weaponLevel!=null?"Weapon Lv "+it.weaponLevel:"",it.levelReq!=null?"Req. Lv "+it.levelReq:"",it.slots!=null?"Slots "+it.slots:"",it.position?esc(it.position):"",it.element?esc(it.element):""].filter(Boolean).join(" · ")}<br>Jobs: ${esc(it.jobs||"All")}<br>${it.bonus?`Applied bonus: <b>${esc(it.bonus)}</b><br>`:""}${(it.text||[]).map(esc).join("<br>")}`;
+const descC=c=>`<b>${esc(c.n)}</b>${c.id?` (#${c.id})`:""} · Rune${c.slot?" · "+esc(c.slot):""}<br>${c.b?`Applied bonus: <b>${esc(c.b)}</b><br>`:""}${(c.d||[]).map(esc).join("<br>")}`;
+function albumOwned(){if($("ownAll").checked)return ALB;
+if(!$("owned").value.trim()&&ALB.some(c=>c.owned!==undefined))return ALB.filter(c=>c.owned);
+const m=new Map();ALB.forEach(c=>{m.set(String(c.id),c);m.set(c.name.toLowerCase(),c)});
+const out=new Set();$("owned").value.split("\n").forEach(l=>{l=l.trim().toLowerCase().replace(/^#/,"").replace(/\s*card$/,"");const c=m.get(l);if(c)out.add(c)});return [...out]}
+function appliesTo(e,cls){const c=cls.toLowerCase();return(!e.in||jobSet(e.in.join(",")).has(c))&&(!e.except||!jobSet(e.except.join(",")).has(c))}
+const findC=n=>DB.find(c=>c.n.toLowerCase()===n.trim().toLowerCase());
+// ---- SEASON MECHANICS ----------------------------------------------------------------
+// Each season adds its own mechanics. To add one: push an entry in SEASON.mechs with
+// {id, title, render(el) -> fills el with the controls, fx() -> {bonus:[{eff,src}], html}}.
+// eff is plain bonus text ("STR+2, CRIT+5"); html is the summary shown under the controls.
+const MS=[null,null,null,null];
+const rng=r=>Array.from({length:r[1]-r[0]+1},(_,i)=>r[0]+i);
+const SM=n=>({n,r:[1,2],u:"",e:v=>`${n}+${v}`,txt:v=>`${n} +${v}`});
+// Mouth item (balloon): 4 enchant slots, each with its own list of possible rolls (min-max).
+const MOUTH=[
+["STR","AGI","VIT","INT","DEX","LUK"].map(SM),
+[{n:"HP Regen",r:[10,20],u:"%",txt:v=>`HP regeneration +${v}%`},{n:"SP Regen",r:[10,20],u:"%",txt:v=>`SP regeneration +${v}%`},
+ {n:"Recover HP every 10 s",r:[20,50],u:" HP",txt:v=>`Every 10 seconds, you recover ${v} HP`},{n:"Recover SP every 10 s",r:[5,10],u:" SP",txt:v=>`Every 10 seconds, you recover ${v} SP`}],
+[{n:"ASPD",r:[1,3],u:"%",e:v=>`SPEED+${v}`,txt:v=>`ASPD +${v}%`},{n:"After-cast Delay",r:[1,3],u:"%",txt:v=>`After-cast delay -${v}%`},
+ {n:"Cast Time",r:[1,3],u:"%",txt:v=>`Cast time -${v}%`},{n:"CRIT",r:[4,6],u:"",e:v=>`CRIT+${v}`,txt:v=>`CRIT +${v}`}],
+[{n:"Melee Damage",r:[3,5],u:"%",txt:v=>`Melee damage +${v}%`},{n:"Range Damage",r:[3,5],u:"%",txt:v=>`Range damage +${v}%`},
+ {n:"Magic Damage",r:[3,5],u:"%",txt:v=>`Magic damage +${v}%`},{n:"Healing Power",r:[5,10],u:"%",txt:v=>`Healing power +${v}%`}]];
+function renderMouth(el){el.innerHTML=MOUTH.map((opts,i)=>{const s=MS[i],o=s&&opts[s.t];
+return `<label><span>${["1st","2nd","3rd","4th"][i]} enchant</span><span><select id="mo_t${i}" style="width:auto;max-width:150px"><option value="-1">None</option>${opts.map((x,j)=>`<option value="${j}"${s&&s.t===j?" selected":""}>${esc(x.n)}</option>`).join("")}</select>${o?` <select id="mo_v${i}" style="width:auto">${rng(o.r).map(v=>`<option value="${v}"${s.v===v?" selected":""}>${v}${esc(o.u||"")}</option>`).join("")}</select>`:""}</span></label>`}).join("")}
+function mouthFx(){const bonus=[],lines=[];MOUTH.forEach((opts,i)=>{const s=MS[i],o=s&&opts[s.t];if(!o)return;
+if(o.e)bonus.push({eff:o.e(s.v),src:`Mouth enchant ${i+1}`});
+lines.push(esc(o.txt(s.v))+(o.e?"":" <small>(not calculated)</small>"))});
+return{bonus,html:lines.join("<br>")}}
+const SEASON={mechs:[{id:"mouth",title:"Mouth item (balloon)",render:renderMouth,fx:mouthFx}]};
+function renderSeason(){$("season").innerHTML=SEASON.mechs.map(m=>`<b style="display:block;margin-top:4px">${esc(m.title)}</b><div id="sm_${m.id}"></div><div id="sm_${m.id}_info" class="bd" style="margin-top:4px"></div>`).join("");SEASON.mechs.forEach(m=>m.render($("sm_"+m.id)))}
+function seasonFx(){const bonus=[];SEASON.mechs.forEach(m=>{const r=m.fx();bonus.push(...r.bonus);$("sm_"+m.id+"_info").innerHTML=r.html});return bonus}
+const BS={};
+const FIGHT=["Knight","Crusader"],ARCH=["Hunter","Bard","Dancer"];
+// Pre-renewal buffs. t: self (class skills) / card (granted by cards on this server) / party (priest, blacksmith).
+// e(level) -> bonus text. w: weapon types needed ("none" = bare hands). grp: only the strongest of a group applies.
+const BUFFS=[
+{id:"swm",t:"self",n:"Sword Mastery",c:FIGHT,max:10,w:["Dagger","One-Handed Sword"],e:L=>`ATK+${4*L}`},
+{id:"thm",t:"self",n:"Two-Handed Sword Mastery",c:FIGHT,max:10,w:["Two-Handed Sword"],e:L=>`ATK+${4*L}`},
+{id:"spm",t:"self",n:"Spear Mastery",c:["Knight"],max:10,w:["One-Handed Spear","Two-Handed Spear"],e:L=>`ATK+${4*L}`},
+{id:"thq",t:"self",n:"Two-Hand Quicken",c:["Knight"],max:1,w:["Two-Handed Sword"],grp:"quick",e:()=>"SPEED+30"},
+{id:"fth",t:"self",n:"Faith",c:["Crusader"],max:10,e:L=>`MaxHP+${200*L}`},
+{id:"sqk",t:"self",n:"Spear Quicken",c:["Crusader"],max:10,w:["Two-Handed Spear"],grp:"quick",e:L=>`SPEED+${20+3*L}`},
+{id:"adb",t:"self",n:"Advanced Book",c:["Sage"],max:10,w:["Book"],e:L=>`ATK+${3*L}`},
+{id:"irh",t:"self",n:"Iron Hand",c:["Monk"],max:10,w:["Claw","none"],e:L=>`ATK+${3*L}`},
+{id:"owl",t:"self",n:"Owl's Eye",c:ARCH,max:10,e:L=>`DEX+${L}`},
+{id:"vul",t:"self",n:"Vulture's Eye",c:ARCH,max:10,e:L=>`HIT+${L}`},
+{id:"imc",t:"self",n:"Improve Concentration",c:ARCH,max:10,grp:"conc",e:L=>`AGI+${2+L}%, DEX+${2+L}%`},
+{id:"wrs",t:"self",n:"Weaponry Research",c:["Blacksmith"],max:10,e:L=>`HIT+${2*L}, ATK+${2*L}`},
+{id:"hlt",t:"self",n:"Hilt Binding",c:["Blacksmith"],max:1,e:()=>"STR+1, ATK+4"},
+{id:"ovt",t:"self",n:"Power-Thrust",c:["Blacksmith"],max:5,grp:"thrust",e:L=>`ATK+${5*L}%`},
+{id:"adr",t:"self",n:"Adrenaline Rush",c:["Blacksmith"],max:1,w:["One-Handed Axe","Two-Handed Axe","Mace"],grp:"quick",e:()=>"SPEED+30"},
+{id:"kat",t:"self",n:"Katar Mastery",c:["Assassin"],max:10,w:["Katar"],e:L=>`ATK+${3*L}`},
+{id:"idg",t:"self",n:"Improve Dodge",c:["Assassin","Rogue"],max:10,e:L=>`FLEE+${4*L}`},
+{id:"cag",t:"card",n:"Increase AGI Lv 1",max:1,fixed:1,grp:"agi",rx:"increase agi",e:()=>"AGI+3"},
+{id:"cim",t:"card",n:"Improve Concentration Lv 3",max:1,fixed:3,grp:"conc",rx:"improve concentration",e:()=>"AGI+5%, DEX+5%"},
+{id:"pbl",t:"party",n:"Blessing (Priest)",max:10,e:L=>`STR+${L}, DEX+${L}, INT+${L}`},
+{id:"pag",t:"party",n:"Increase AGI (Priest)",max:10,grp:"agi",e:L=>`AGI+${2+L}`},
+{id:"pgl",t:"party",n:"Gloria (Priest)",max:1,e:()=>"LUK+30"},
+{id:"pim",t:"party",n:"Impositio Manus (Priest)",max:5,e:L=>`ATK+${5*L}`},
+{id:"pan",t:"party",n:"Angelus (Priest)",max:10,e:L=>`DEF+${5*L}%`},
+{id:"par",t:"party",n:"Adrenaline Rush (Blacksmith)",max:1,w:["One-Handed Axe","Two-Handed Axe","Mace"],grp:"quick",e:()=>"SPEED+25"},
+{id:"pov",t:"party",n:"Power-Thrust (Blacksmith)",max:5,grp:"thrust",e:L=>`ATK+${5*L}%`}];
+// Potions (attack speed, strongest of all speed buffs applies) and stat meals (+1 ... +10).
+BUFFS.push({id:"pcn",t:"item",n:"Concentration Potion",max:1,grp:"quick",e:()=>"SPEED+10"},
+{id:"paw",t:"item",n:"Awakening Potion",max:1,grp:"quick",e:()=>"SPEED+15"},
+{id:"pbk",t:"item",n:"Berserk Potion",max:1,grp:"quick",e:()=>"SPEED+20"},
+...["STR","AGI","VIT","INT","DEX","LUK"].map(k=>({id:"fd"+k,t:"item",n:k+" food (meal)",max:10,plus:1,e:L=>`${k}+${L}`})));
+const buffLevel=b=>{const x=$("bf_"+b.id);return x?+x.value||0:0};
+function activeBuffs(cls,wi){const cand=[],notes=[];
+BUFFS.forEach(b=>{if(b.c&&!b.c.includes(cls))return;const L=buffLevel(b);if(!L)return;
+if(b.w){const ok=wi?b.w.includes(wi.type):b.w.includes("none");if(!ok){notes.push(`${b.n} needs: ${b.w.filter(x=>x!=="none").join(" / ")||"bare hands"}`);return}}
+const lv=b.fixed||L,eff=b.e(lv),m=eff.match(/SPEED\+(\d+)/);
+cand.push({eff,src:b.n+(b.max>1?` Lv${L}`:""),grp:b.grp,rank:b.grp==="quick"&&m?+m[1]:lv})});
+const out=[],best={};
+cand.forEach(c=>{if(!c.grp)return out.push(c);const o=best[c.grp];if(!o||c.rank>o.rank)best[c.grp]=c});
+return{list:out.concat(Object.values(best)),notes}}
+function renderBuffs(){const cls=$("cls").value;
+const sel=(b,extra)=>`<label><span>${esc(b.n)}${b.w?` <small class="bd">(${esc(b.w.filter(x=>x!=="none").join(", ")||"bare hands")})</small>`:""}${extra||""}</span><select id="bf_${b.id}" style="width:auto">${[...Array(b.max+1).keys()].map(i=>`<option value="${i}"${(BS[b.id]||0)===i?" selected":""}>${i?(b.max===1?"On":b.plus?"+"+i:"Lv "+i):"Off"}</option>`).join("")}</select></label>`;
+const cardNote=b=>{const c=ALB.find(x=>((x.desc||"")+" "+(x.special||[]).join(" ")).toLowerCase().includes(b.rx));return c?` <small class="bd">card: ${esc(c.name)}${c.owned===undefined?"":c.owned?" (owned)":" (not owned)"}</small>`:""};
+const self=BUFFS.filter(b=>b.t==="self"&&b.c.includes(cls));
+$("buffs").innerHTML=`<b>Self (${esc(cls)})</b>${self.map(b=>sel(b)).join("")||'<div class="bd">No class skill with a stat effect yet.</div>'}<b style="display:block;margin-top:8px">Card buffs (server)</b>${BUFFS.filter(b=>b.t==="card").map(b=>sel(b,cardNote(b))).join("")}<b style="display:block;margin-top:8px">Party</b>${BUFFS.filter(b=>b.t==="party").map(b=>sel(b)).join("")}<b style="display:block;margin-top:8px">Potions & food</b>${BUFFS.filter(b=>b.t==="item").map(b=>sel(b)).join("")}`}
+const OS={a:false,b:false,lva:10,lvb:10};
+const T=t=>t.split(/\s*•\s*/).filter(Boolean);
+// Rebirth outfits (https://www.cc-ro.com/features-custom). Texts are shown as written on the site;
+// b = plain bonus applied by the calc, lv = effect that depends on a skill level, low = +1 all stats per 10 lowest base stat.
+const OUT={
+Knight:{a:{t:T(`• HP Recovery when standing or moving is as fast as if sitting. • Endure lasts for twice the number of hits. • Each point in VIT provides 1.2 Soft DEF instead of 0.8.`),sdef:1.5},b:{t:T(`• Flee +10. • Successful Auto-Counter give a 60s buff of 2% ASPD, stacking up to 5 times. • Cavalier Mastery Level 5 gives mounted movement speed and spear size modifier when unmounted.`),b:"FLEE+10"}},
+Priest:{a:{t:T(`• MATK + 10% • Magnus Exorcismus includes Ghost and Shadow Properties as valid targets. • Mace Mastery grants STR + 1, AGI + 1 and CRIT + 1 per level. • Mercenaries receive +400% Loyalty from kill-count bonus. • B.S. Sacramenti can be cast with no requirements. • Enables use of Level 10 Duple Light.`),b:"MATK+10%",lv:{n:"Mace Mastery",max:10,def:10,e:L=>`STR+${L}, AGI+${L}, CRIT+${L}`}},b:{t:T(`• Resurrection after cast delay -30%. • Enables use of Level 10 Gloria. • Angelus increases healing received from skills by 10%. • Status Recovery affects all party members when self cast.`)}},
+Wizard:{a:{t:T(`• Reduce BASE cast time and cast delay of all skills by 0.2 seconds. • Energy Coat SP used reduced by 50%. • Fire Wall can now have up to 5 simultaneous instances. • Enable use of Level 1 Ganbantein.`)},b:{t:T(`• Meteor Storm has double chance to stun. • Lord of Vermillion has double chance to blind. • Earth Spike and Heaven's Drive have 20% chance to silence. • Soul Strike and Napalm Beat have 20% chance to curse. • Quagmire can have up to 5 simultaneous instances. • +1 area with AoE skills.`)}},
+Blacksmith:{a:{t:T(`• DEF + 2 -50% damage taken from reflect. • Mammonite and Cart Revolution can CRIT. • Over Thrust provides + 15% damage with forged weapons • Additional 30% duration when applying Stun. This additional duration works on non-MVP boss monsters.`),b:"DEF+2"},b:{t:T(`• Enables use of Level 1 Throw Tomahawk. • Enables use of Level 1 Cart Boost. • Over Thrust provides +5% attack speed with forged weapons. • Throw Tomahawk and Cart Revolution gain bonus damage equal to ((weapon weight)/5)%. • Throw Tomahawk can bounce up to 3 enemies (@nobounce to disable).`)}},
+Hunter:{a:{t:T(`• You can see enemies 3 Tiles further (cannot attack further, though). • You detect hidden enemies. • Against MVPs, Damage + 25% with Blitz Beat, Claymore Trap, Blast Mine and Land Mine.`)},b:{t:T(`• Detect causes enemies to count as beasts for the purpose of Beast Bane and Beast Strafing. • 30% chance not to consume ammunition. • Arrow shower aoe increased to 7x7 and knockback is reversed.`)}},
+Assassin:{a:{t:T(`• Perfect Hit + 20. • Your attacks execute enemies under 25% HP (Maximum damage of 400 times your Base STR). • Damage + 10% with Katars. • Back Slide SP cost -3.`),b:"PH+20"},b:{t:T(`• ASPD +5% per dagger equipped. • 50% not to consume Venom Knife. • Throw Venom Knife damage +2% per 10 cards in album. • Throw Venom Knife SP cost -5. • Venom Splasher can be used regardless of enemy hp. • Venom Splasher timer is always 5s regardless of level. • Damage +10% against poisoned targets. • Back Slide SP cost -3.`),dag:1}},
+Crusader:{a:{t:T(`• Healing received from spells +10%. • Effect + 100% with Reflect Shield. • Reduce SP cost of skills by 10%. • Enables use of Level 5 Providence. • Divine Protection and Demon Bane have triple the effect.`)},b:{t:T(`• Enables use of Level 10 Heal. • Auto-Guard usable with 2h Spears. • Cavalier Mastery Level 5 gives mounted movement speed and spear size modifier when unmounted. • 30% of MATK is added to ATK while wearing a 2h Spear.`)}},
+Monk:{a:{t:T(`• Spirit Spheres give 10 holy ATK instead of 3. • Enables use of Level 1 Body Relocation. • Removes Steel Body ASPD penalty. • ASPD + 10%. • Critical Explosion gives double the crit bonus.`),b:"SPEED+10"},b:{t:T(`• Asura Strike no longer does damage. • Asura strike heals sp for 5% of the damage it would have done. • Enables use of Level 1 Body Relocation. • Enables use of Level 1 Dangerous Soul Collect. • Triple Attack can be cast manually with a 1 second cooldown. • +1 dex per level of Iron Fist. • Chain Combo becomes 5x5 aoe while under the effect of Monk Spirit. • All SP is drained on unequip.`),lv:{n:"Iron Fist",max:10,def:10,e:L=>`DEX+${L}`}}},
+Sage:{a:{t:T(`• Endow skills no longer spend SP/resources, cast Impositio Manus, have instant cast and cannot fail, but the duration is reduced by 90%. • Deluge, Volcano, Violent Gale and Land Protector will apply on a 15x15 area. • Enables use of Level 5 Dragonology. • Enables use of Level 10 Free Cast. • Elemental Change no longer spends resources.`)},b:{t:T(`• Enables use of Level 5 Health Conversion. • Enables use of Level 1 Soul Change. • Enables use of Level 1 Spider Web. • Reduce cast delay by 10%.`)}},
+Rogue:{a:{t:T(`• Enables use of Level 10 Reproduce. • Strip skills have Success chance +10% and Duration +10 seconds. • Increases Tunnel Drive movement speed by 25%. • Adds 20% chance to Double Attack when using bows and one-handed swords. • Back Slide SP cost -3.`)},b:{t:T(`• Enables use of level 10 Shadow Spell. • Enables use of level 1 Graffiti. • Enables use of level 1 Cleaner. • Monsters stepping in a graffiti of their name permanently take 10% more damage. • Back Slide SP cost -3.`)}},
+Alchemist:{a:{t:T(`• Axe Mastery grants STR + 2 per level. • 30% chance of not consuming resources when casting Potion Pitcher, Acid Terror, Demonstration, Bio Cannibalize, Sphere Mine and Chemical Protections. • Homunculus deals 10% more damage, and receives 10% less damage. • Acid Terror hits 1 additional time per nearby demonstration (up to 5). Acid Terror deals 10% less damage for each additional hit. • Acid Terror has a chance for a demonstration near your target to spread to a nearby cell.`),lv:{n:"Axe Mastery",max:10,def:10,e:L=>`STR+${2*L}`}},b:{t:T(`• Mercenaries receive +400% Loyalty from kill-count bonus. • +30% chance of not consuming resources when casting Potion Pitcher, Acid Terror, Demonstration, Bio Cannibalize, Sphere Mine, and Chemical Protections. • Potion pitcher have additional effects: - Red potion: Casts Impositio Manus Lv5 - Orange potion: Regenerate 5% hp per 5 seconds for 1 minute - Yellow potion: Heals allies in a 5x5 area around your target - White potion: +25% healing if target under 25% hp - Blue potion: The next skill cast within 10 seconds costs 0 SP • Enables use of Level 5 Full Chemical Protection.`)}},
+"Bard/Dancer":{a:{t:T(`• Song, Dance and Ensemble skills apply on a 15x15 area. • Ensemble skills started by the partner are also 15x15 area. • Enable SP Recovery when performing Songs, Dances and Ensembles • For every 10 points in your LOWEST base stat, gain +1 all stats`),low:1},b:{t:T(`• Musical Strike and Throw Arrow range +2. • Musical Strike and Throw Arrow can CRIT. • Pang Voice and Charming Wink duration increased to 30s. • Enables use of level 1 Pang Voice. • Enables use of level 1 Charming Wink. • When linked, Dance Lessons and Music Lessons are also linked.`)}},
+"Super Novice":{a:{t:T(`• Enables use of Level 1 Trick Dead. • All stats +3. • You are always under the effect of Super Novice Spirit and death record is set to zero. • Enables use of Level 5 Transcendence.`),b:"STR+3, AGI+3, VIT+3, INT+3, DEX+3, LUK+3"},b:{t:T(`• Enables use of Level 1 Trick Dead. • All stats +3. • You are always under the effect of Super Novice Spirit and death record is set to zero. • Enables use of Level 5 Breakthrough.`),b:"STR+3, AGI+3, VIT+3, INT+3, DEX+3, LUK+3"}},
+"Star Gladiator":{a:{t:T(`• Miracle of the Sun, Moon and Stars occurs with 10x the chance, but lasts 10x less. • Demon of the Sun, Moon and Stars no longer reduces sight. • Attack speed +10%.`),b:"SPEED+10"},b:{t:T(`• Miracle can no longer be active. • Anger of the Sun, Moon, and Stars have no effect. • All maps are considered as a place of the Sun, Moon, and Stars. • Demon of the Sun, Moon, and Stars no longer reduces sight. • You are always under the effect of Star Gladitor Spirit. • Union no longer drains HP on hit. • Kihop has no effect.`)}},
+"Soul Linker":{a:{t:T(`• You can cast Soul Linker spirit on yourself. • Kaite grants Resistance + 10% vs Magical Attacks. • SP recovery + 10%. • Kihop also gives 1% MATK per skill level per party member.`)},b:{t:T(`• Rebirth Spirit has a new effect: Soul links yourself, granting 50% chance to double attack. • 5% chance to autocast Kaupe when attacking at learned level. • 5% chance to autocast Kaite when attacking at learned level. • Kaina also gives 3% ASPD at each level break (70, 80, 90).`)}},
+Gunslinger:{a:{t:T(`• Flip The Coin has + 10% success chance. • Gain bonus depending on equipped gun type: - Revolver: Attack Speed + 6%, Cast Delay - 10% - Gatling Gun: Adjustment grants Attack Speed +20% - Rifle: Tracking has +10 Range. For every tile distance to the target, Basic attack damage + 12% and Tracking damage + 3% (caps at 10 tiles) - Shotgun & Grenade Launcher: DEF + 5. You can knockback non-MVP boss monsters. Damage + 50% with Spread Attack. Damage + 60% with Ground Drift.`),gun:ty=>ty==="Pistol"?"SPEED+6":(ty==="Shotgun"||ty==="Grenade Launcher")?"DEF+5":""},b:{t:T(`• Enables use of Level 1 Rich's Coin. • 50% chance not to consume ammunition. • Disarm has a minimum of 15% success rate and 120s duration. • Fling is 3x3 aoe.`)}},
+Ninja:{a:{t:T(`• Enable use of Level 5 First Wind • Reduce cast delay by 15%. • Attack speed +10%. • Reduce monster aggro range by 3 tiles (toggle on/off with @da). • Physical and magic damage + 25% vs full HP targets.`),b:"SPEED+10"},b:{t:T(`• Allow equipping of daggers in left hand. • Enables use of Level 5 Left Hand Mastery. • Retain 30% of current hp after using Final Strike. • Shadow Slash reduces the after-cast delay of Haze Slasher by 50% on the next cast. • Haze Slasher increases the damage of Shadow Slash by 30% on the next cast.`)}},
+Taekwon:{a:{t:T(`• You are considered a Taekwon Ranker. • Damage + 10% with Counter Kick. • Stun duration + 20% with Axe Kick. • Area increased from 5x5 to 7x7 with Whirlwind Kick. • Knockback increased from 2 cells to 4 cells with Round Kick.`)},b:{t:T(`• Flying Side Kick always does damage as if sprinting. • Tumbling no longer interrupts attacks. • +20 Perfect Hit. • Peaceful Rest is always active.`),b:"PH+20"}}};
+function renderOutfits(){const cls=$("cls").value,o=OUT[cls==="Bard"||cls==="Dancer"?"Bard/Dancer":cls]||{};
+const lvSel=w=>{const f=o[w];return OS[w]&&f&&f.lv?`<label><span>${esc(f.lv.n)} level</span><select id="outLv${w}" style="width:auto">${[...Array(f.lv.max+1).keys()].map(i=>`<option value="${i}"${(OS["lv"+w]??f.lv.def)===i?" selected":""}>${i}</option>`).join("")}</select></label>`:""};
+$("outfits").innerHTML=`<label><span>Alpha outfit</span><input type="checkbox" id="outA" style="width:auto"${OS.a?" checked":""}></label>${lvSel("a")}<label><span>Beta outfit</span><input type="checkbox" id="outB" style="width:auto"${OS.b?" checked":""}></label>${lvSel("b")}<div id="outfitTxt" class="bd" style="margin-top:6px"></div>`}
+function outfitFx(cls,wType,daggers){const o=OUT[cls==="Bard"||cls==="Dancer"?"Bard/Dancer":cls]||{},bonus=[],blocks=[];let sdef=1;
+["a","b"].forEach(w=>{if(!OS[w]||!o[w])return;const f=o[w],nm=w==="a"?"Alpha":"Beta",src=`${nm} outfit`;
+blocks.push(`<b>${nm} outfit</b><br>${f.t.map(esc).join("<br>")}`);
+if(f.b)bonus.push({eff:f.b,src});
+if(f.sdef)sdef=f.sdef;
+if(f.lv){const L=OS["lv"+w]??f.lv.def;if(L)bonus.push({eff:f.lv.e(L),src:`${src} (${f.lv.n} Lv${L})`})}
+if(f.low){const n=Math.floor(Math.min(...KEYS.map(k=>Math.min(99,Math.max(1,+$("b"+k).value||1))))/10);if(n)bonus.push({eff:KEYS.map(k=>`${k}+${n}`).join(", "),src:`${src} (lowest base stat)`})}
+if(f.dag&&daggers)bonus.push({eff:`SPEED+${5*daggers}`,src:`${src} (${daggers} dagger)`});
+if(f.gun){const g=f.gun(wType);if(g)bonus.push({eff:g,src:`${src} (${wType})`})}});
+return{bonus,sdef,html:blocks.join("<hr>")}}
+const nn=t=>String(t||"").toLowerCase().replace(/[\u2018\u2019]/g,"'").replace(/\s*\[\d+\]\s*$/,"").replace(/\s+/g," ").trim().replace(/^(?:an?|the)\s+/,"");
+const plabel=q=>`${q.name} (#${q.id})`;
+function findPet(){const v=$("i_pet").value.trim();if(!v)return null;const m=v.match(/\(#(\d+)\)$/);return PETS.find(q=>m?q.id===+m[1]:q.name.toLowerCase()===v.toLowerCase())||null}
+const descP=q=>`<b>${esc(plabel(q))}</b> · Pet (bonus when summoned, Cordial/Loyal)<br>${q.bonus?`Applied bonus: <b>${esc(q.bonus)}</b><br>`:""}${(q.text||[]).map(esc).join("<br>")}`;
+function describe(el){const id=el.id||"";let h="";
+if(id==="i_pet"){const q=findPet();if(q)h=descP(q)}
+else if(id.startsWith("i_")){const it=findItem(id.slice(2));if(it)h=descI(it)}
+else if(/^c_\w+_\d$/.test(id)){const c=findC(el.value);if(c)h=descC(c)}
+if(h)showD(h)}
+function load(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}}
+const lsSave=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+function idbOpen(){return new Promise((res,rej)=>{const r=indexedDB.open("ccro",1);r.onupgradeneeded=()=>r.result.createObjectStore("kv");r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)})}
+async function kvGet(k){try{const db=await idbOpen();return await new Promise(res=>{const q=db.transaction("kv").objectStore("kv").get(k);q.onsuccess=()=>res(q.result);q.onerror=()=>res(undefined)})}catch(e){return undefined}}
+function save(k,v){idbOpen().then(db=>{const t=db.transaction("kv","readwrite");t.objectStore("kv").put(v,k);t.oncomplete=()=>{try{localStorage.removeItem(k)}catch(e){}};t.onerror=()=>lsSave(k,v)}).catch(()=>lsSave(k,v))}
+$("cls").innerHTML=Object.keys(CLASSES).map(c=>`<option>${c}</option>`).join("");
+$("stats").innerHTML=`<div id="pts" style="margin:4px 0 8px;font-weight:bold"></div><div class="sg h"><span></span><span>Base</span><span class="num">Job</span><span class="num">Gear</span><span class="num">Total</span></div>`+KEYS.map(k=>`<div class="sg"><b>${k}</b><span class="c"><button class="sb" id="m${k}" data-k="${k}" data-d="-1">−</button><input type="number" id="b${k}" value="1" min="1" max="99"><button class="sb" id="p${k}" data-k="${k}" data-d="1">+</button><small id="n${k}" class="bd" style="flex-basis:100%"></small></span><span class="num" id="j${k}">0</span><span class="num" id="x${k}">0</span><b class="t num" id="t${k}">1</b></div>`).join("");
+const slotHTML=d=>`<div class="eq"><b>${d.l}</b>${d.k==="wp"?'<select id="wt_wp"></select>':""}
+<div class="rr"><input id="i_${d.k}" list="dl_${d.k}" placeholder="Search ${d.l.toLowerCase()}...">${NOREFINE.includes(d.c)?"":`<select id="r_${d.k}" title="Refine">${[...Array(11).keys()].map(i=>`<option value="${i}">+${i}</option>`).join("")}</select>`}</div>
+<div class="bd" id="n_${d.k}"></div>
+${ENCH[d.k]?`<select id="en_${d.k}"><option value="">${ENCH[d.k]}: none</option>${[1,2,3].map(n=>`<optgroup label="+${n}">${["STR","AGI","VIT","INT","DEX","LUK"].map(t=>`<option value="${t}+${n}">+${n} ${t}</option>`).join("")}</optgroup>`).join("")}</select>`:""}${CAP[d.k]?`<div class="cards${CAP[d.k]<2?" one":""}">${Array.from({length:CAP[d.k]},(_,j)=>`<input id="c_${d.k}_${j}" list="dlc_${d.c}" placeholder="Rune ${j+1}">`).join("")}</div>`:""}</div>`;
+const col=ks=>ks.map(k=>slotHTML(SLOTDEFS.find(d=>d.k===k))).join("");
+$("eqs").innerHTML=`<div>${col(["hu","hm","hl","wp","gm","a1"])}</div><div>${col(["ar","lh","ft","a2"])}<h2 style="margin-top:14px">Rebirth outfits</h2><div id="outfits"></div></div>`;
+function parse(t){const r=[],re=/([A-Za-z]+)\s*([+-]\s*\d+(?:\.\d+)?)\s*(%)?/g;let m;
+while((m=re.exec(t||""))){r.push({k:m[1].toUpperCase(),v:parseFloat(m[2].replace(/\s/g,"")),p:!!m[3]})}return r}
+function calc(){
+const cls=$("cls").value,pre=$("mode").value==="pre",L=+$("lv").value||1,warn=[],bonus=[];
+let ovMax=0,twoH=false,wInfo=null,refATK=0,daggers=0;const dual=!!$("outA")&&$("outA").checked&&!!$("outB")&&$("outB").checked,blocked=new Set(),worn=new Set();
+SLOTDEFS.forEach(d=>{
+const dis=blocked.has(d.k)||(d.k==="lh"&&twoH),inp=$("i_"+d.k);inp.disabled=dis;if(dis)inp.value="";
+const it=dis?null:findItem(d.k),notes=[];let ok=true;
+if(it&&!$("allc").checked&&!canUse(it,cls)){ok=false;warn.push(`${cls} cannot equip ${it.name||"#"+it.id}`);notes.push('<span class="w">This class cannot equip it: nothing is applied.</span>')}
+const u=ok?it:null,nm=u?(u.name||"#"+u.id):"",rs=$("r_"+d.k),R=u&&rs?(+rs.value||0):0;
+if(u)worn.add(nn(u.name));
+if(u&&(d.k==="wp"||d.k==="lh")&&u.type==="Dagger")daggers++;
+if(rs){rs.disabled=!u;if(!u)rs.value="0"}
+if(u){
+if(u.levelReq>L)warn.push(`${nm} requires base level ${u.levelReq}`);
+if(u.category==="weapon"&&u.atk)bonus.push({k:"ATK(weapon)",v:u.atk,p:false,src:nm});if(d.k==="wp")wInfo={base:u.atk||0,wl:u.weaponLevel||1,type:u.type};
+if(u.def)bonus.push({k:"DEF",v:u.def,p:false,src:nm});
+parse(u.bonus).forEach(x=>bonus.push({...x,src:nm}));
+if(R>0){if(u.category==="weapon"){const wl=u.weaponLevel;
+if(wl>=1&&wl<=4){const a=R*[0,2,3,5,7][wl],o=Math.max(0,R-[0,7,6,5,4][wl])*[0,3,5,8,14][wl];if(d.k==="wp"){ovMax+=o;refATK+=a}bonus.push({k:"ATK(refine)",v:a,p:false,src:`${nm} refine +${R}`});notes.push(`Refine +${R}: ATK +${a}`+(o?` (+0 to +${o} random overrefine)`:""))}
+else notes.push(`Refine +${R}: weapon level unknown, not applied`)}
+else{bonus.push({k:"DEF",v:R,p:false,src:`${nm} refine +${R}`});notes.push(`Refine +${R}: DEF +${R}`)}}
+if(d.c==="headgear"||d.c==="costume")posOf(u).slice(1).forEach(p=>{const kk=POSKEY[d.c][p];if(kk)blocked.add(kk)});
+if(d.k==="wp")twoH=TWOH.has(u.type);
+if(d.k==="lh"&&u.category==="weapon")notes.push("Left-hand weapon: its ATK is not counted yet (dual-wield not implemented)");
+}
+if(d.k==="wp"&&!EQ.length)notes.push("No equipment loaded: import equipment.json in the Data panel.");
+$("n_"+d.k).innerHTML=notes.join("<br>");
+const cap=CAP[d.k]||0;if(cap){const ct=u&&u.category==="weapon"?"weapon":d.c;
+for(let j=0;j<cap;j++){const ci=$(`c_${d.k}_${j}`),off=!u||dual||(u.slots!=null&&j>=u.slots);ci.disabled=off;if(off){ci.value="";continue}
+const cn=ci.value.trim();if(!cn)continue;const c=findC(cn);
+if(!c){warn.push(`Unknown rune: ${cn}`);continue}
+if(c.slot&&!c.slot.toLowerCase().includes(ct)){warn.push(`${c.n} goes in ${c.slot}, not ${d.l}`);continue}
+worn.add(nn(c.n));parse(c.b).forEach(x=>bonus.push({...x,src:c.n}))}}
+if(ENCH[d.k]){const en=$("en_"+d.k);en.disabled=!u;if(!u)en.value="";else parse(en.value).forEach(x=>bonus.push({...x,src:ENCH[d.k]}))}
+});
+const act=COMBOS.filter(cb=>cb.items.every(g=>g.some(n=>worn.has(n))));
+act.forEach(cb=>parse(cb.bonus).forEach(x=>bonus.push({...x,src:`Combo ${cb.labels.join(" + ")}`})));
+$("combos").innerHTML=act.length?act.map(cb=>`<b>${esc(cb.labels.join(" + "))}</b>: ${cb.bonus?`<b>${esc(cb.bonus)}</b> `:""}${esc((cb.text||[]).join(" / "))}`).join("<br>"):COMBOS.length?"No combo active.":"No combos loaded: load combos.json (python extract_combos_pets.py).";
+const pet=findPet(),pi=$("pet_int").value,pOn=pi==="Cordial"||pi==="Loyal";
+if(pet&&pOn)parse(pet.bonus).forEach(x=>bonus.push({...x,src:`Pet ${pet.name}`}));
+$("petNote").textContent=pet?(pOn?"Bonus active (Cordial/Loyal).":`No bonus at ${pi} intimacy.`):PETS.length?"":"No pets loaded: load pets.json.";
+const bfx=activeBuffs(cls,wInfo);
+bfx.list.forEach(b=>parse(b.eff).forEach(x=>bonus.push({...x,src:b.src})));
+$("bfNote").textContent=bfx.notes.join(" | ");
+const ofx=outfitFx(cls,wInfo?wInfo.type:"",daggers),sdefMult=ofx.sdef;
+ofx.bonus.forEach(b=>parse(b.eff).forEach(x=>bonus.push({...x,src:b.src})));
+seasonFx().forEach(b=>parse(b.eff).forEach(x=>bonus.push({...x,src:b.src})));
+$("outfitTxt").innerHTML=ofx.html+(dual?'<div style="color:var(--acc);margin-top:6px"><b>Both outfits:</b> all runes are removed and dual-outfit card effects are active.</div>':"");
+let dualN=0;const own=albumOwned(),nOwn=own.length,KL={MAXHP:"Max HP",MAXSP:"Max SP",PD:"Perfect Dodge",PH:"Perfect Hit"},ORD=["STR","AGI","VIT","INT","DEX","LUK","ATK","MATK","DEF","MDEF","HIT","FLEE","CRIT","PD","PH","MAXHP","MAXSP","ASPD"],albRows=[],albTot={};
+own.forEach(c=>{const parts=[];c.effects.forEach(e=>{if(!appliesTo(e,cls))return;if(e.dual&&!dual){dualN++;return}
+const mult=e.per?Math.floor((e.album?nOwn:Math.min(99,Math.max(1,+$("b"+e.stat).value||1)))/e.per):1;if(mult<1)return;
+parse(e.b).forEach(x=>{const v=x.v*mult,k=x.k+(x.p?"%":"");bonus.push({...x,v,src:`Card ${c.name}`});albTot[k]=(albTot[k]||0)+v;
+parts.push(`${KL[x.k]||x.k} ${v>=0?"+":""}${v}${x.p?"%":""}${e.per?` <small>(per ${e.per} ${e.album?"cards":e.stat})</small>`:""}`)})});
+if(parts.length)albRows.push([c.name,parts.join(", ")])});
+albRows.sort((a,b)=>a[0].localeCompare(b[0]));
+const tk=Object.keys(albTot).sort((a,b)=>{const ia=ORD.indexOf(a.replace("%","")),ib=ORD.indexOf(b.replace("%",""));return(ia<0?99:ia)-(ib<0?99:ib)||a.length-b.length});
+$("albumTot").innerHTML=tk.length?"<b>Total:</b> "+tk.map(k=>{const n=k.replace("%","");return `${KL[n]||n} ${albTot[k]>=0?"+":""}${albTot[k]}${k.endsWith("%")?"%":""}`}).join(", "):"";
+$("albumList").innerHTML=(dualN?`<div class="bd">${dualN} card effect(s) need both outfits (Alpha + Beta).</div>`:"")+albRows.map(r=>`<div><span>${esc(r[0])} card</span><b>${r[1]}</b></div>`).join("")||`<div class="bd">${ALB.length?"No applicable effect.":"Import account_cards.json (Data panel)."}</div>`;
+const manual=$("owned").value.trim()||$("ownAll").checked;
+$("albumInfo").textContent=`${nOwn} / ${ALB.length} cards owned`;
+$("albumSrc").textContent=$("ownAll").checked?"Every card (manual)":$("owned").value.trim()?"Manual list":ALBMETA?`Linked: ${ALBMETA.player} (${ALBMETA.server})`+(` · month3_bonus: ${ALBMETA.month3_bonus} · scaled bonus max level: ${ALBMETA.scaled_bonus_maxlevel}`):"No album linked";
+const spC=own.filter(c=>c.special.length);
+$("albumSpSum").textContent=`Other effects, not calculated (${spC.length} cards)`;
+$("albumSp").innerHTML=spC.map(c=>`<b>${esc(c.name)}</b>: ${c.special.map(esc).join(" / ")}`).join("<br>");
+const flat={},pct={};
+bonus.forEach(x=>{const o=x.p?pct:flat;o[x.k]=(o[x.k]||0)+x.v});
+const f=k=>flat[k]||0,pc=k=>pct[k]||0;
+const st={},jb=JOBB[cls]||{},tot=ptsTotal(L);let used=0;
+KEYS.forEach(k=>{let b=Math.min(99,Math.max(1,+$("b"+k).value||1));
+while(b>1){let c=0;for(let n=1;n<b;n++)c+=statCost(n);if(used+c<=tot)break;b--}
+for(let n=1;n<b;n++)used+=statCost(n);
+if(+$("b"+k).value!==b)$("b"+k).value=b;
+const e=f(k),j=jb[k]||0;
+st[k]=Math.floor((b+j+e)*(1+pc(k)/100));$("j"+k).textContent=j;$("t"+k).textContent=st[k];$("x"+k).textContent=st[k]-b-j;$("n"+k).textContent=b<99?`(next: ${statCost(b)} pts)`:"(max)"});
+const rem=tot-used;
+KEYS.forEach(k=>{const b=+$("b"+k).value;$("p"+k).style.visibility=(b>=99||statCost(b)>rem)?"hidden":"visible";$("m"+k).style.visibility=b>1?"visible":"hidden"});
+$("pts").innerHTML=`Stat points: ${used} used / ${tot} total, <span style="color:${rem<0?"#e57373":"var(--acc)"}">${rem} remaining</span>`;
+const{STR,AGI,VIT,INT,DEX,LUK}=st;
+const fl=Math.floor,[,,bwd]=CLASSES[cls];
+const rng=!!wInfo&&RANGED.has(wInfo.type),ms=rng?DEX:STR;
+const statusATK=pre?(rng?DEX+fl(DEX/10)**2+fl(STR/5)+fl(LUK/5):STR+fl(STR/10)**2+fl(DEX/5)+fl(LUK/5)):fl(L/4)+STR+fl(DEX/5)+fl(LUK/3);
+const wb=wInfo?wInfo.base:0,wlv=wInfo?wInfo.wl:0,sb=1+ms/200,wMax=wb*(1+.05*wlv),wMin=Math.min(wMax,Math.max(wb*(1-.05*wlv),DEX*(.8+.2*wlv)));
+const am=1+pc("ATK")/100,eqA=n=>Math.floor((fl(n*sb)+refATK+f("ATK"))*am);
+const equipATK=eqA(wb),atkLo=eqA(wMin),atkHi=eqA(wMax)+ovMax;
+let mMin,mMax;
+if(pre){mMin=INT+fl(INT/7)**2;mMax=INT+fl(INT/5)**2}else{mMin=mMax=fl(L/4)+INT+fl(INT/2)+fl(DEX/5)+fl(LUK/3)}
+mMin=Math.floor((mMin+f("MATK"))*(1+pc("MATK")/100));mMax=Math.floor((mMax+f("MATK"))*(1+pc("MATK")/100));
+const hit=L+DEX+(pre?0:175)+f("HIT"),flee=L+AGI+(pre?0:100)+f("FLEE");
+const crit=(1+LUK*.3+f("CRIT")).toFixed(1);
+const def=Math.floor((VIT/2+Math.max(VIT*.3,VIT*VIT/150-1))*sdefMult),eDef=f("DEF"),hardDEF=Math.floor(eDef*(1+pc("DEF")/100));
+const mdef=INT+fl(VIT/5)+fl(DEX/5)+fl(L/4),eMdef=f("MDEF");
+const aspd=Math.min(193,Math.floor(200-(bwd-fl((bwd*AGI*4+bwd*DEX)/1000))*(1-f("SPEED")/100)+f("ASPD")));
+const hpf=HPF[cls],spf=CLASSES[cls][1];
+const hp=Math.floor((35+L*hpf*(pre?5:5))*(1+VIT/100)*(1+pc("MAXHP")/100)+f("MAXHP"));
+const sp=Math.floor((10+L*spf)*(1+INT/100)*(1+pc("MAXSP")/100)+f("MAXSP"));
+const rows=[["Max HP",hp],["Max SP",sp],["ATK (status + equip)",`${statusATK} + ${equipATK}`],["MATK",mMin===mMax?mMin:`${mMin} ~ ${mMax}`],["HIT",hit],["FLEE",flee],["CRIT",crit],["DEF (equip + soft)",`${hardDEF} + ${def}`],["MDEF (equip + soft)",`${eMdef} + ${mdef}`],["ASPD",aspd]];
+if(wInfo)rows.splice(3,0,["Weapon ATK range",`${atkLo} ~ ${atkHi}`]);
+if(pre)rows.splice(rows.length-1,0,["Physical damage taken",`-${Math.min(99,hardDEF)}% then -${def}`]);
+const ci=rows.findIndex(r=>r[0]==="CRIT");rows.splice(ci+1,0,["Perfect Dodge",fl(LUK/10)+f("PD")]);if(f("PH"))rows.splice(ci+2,0,["Perfect Hit",f("PH")]);
+$("res").innerHTML=rows.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join("");
+$("warn").textContent=warn.join(" | ");
+$("bd").innerHTML=bonus.length?bonus.map(x=>`${x.src}: ${x.k} ${x.v>0?"+":""}${x.v}${x.p?"%":""}`).join("<br>"):"No bonuses yet.";
+}
+document.addEventListener("focusin",e=>describe(e.target));
+document.addEventListener("input",e=>{describe(e.target);const id=e.target.id||"";if(id.startsWith("bf_"))BS[id.slice(3)]=+e.target.value;if(id.startsWith("mo_t")){const i=+id.slice(4),t=+e.target.value;MS[i]=t<0?null:{t,v:MOUTH[i][t].r[0]};renderSeason()}if(id.startsWith("mo_v"))MS[+id.slice(4)].v=+e.target.value;if(id==="cls"){renderBuffs();renderOutfits()}if(id==="outA"||id==="outB"){OS[id==="outA"?"a":"b"]=e.target.checked;renderOutfits()}if(id.startsWith("outLv"))OS["lv"+id.slice(5)]=+e.target.value;if(["cls","allc","wt_wp"].includes(id))fillLists();calc()});
+async function ingest(j,name){const a=Array.isArray(j)?j:j&&j.cards;if(!Array.isArray(a)||!a.length||typeof a[0]!=="object")return null;
+if("category"in a[0]){EQ=a;save("ccro_eq",a);return `${a.length} equipment`}
+if("labels"in a[0]&&"items"in a[0]){COMBOS=a;save("ccro_combos",a);return `${a.length} combos`}
+if("egg"in a[0]){PETS=a;save("ccro_pets",a);return `${a.length} pets`}
+if("effects"in a[0]){ALB=a;save("ccro_album",a);ALBMETA=(!Array.isArray(j)&&j.meta)||null;save("ccro_albmeta",ALBMETA);return `${a.length} album cards`}
+DB=a.map(c=>({n:c.name||c.n,b:c.bonus??c.b,id:c.id,slot:c.slot,d:c.desc||c.d||[]})).filter(c=>c.n);save("ccro_db",DB);return `${DB.length} runes`}
+async function ingestFiles(files){const msg=[];for(const f of files){const nm=f.name.toLowerCase();if(!nm.endsWith(".json"))continue;
+if(nm==="items.json"){msg.push("items.json ignored (not used)");continue}
+try{msg.push(await ingest(JSON.parse(await f.text()),nm)||`${f.name}: nothing usable`)}catch(err){msg.push(f.name+": invalid file")}}
+$("impmsg").textContent="Loaded: "+(msg.join(", ")||"no .json files found");showDB();fillLists();renderBuffs();calc()}
+$("imp").onchange=e=>ingestFiles(e.target.files);
+$("impdir").onchange=e=>ingestFiles([...e.target.files].filter(f=>(f.webkitRelativePath||"").split("/").length===2));
+async function autoFetch(){const msg=[];for(const n of ["equipment.json","cards.json","account_cards.json","combos.json","pets.json"]){try{const r=await fetch("data/"+n,{cache:"no-store"});if(!r.ok)continue;const m=await ingest(await r.json(),n);if(m)msg.push(m)}catch(e){}}
+if(msg.length)$("impmsg").textContent="Loaded from the data/ folder next to this page: "+msg.join(", ")}
+async function restore(){for(const [k,set] of [["ccro_eq",v=>EQ=v],["ccro_combos",v=>COMBOS=v],["ccro_pets",v=>PETS=v],["ccro_db",v=>DB=v],["ccro_album",v=>ALB=v],["ccro_albmeta",v=>ALBMETA=v]]){const v=await kvGet(k);if(v!==undefined)set(v)}
+await autoFetch();showDB();fillLists();renderBuffs();calc()}
+$("apply").onclick=()=>{try{DB=JSON.parse($("db").value);save("ccro_db",DB);fillLists();calc()}catch(e){$("warn").textContent="Invalid JSON in database."}};
+document.addEventListener("click",e=>{const t=e.target.closest(".sb");if(!t)return;const i=$("b"+t.dataset.k);i.value=Math.max(1,Math.min(99,(+i.value||1)+ +t.dataset.d));calc()});
+showDB();fillLists();renderBuffs();renderOutfits();renderSeason();calc();restore();
+</script></body></html>

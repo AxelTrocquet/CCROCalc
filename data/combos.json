@@ -1,0 +1,24 @@
+[
+ {
+  "items": [
+   [
+    "necktie"
+   ],
+   [
+    "blush"
+   ]
+  ],
+  "labels": [
+   "Necktie",
+   "Blush"
+  ],
+  "bonus": "HIT-5",
+  "text": [
+   "Reduces after attack delay by 3%, Casting Speed reduces by 3%",
+   "Hit -5. Sp Consume increases by 5%"
+  ],
+  "sources": [
+   5442
+  ]
+ }
+]

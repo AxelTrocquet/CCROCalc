@@ -1,0 +1,466 @@
+[
+ {
+  "id": 9001,
+  "name": "Poring_Egg",
+  "egg": "Poring_Egg",
+  "bonus": "LUK+2, CRIT+1",
+  "text": [
+   "Luk +2",
+   "Critical +1"
+  ]
+ },
+ {
+  "id": 9002,
+  "name": "Drops_Egg",
+  "egg": "Drops_Egg",
+  "bonus": "HIT+3, ATK+3",
+  "text": [
+   "Hit +3",
+   "Atk +3"
+  ]
+ },
+ {
+  "id": 9003,
+  "name": "Poporing_Egg",
+  "egg": "Poporing_Egg",
+  "bonus": "LUK+2",
+  "text": [
+   "Luk +2",
+   "Resistance to poison +10%"
+  ]
+ },
+ {
+  "id": 9004,
+  "name": "Lunatic_Egg",
+  "egg": "Lunatic_Egg",
+  "bonus": "CRIT+2, ATK+2",
+  "text": [
+   "Critical +2",
+   "Atk +2"
+  ]
+ },
+ {
+  "id": 9005,
+  "name": "Picky_Egg",
+  "egg": "Picky_Egg",
+  "bonus": "STR+1, ATK+5",
+  "text": [
+   "Str +1",
+   "Atk +5"
+  ]
+ },
+ {
+  "id": 9006,
+  "name": "Chonchon_Egg",
+  "egg": "Chonchon_Egg",
+  "bonus": "AGI+1, FLEE+2",
+  "text": [
+   "Agi +1",
+   "Flee +2"
+  ]
+ },
+ {
+  "id": 9007,
+  "name": "Steel_Chonchon_Egg",
+  "egg": "Steel_Chonchon_Egg",
+  "bonus": "AGI-1, FLEE+6",
+  "text": [
+   "Agi -1",
+   "Flee +6"
+  ]
+ },
+ {
+  "id": 9008,
+  "name": "Hunter_Fly_Egg",
+  "egg": "Hunter_Fly_Egg",
+  "bonus": "FLEE-5",
+  "text": [
+   "Flee -5",
+   "Perfect Dodge +2"
+  ]
+ },
+ {
+  "id": 9009,
+  "name": "Savage_Bebe_Egg",
+  "egg": "Savage_Bebe_Egg",
+  "bonus": "VIT+1, MaxHP+50",
+  "text": [
+   "Vit +1",
+   "MaxHP +50"
+  ]
+ },
+ {
+  "id": 9010,
+  "name": "Baby_Desert_Wolf_Egg",
+  "egg": "Baby_Desert_Wolf_Egg",
+  "bonus": "INT+1, MaxSP+20",
+  "text": [
+   "Int +1",
+   "MaxSP +20"
+  ]
+ },
+ {
+  "id": 9011,
+  "name": "Rocker_Egg",
+  "egg": "Rocker_Egg",
+  "bonus": "MaxHP+25",
+  "text": [
+   "MaxHP +25",
+   "HP Recovery +5%"
+  ]
+ },
+ {
+  "id": 9012,
+  "name": "Spore_Egg",
+  "egg": "Spore_Egg",
+  "bonus": "HIT+5, ATK-2",
+  "text": [
+   "Hit +5",
+   "Atk -2"
+  ]
+ },
+ {
+  "id": 9013,
+  "name": "Poison_Spore_Egg",
+  "egg": "Poison_Spore_Egg",
+  "bonus": "STR+1, INT+1",
+  "text": [
+   "Str +1",
+   "Int +1"
+  ]
+ },
+ {
+  "id": 9014,
+  "name": "PecoPeco_Egg",
+  "egg": "PecoPeco_Egg",
+  "bonus": "MaxHP+150, MaxSP-10",
+  "text": [
+   "MaxHP +150",
+   "MaxSP -10"
+  ]
+ },
+ {
+  "id": 9015,
+  "name": "Smokie_Egg",
+  "egg": "Smokie_Egg",
+  "bonus": "AGI+1",
+  "text": [
+   "Agi +1",
+   "Perfect Dodge +1"
+  ]
+ },
+ {
+  "id": 9016,
+  "name": "Yoyo_Egg",
+  "egg": "Yoyo_Egg",
+  "bonus": "CRIT+3, LUK-1",
+  "text": [
+   "Critical +3",
+   "Luk -1"
+  ]
+ },
+ {
+  "id": 9017,
+  "name": "Orc_Warrior_Egg",
+  "egg": "Orc_Warrior_Egg",
+  "bonus": "DEF-3, ATK+10",
+  "text": [
+   "Def -3",
+   "Atk +10"
+  ]
+ },
+ {
+  "id": 9018,
+  "name": "Munak_Egg",
+  "egg": "Munak_Egg",
+  "bonus": "DEF+1, INT+1",
+  "text": [
+   "Def +1",
+   "Int +1"
+  ]
+ },
+ {
+  "id": 9019,
+  "name": "Dokkaebi_Egg",
+  "egg": "Dokkaebi_Egg",
+  "bonus": "MATK+1%, ATK-1%",
+  "text": [
+   "Matk +1%",
+   "Atk -1%"
+  ]
+ },
+ {
+  "id": 9020,
+  "name": "Sohee_Egg",
+  "egg": "Sohee_Egg",
+  "bonus": "STR+1, DEX+1",
+  "text": [
+   "Str +1",
+   "Dex +1"
+  ]
+ },
+ {
+  "id": 9021,
+  "name": "Isis_Egg",
+  "egg": "Isis_Egg",
+  "bonus": "MATK-1%, ATK+1%",
+  "text": [
+   "Matk -1%",
+   "Atk +1%"
+  ]
+ },
+ {
+  "id": 9022,
+  "name": "Green_Petite_Egg",
+  "egg": "Green_Petite_Egg",
+  "bonus": "DEF-2, MDEF-2, ASPD-1%",
+  "text": [
+   "Def -2",
+   "MDef -2",
+   "Aspd -1% (after-attack delay)"
+  ]
+ },
+ {
+  "id": 9023,
+  "name": "Deviruchi_Egg",
+  "egg": "Deviruchi_Egg",
+  "bonus": "MaxSP-3%, MATK+1%",
+  "text": [
+   "MaxHP & MaxSP -3%,",
+   "Atk & Matk +1%."
+  ]
+ },
+ {
+  "id": 9024,
+  "name": "Bapho_Jr._Egg",
+  "egg": "Bapho_Jr._Egg",
+  "bonus": "DEF+1, MDEF+1",
+  "text": [
+   "Def +1",
+   "Mdef +1",
+   "Resistance to Stun -1%."
+  ]
+ },
+ {
+  "id": 9025,
+  "name": "Bongun_Egg",
+  "egg": "Bongun_Egg",
+  "bonus": "VIT+1",
+  "text": [
+   "Vit +1",
+   "Resistance to Stun +1%"
+  ]
+ },
+ {
+  "id": 9026,
+  "name": "Zealotus_Egg",
+  "egg": "Zealotus_Egg",
+  "bonus": "",
+  "text": [
+   "increases Atk and Matk against Demihuman monsters by 2%."
+  ]
+ },
+ {
+  "id": 9027,
+  "name": "Alice_Egg",
+  "egg": "Alice_Egg",
+  "bonus": "MDEF+1",
+  "text": [
+   "Mdef +1",
+   "Reduce damages taken from Demihuman monsters by 1%."
+  ]
+ },
+ {
+  "id": 9028,
+  "name": "Hard_Rice_Cake_Egg",
+  "egg": "Hard_Rice_Cake_Egg",
+  "bonus": "MaxHP-1%",
+  "text": [
+   "MaxHP -1%,",
+   "Increases resistance to Neutal element attacks by 1%."
+  ]
+ },
+ {
+  "id": 9029,
+  "name": "X-mas_Goblin_Egg",
+  "egg": "X-mas_Goblin_Egg",
+  "bonus": "MaxHP+30",
+  "text": [
+   "MaxHP +30, increases resistance against water element attack by 1%."
+  ]
+ },
+ {
+  "id": 9030,
+  "name": "Green_Maiden_Egg",
+  "egg": "Green_Maiden_Egg",
+  "bonus": "DEF+1",
+  "text": [
+   "Def +1",
+   "Increases resistance to Demi-human attacks by 1%"
+  ]
+ },
+ {
+  "id": 9040,
+  "name": "Civil_Servant_Egg",
+  "egg": "Civil_Servant_Egg",
+  "bonus": "MaxSP+10",
+  "text": [
+   "MaxSP +10"
+  ]
+ },
+ {
+  "id": 9041,
+  "name": "Leaf_Cat_Egg",
+  "egg": "Leaf_Cat_Egg",
+  "bonus": "",
+  "text": [
+   "Increases tolerance to Brute monsters by 3%."
+  ]
+ },
+ {
+  "id": 9042,
+  "name": "Loli_Ruri_Egg",
+  "egg": "Loli_Ruri_Egg",
+  "bonus": "",
+  "text": [
+   "Increases MaxHP by 3% and has a chance of auto-casting Level 1 Heal when being attacked physically."
+  ]
+ },
+ {
+  "id": 9043,
+  "name": "Marionette_Egg",
+  "egg": "Marionette_Egg",
+  "bonus": "",
+  "text": [
+   "Has a low chance of activating +20 tolerance to Neutral elemental monsters while being physically attacked."
+  ]
+ },
+ {
+  "id": 9044,
+  "name": "Shinobi_Egg",
+  "egg": "Shinobi_Egg",
+  "bonus": "AGI+2",
+  "text": [
+   "Agi +2."
+  ]
+ },
+ {
+  "id": 9045,
+  "name": "Whisper_Egg",
+  "egg": "Whisper_Egg",
+  "bonus": "FLEE+7",
+  "text": [
+   "Flee +7, enables the use of skill level 1 Hide."
+  ]
+ },
+ {
+  "id": 9046,
+  "name": "Goblin_Leader_Egg",
+  "egg": "Goblin_Leader_Egg",
+  "bonus": "",
+  "text": [
+   "Increases damage to Demi human monsters by 3%."
+  ]
+ },
+ {
+  "id": 9047,
+  "name": "Wicked_Nymph_Egg",
+  "egg": "Wicked_Nymph_Egg",
+  "bonus": "MaxSP+30",
+  "text": [
+   "MaxSP +30, Increases SP regeneration."
+  ]
+ },
+ {
+  "id": 9048,
+  "name": "Miyabi_Ningyo_Egg",
+  "egg": "Miyabi_Ningyo_Egg",
+  "bonus": "INT+1",
+  "text": [
+   "Int +1, decreases spell casting time."
+  ]
+ },
+ {
+  "id": 9049,
+  "name": "Dullahan_Egg",
+  "egg": "Dullahan_Egg",
+  "bonus": "CRIT+5",
+  "text": [
+   "Critical +5."
+  ]
+ },
+ {
+  "id": 9050,
+  "name": "Medusa_Egg",
+  "egg": "Medusa_Egg",
+  "bonus": "VIT+1",
+  "text": [
+   "Vit +1, Increases tolerance to Curse status by 5%."
+  ]
+ },
+ {
+  "id": 9051,
+  "name": "Stone_Shooter_Egg",
+  "egg": "Stone_Shooter_Egg",
+  "bonus": "",
+  "text": [
+   "Increases tolerance to Fire skills by 3%."
+  ]
+ },
+ {
+  "id": 9052,
+  "name": "Incubus_Egg",
+  "egg": "Incubus_Egg",
+  "bonus": "MaxHP+5%",
+  "text": [
+   "MaxHP +5%. 2% chance of gaining 5% of the damage inflicted by an enemy as SP with each attack."
+  ]
+ },
+ {
+  "id": 9053,
+  "name": "Golem_Egg",
+  "egg": "Golem_Egg",
+  "bonus": "FLEE+5, MaxHP+100",
+  "text": [
+   "FLEE +5, MaxHP +100"
+  ]
+ },
+ {
+  "id": 9054,
+  "name": "Nightmare_Terror_Egg",
+  "egg": "Nightmare_Terror_Egg",
+  "bonus": "",
+  "text": [
+   "Increases tolerance to sleep status by 10%."
+  ]
+ },
+ {
+  "id": 9055,
+  "name": "Succubus_Egg",
+  "egg": "Succubus_Egg",
+  "bonus": "",
+  "text": [
+   "while physically attacking, physical damage done to enemy, 5% will transfer as your HP"
+  ]
+ },
+ {
+  "id": 9056,
+  "name": "Imp_Egg",
+  "egg": "Imp_Egg",
+  "bonus": "",
+  "text": [
+   "Increases resistance to Fireelement by 2%.",
+   "Increases damage to Fire element by 1%."
+  ]
+ },
+ {
+  "id": 9058,
+  "name": "Christmas_Snow_Rabbit_Egg",
+  "egg": "Christmas_Snow_Rabbit_Egg",
+  "bonus": "MATK+2%",
+  "text": [
+   "During Christmas, increases EXP by 2%.",
+   "Matk +2%"
+  ]
+ }
+]
